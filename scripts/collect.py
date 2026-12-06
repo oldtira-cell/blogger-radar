@@ -527,6 +527,8 @@ STOPWORDS = set("""
 지금 그런 이런 저런 무엇 어떤 어떻게 이렇게 저렇게 그렇게 또한 그리고도 즉 및 등 등등 정도 부분 내용 생각 이야기
 사람 분들 때문에 대한에서는 으로에서 에서에게 보다 처럼 부터 까지 마다 조차 마저 밖에 뿐만 아니라 한번 다시 매우
 이유 회사 상황 문제 정도 부분 내용 이야기 시간 하루 요즘 최근 관련 사용 다음 먼저 사실 느낌 마음 정도 오늘 이번
+것이 있어요 보고 라고 하면서 위한 많이 조금 다시 아직 바로 여러 각각 특히 혹시 결국 지난 현재 무엇 어떤
+따라 실제 보면 같이 대로 만큼 수준 이상 이하 개월 그것 저것 이것 우리나라 서로 매우 아주 정말 진짜
 있는 같은 하나 직접 결과 다른 모두 가장 특히 함께 대한 통해 위해 점 중 위 더 잘 안 못 왜 좀 사실 역시 물론 또한 다만 하지만 그래서 그러면 그리고 이제
 """.split())
 
@@ -1007,11 +1009,19 @@ def build_insights(field_id, label, posts):
     avg_head = round(sum(p["heading_count"] for p in posts) / n, 1)
     avg_img = round(sum(p["image_count"] for p in posts) / n, 1)
 
-    counter = dict(FIELD_WORDS.get(field_id, {}))
-    if len(counter) < 20:
+    if field_id == "all":
+        # 전체 보기는 분야별 단어 수를 단순 합산하면 글 수가 많은 분야가 독차지하므로
+        # 글마다 뽑은 키워드를 같은 무게로 센다
+        counter = {}
         for p in posts:
             for k in p["keywords"]:
                 counter[k] = counter.get(k, 0) + 1
+    else:
+        counter = dict(FIELD_WORDS.get(field_id, {}))
+        if len(counter) < 20:
+            for p in posts:
+                for k in p["keywords"]:
+                    counter[k] = counter.get(k, 0) + 1
     top_keywords = [{"word": k, "count": c} for k, c in
                     sorted(counter.items(), key=lambda kv: -kv[1])[:14]]
 
