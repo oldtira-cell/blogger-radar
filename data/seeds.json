@@ -1,0 +1,18 @@
+{
+  "_comment": "분야별 씨앗 블로그 목록. collect.py 가 실행될 때마다 RSS로 살아있는지 확인하고, 살아있고 분야에 맞는 글을 쓰는 블로그만 남깁니다. 네이버 검색으로 새 블로그가 자동 발굴되면 data/bloggers.json 에 누적됩니다.",
+  "finance": {
+    "naver": ["by-habit", "silvury", "realmanreal", "sungdory", "pokara61"],
+    "tistory": ["stockseven.tistory.com", "statstock.tistory.com", "pendi.tistory.com", "rudbesus.tistory.com", "brocolli-review.tistory.com"],
+    "blogspot": []
+  },
+  "ai_monetize": {
+    "naver": [],
+    "tistory": ["yeonnvely.tistory.com", "yeonjumama.tistory.com", "good-ears.com", "bugaf.com"],
+    "blogspot": []
+  },
+  "pet_cat": {
+    "naver": ["petmeup"],
+    "tistory": ["catlog-1.tistory.com", "nananang-new.tistory.com", "mangoc.tistory.com", "sakura-cat.tistory.com"],
+    "blogspot": ["kkomo2001.blogspot.com", "catownerguidebook.blogspot.com", "pet-life-lab01.blogspot.com"]
+  }
+}
