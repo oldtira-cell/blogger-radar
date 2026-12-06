@@ -391,7 +391,6 @@
     var memo = state.memos[p.id] || "";
 
     var tips = referenceTips(p, insight);
-    $("modalTitle").textContent = p.title;
     $("modalBody").innerHTML =
       "<h2 id=\"modalTitle\">" + esc(p.title) + "</h2>" +
       '<div class="meta-line">' +
