@@ -209,10 +209,22 @@
         " 를 조합해 3~4편을 미리 잡아 두면 소재 고민이 줄어듭니다."
       : "";
 
+    var bloggers = (d.bloggers || []).filter(function (b) {
+      return state.field === "all" || b.field === state.field;
+    }).sort(function (a, b) { return (b.activity_score || 0) - (a.activity_score || 0); }).slice(0, 5);
+    var bloggerLine = bloggers.length
+      ? '<h3 style="margin-top:14px">분석 중인 파워블로거</h3><div class="kw-cloud">' +
+        bloggers.map(function (b) {
+          return '<button class="kw kw-btn" data-guide-blogger="' + esc(b.id) + '" title="' + esc(b.platform) + '">' +
+            esc(b.name) + '<span class="c">' + num(b.post_count) + "편</span></button>";
+        }).join("") + "</div>"
+      : "";
+
     $("guideGrid").innerHTML =
       '<div class="guide-card">' +
         "<h3>인기 키워드</h3>" + kwHtml +
         (ideaLine ? '<p class="muted" style="font-size:12.5px;margin:10px 0 0">' + esc(ideaLine) + "</p>" : "") +
+        bloggerLine +
       "</div>" +
       '<div class="guide-card">' +
         "<h3>분량 · 구조</h3>" +
@@ -227,6 +239,16 @@
         "<h3>이렇게 참고해 보세요</h3>" +
         '<ul class="tip-list">' + tips + "</ul>" +
       "</div>";
+
+    $("guideGrid").querySelectorAll("[data-guide-blogger]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        state.bloggerFilter = btn.getAttribute("data-guide-blogger");
+        state.view = "posts";
+        setViewButtons();
+        renderAll();
+        document.getElementById("list").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
   }
 
   /* ---------------- 렌더: 목록 ---------------- */

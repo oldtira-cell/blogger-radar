@@ -1009,19 +1009,11 @@ def build_insights(field_id, label, posts):
     avg_head = round(sum(p["heading_count"] for p in posts) / n, 1)
     avg_img = round(sum(p["image_count"] for p in posts) / n, 1)
 
-    if field_id == "all":
-        # 전체 보기는 분야별 단어 수를 단순 합산하면 글 수가 많은 분야가 독차지하므로
-        # 글마다 뽑은 키워드를 같은 무게로 센다
-        counter = {}
+    counter = dict(FIELD_WORDS.get(field_id, {}))
+    if len(counter) < 20:
         for p in posts:
             for k in p["keywords"]:
                 counter[k] = counter.get(k, 0) + 1
-    else:
-        counter = dict(FIELD_WORDS.get(field_id, {}))
-        if len(counter) < 20:
-            for p in posts:
-                for k in p["keywords"]:
-                    counter[k] = counter.get(k, 0) + 1
     top_keywords = [{"word": k, "count": c} for k, c in
                     sorted(counter.items(), key=lambda kv: -kv[1])[:14]]
 
@@ -1164,10 +1156,14 @@ def main():
             order = {f["id"]: i for i, f in enumerate(FIELDS)}
             field_meta.sort(key=lambda f: order.get(f["id"], 99))
 
+    # 전체 보기 키워드: 분야별 단어 수를 그대로 더하면 글이 많은 분야가 독차지하므로
+    # 분야별 상위 키워드를 순위 가중치로 합친다
     merged = {}
-    for field_id, counter in FIELD_WORDS.items():
-        for word, count in counter.items():
-            merged[word] = merged.get(word, 0) + count
+    for field_id, ins in insights.items():
+        if field_id == "all":
+            continue
+        for rank, keyword in enumerate(ins.get("top_keywords", [])[:8]):
+            merged[keyword["word"]] = merged.get(keyword["word"], 0) + (8 - rank)
     FIELD_WORDS["all"] = merged
     every = build_insights("all", "전체", all_posts)
     if every:
