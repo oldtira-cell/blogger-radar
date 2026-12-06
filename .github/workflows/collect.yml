@@ -1,0 +1,60 @@
+name: 파워블로거 레이더 수집
+
+on:
+  # 매일 UTC 21:00 = 한국시간 아침 6시에 자동 수집
+  schedule:
+    - cron: "0 21 * * *"
+  # 필요할 때 수동으로도 실행
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: blogger-radar-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+
+      - name: 파이썬 준비
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 실제 블로그 글 수집 · 구조 분석
+        run: python scripts/collect.py
+
+      - name: 데이터 변경 시 자동 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/radar.json data/bloggers.json
+          if git diff --cached --quiet; then
+            echo "변경된 데이터가 없습니다."
+          else
+            git commit -m "chore: 파워블로거 레이더 데이터 갱신 ($(TZ=Asia/Seoul date +%Y-%m-%d\ %H:%M))"
+            git push
+          fi
+
+      - name: 수집 요약
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os
+          path = "data/radar.json"
+          if not os.path.exists(path):
+              print("radar.json 없음")
+              raise SystemExit(0)
+          with open(path, encoding="utf-8") as fp:
+              data = json.load(fp)
+          print("수집 시각:", data.get("generated_at_kst"))
+          print("글", data["stats"]["total_posts"], "편 / 블로거", data["stats"]["total_bloggers"], "명")
+          for field in data.get("fields", []):
+              print(" -", field["label"], field["blogger_count"], "명 /", field["post_count"], "편")
+          PY
