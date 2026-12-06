@@ -183,9 +183,15 @@
     var keywords = (insight.top_keywords || []).slice(0, 12);
     var kwHtml = keywords.length
       ? '<div class="kw-cloud">' + keywords.map(function (k) {
-          return '<span class="kw">' + esc(k.word) + '<span class="c">' + num(k.count) + "</span></span>";
+          return '<span class="kw" title="본문 등장 빈도 ' + num(k.count) + '">' + esc(k.word) + "</span>";
         }).join("") + "</div>"
       : '<p class="muted">키워드 없음</p>';
+
+    var platStats = insight.platform_stats || {};
+    var platNames = Object.keys(platStats);
+    var platLine = platNames.length
+      ? "수집 플랫폼: " + platNames.map(function (n) { return n + " " + num(platStats[n]) + "편"; }).join(" · ")
+      : "";
 
     var patterns = (insight.title_pattern_stats || []).slice(0, 4);
     var patternHtml = patterns.length
@@ -224,6 +230,7 @@
       '<div class="guide-card">' +
         "<h3>인기 키워드</h3>" + kwHtml +
         (ideaLine ? '<p class="muted" style="font-size:12.5px;margin:10px 0 0">' + esc(ideaLine) + "</p>" : "") +
+        (platLine ? '<p class="muted" style="font-size:12px;margin:6px 0 0">' + esc(platLine) + "</p>" : "") +
         bloggerLine +
       "</div>" +
       '<div class="guide-card">' +
