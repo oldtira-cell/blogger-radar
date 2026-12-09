@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T21:51:06.103024+00:00",
- "generated_at_kst": "2026-12-09 06:51",
- "generated_date_kst": "2026-12-09",
+ "generated_at": "2026-12-09T22:03:20.381169+00:00",
+ "generated_at_kst": "2026-12-10 07:03",
+ "generated_date_kst": "2026-12-10",
  "source": "네이버 블로그 검색·RSS, 티스토리 RSS, 구글 블로거 피드 (공개 글)",
  "fields": [
   {
@@ -23,16 +23,432 @@
    "emoji": "🐱",
    "label": "반려동물 · 고양이 · 일상",
    "blogger_count": 10,
-   "post_count": 49
+   "post_count": 50
   }
  ],
  "stats": {
-  "total_posts": 146,
+  "total_posts": 147,
   "total_bloggers": 30,
-  "requests": 257,
+  "requests": 260,
   "errors": 0
  },
  "posts": [
+  {
+   "id": "minpro38-224510383647",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "minpro38",
+   "blogger_name": "쌈짓돈 투자하는 민프로38",
+   "platform": "네이버블로그",
+   "title": "맥쿼리인프라 배당금 350원? 12월 말 분배금 받으려면 28일까지!",
+   "url": "https://blog.naver.com/minpro38/224510383647",
+   "published_at": "2026-12-10T05:00:00+09:00",
+   "published_date": "2026-12-10",
+   "summary": "맥쿼리인프라의 최근 3년과 2026년 배당금 동향 2023년 상반기 385원과 하반기 390원을 더해 연간 775원을 지급했고, 이는 최근 몇 년 중 가장 높은 연간 배당금이었습니다. 2024년에는 상반기와 하반기 모두 380원씩 지급해 연간 760원으로 소폭 줄었고, 연말 종가 10,590원 기준 배당수익률은 7.2%였습니다. 맥쿼리인프라의 하반기 분배금을 받으려면 12월 28일(월)까지 사야 합니다.",
+   "char_count": 2640,
+   "char_count_no_space": 2044,
+   "heading_count": 13,
+   "image_count": 7,
+   "title_pattern": "질문형",
+   "keywords": [
+    "맥쿼리인프라",
+    "맥쿼리인프라배당금",
+    "맥쿼리인프라배당일",
+    "맥쿼리인프라배당락일",
+    "맥쿼리인프라배당기준일"
+   ],
+   "reading_minutes": 5
+  },
+  {
+   "id": "by-habit-224510394424",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "by-habit",
+   "blogger_name": "이우유의 머니 패스포트",
+   "platform": "네이버블로그",
+   "title": "다들 파킹통장에 돈 넣는다는데, 내 통장엔 5만원뿐이다",
+   "url": "https://blog.naver.com/by-habit/224510394424",
+   "published_at": "2026-12-09T22:01:47+09:00",
+   "published_date": "2026-12-09",
+   "summary": "배당투자를 하고 있지만 정작 내게는 파킹통장이 없다. 현재 입출금 통장 잔고도 5만원 정도이다;;; 월급이 들어오면 주식을 사고, 배당금이 들어오면 또 주식을 산다. 토스뱅크의 금융 콘텐츠에 따르면 2024년 말 기준 79개 저축은행의 파킹통장 잔액은 10조 62억원에 달한다.",
+   "char_count": 1999,
+   "char_count_no_space": 1525,
+   "heading_count": 5,
+   "image_count": 7,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "파킹통장",
+    "파킹통장뜻",
+    "파킹통장이자",
+    "파킹통장금리",
+    "파킹통장CMA"
+   ],
+   "reading_minutes": 4
+  },
+  {
+   "id": "moneygrove-224509265398",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "moneygrove",
+   "blogger_name": "moneygrove님의 블로그",
+   "platform": "네이버블로그",
+   "title": "SK하이닉스 주가 \"대구발 소식 뭐길래\" 확인해 볼 게 하나 더 있다",
+   "url": "https://blog.naver.com/moneygrove/224509265398",
+   "published_at": "2026-12-09T21:20:00+09:00",
+   "published_date": "2026-12-09",
+   "summary": "하락 우려 뒤 왜 다시 올랐을까요 오늘은 목표주가가 갈리는 이유와 유리하고 불리한 쪽 지금 확인할 것 네 가지를 정리해 볼게요 자료를 읽고 정리한 정보 글이에요 출처: news2day.co.kr (news2day.co.kr) 기사 사진 확정된 것과 아직 아닌 것 출처: greened.kr (greened.kr) 기사 사진 먼저 짚을 점이 있어요 목표주가와 업황은 모두 전망이에요 확정된 사실이 아니라는 뜻이에요 확인된 건 과거…",
+   "char_count": 2621,
+   "char_count_no_space": 2000,
+   "heading_count": 12,
+   "image_count": 5,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "SK하이닉스주가",
+    "SK하이닉스",
+    "SK하이닉스목표주가",
+    "하이닉스전망",
+    "HBM"
+   ],
+   "reading_minutes": 5
+  },
+  {
+   "id": "whfotkd12-224510304771",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "whfotkd12",
+   "blogger_name": "밥값만 벌자",
+   "platform": "네이버블로그",
+   "title": "이랜시스 주가 급등 이유 : 삼성전자 휴머노이드 로봇 수혜주, 2027년 전망은",
+   "url": "https://blog.naver.com/whfotkd12/224510304771",
+   "published_at": "2026-12-09T20:39:24+09:00",
+   "published_date": "2026-12-09",
+   "summary": "최근 로봇 관련주에 대한 투자자들의 관심이 높아지면서 이랜시스의 주가가 큰 폭으로 상승했어요. 삼성전자가 휴머노이드 로봇 사업 확대를 위해 감속기 관련 기업들과 접촉하고 있다는 소식이 투자심리에 긍정적인 영향을 미친 것으로 보여요. 그렇다면 이랜시스는 실제로 어떤 경쟁력을 가진 기업이며, 현재 실적과 향후 성장 가능성은 어떨까요?",
+   "char_count": 4841,
+   "char_count_no_space": 3812,
+   "heading_count": 12,
+   "image_count": 8,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "이랜시스",
+    "이랜시스주가",
+    "이랜시스주가전망",
+    "이랜시스급등이유",
+    "이랜시스실적"
+   ],
+   "reading_minutes": 10
+  },
+  {
+   "id": "whfotkd12-224510275507",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "whfotkd12",
+   "blogger_name": "밥값만 벌자",
+   "platform": "네이버블로그",
+   "title": "내가 분석없이 매수한 결과 : 마이너스 700만원 손실을 봤다.",
+   "url": "https://blog.naver.com/whfotkd12/224510275507",
+   "published_at": "2026-12-09T20:09:51+09:00",
+   "published_date": "2026-12-09",
+   "summary": "오늘은 제가 사회초년생 시절 주식투자를 하면서 700만원이라는 돈을 잃었던 경험에 대해 이야기해 보려고 해요. 처음 주식을 시작했을 때는 어떤 기업을 매수해야 하는지, 주식을 언제 사고팔아야 하는지 잘 몰랐어요.",
+   "char_count": 3429,
+   "char_count_no_space": 2658,
+   "heading_count": 8,
+   "image_count": 6,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "주식투자",
+    "주식손실",
+    "주식투자실패",
+    "주식투자경험담",
+    "700만원손실"
+   ],
+   "reading_minutes": 7
+  },
+  {
+   "id": "whfotkd12-224510250377",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "whfotkd12",
+   "blogger_name": "밥값만 벌자",
+   "platform": "네이버블로그",
+   "title": "내가 앱튼을 매수했던 이유 : 급등주에 관심을 가졌다.",
+   "url": "https://blog.naver.com/whfotkd12/224510250377",
+   "published_at": "2026-12-09T19:42:32+09:00",
+   "published_date": "2026-12-09",
+   "summary": "오늘은 제가 과거에 앱튼이라는 종목에 투자했던 경험을 이야기해 보려고 해요. 사회초년생 시절, 저는 주식투자를 통해 빠르게 목돈을 마련하고 싶었어요. 그렇게 관심을 가지게 된 것이 급등주였고, 당시 제가 선택했던 종목이 앱튼이었어요.",
+   "char_count": 3042,
+   "char_count_no_space": 2358,
+   "heading_count": 8,
+   "image_count": 6,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "앱튼",
+    "앱튼주식",
+    "앱튼매수이유",
+    "급등주",
+    "급등주투자"
+   ],
+   "reading_minutes": 6
+  },
+  {
+   "id": "whfotkd12-224510238041",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "whfotkd12",
+   "blogger_name": "밥값만 벌자",
+   "platform": "네이버블로그",
+   "title": "우리 부부가 LH신혼부부 전세임대로 사는 이유 : 월 주거비 30만원으로 내 집 마련 준비하기",
+   "url": "https://blog.naver.com/whfotkd12/224510238041",
+   "published_at": "2026-12-09T19:28:11+09:00",
+   "published_date": "2026-12-09",
+   "summary": "결혼을 준비하면서 가장 현실적으로 고민하게 되는 부분이 바로 주거 문제인 것 같아요. 저희 부부도 신혼집을 어떻게 마련할지 고민했고, 최종적으로 LH 신혼부부 전세임대를 선택하게 되었어요.",
+   "char_count": 6062,
+   "char_count_no_space": 4712,
+   "heading_count": 12,
+   "image_count": 8,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "LH신혼부부전세임대",
+    "LH전세임대",
+    "신혼부부전세임대",
+    "신혼부부전세임대신청방법",
+    "LH청약플러스"
+   ],
+   "reading_minutes": 12
+  },
+  {
+   "id": "whfotkd12-224510185533",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "whfotkd12",
+   "blogger_name": "밥값만 벌자",
+   "platform": "네이버블로그",
+   "title": "요즘 사회초년생 월급 얼마 받을까? : 2026년 첫 월급, 연봉 상승률과 자취생 저축 방법",
+   "url": "https://blog.naver.com/whfotkd12/224510185533",
+   "published_at": "2026-12-09T18:32:57+09:00",
+   "published_date": "2026-12-09",
+   "summary": "취업을 준비하거나 첫 직장에 입사하면 다른 사회초년생들은 월급을 얼마나 받는지 궁금해지죠. 자취하면서 돈을 모을 수 있을지..고민하게 되고요. 오늘은 공식 통계를 바탕으로 사회초년생의 월급과 취업 현황, 연봉 상승률, 현실적인 저축 방법을 정리해 볼게요.",
+   "char_count": 3247,
+   "char_count_no_space": 2587,
+   "heading_count": 8,
+   "image_count": 5,
+   "title_pattern": "질문형",
+   "keywords": [
+    "사회초년생",
+    "사회초년생월급",
+    "첫월급",
+    "2026년월급",
+    "신입사원연봉"
+   ],
+   "reading_minutes": 7
+  },
+  {
+   "id": "moneygrove-224509277903",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "moneygrove",
+   "blogger_name": "moneygrove님의 블로그",
+   "platform": "네이버블로그",
+   "title": "배당 ETF \"분배율만 보면 되나\" 하나운용 첫 커버드콜 상장에 숨은 변수",
+   "url": "https://blog.naver.com/moneygrove/224509277903",
+   "published_at": "2026-12-09T16:50:00+09:00",
+   "published_date": "2026-12-09",
+   "summary": "월배당 ETF, 분배율만 보면 되는 걸까요 오늘은 하나자산운용 신상품의 확정 여부, ETF 세금 차이, 고르는 기준 세 가지를 정리해 볼게요 정보를 읽고 정리한 글이라 투자 권유는 아니에요 출처: 뉴시스 (newsis.com) 기사 사진 신상품, 어디까지 확정일까 출처: whitepaper.co.kr (whitepaper.co.kr) 기사 사진 하나자산운용은 8일 첫 커버드콜 ETF인 1Q 200커버드콜액티브를 신규…",
+   "char_count": 2236,
+   "char_count_no_space": 1698,
+   "heading_count": 12,
+   "image_count": 4,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "배당ETF",
+    "월배당ETF",
+    "커버드콜ETF",
+    "하나자산운용",
+    "1Q200커버드콜액티브"
+   ],
+   "reading_minutes": 4
+  },
+  {
+   "id": "lalaranee-224509903771",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "lalaranee",
+   "blogger_name": "아이원트모어",
+   "platform": "네이버블로그",
+   "title": "금리 “내 적금은 왜 그대로지?”…회사채 ETF 순자산 1.4조, 주목받는 이유",
+   "url": "https://blog.naver.com/lalaranee/224509903771",
+   "published_at": "2026-12-09T14:53:33+09:00",
+   "published_date": "2026-12-09",
+   "summary": "기준금리가 올랐다는 소식에 은행 앱을 열어봤는데, 내 적금 금리는 그대로예요. 그런데 회사채 ETF 두 종의 순자산은 1조 4천억 원을 넘었다고 하죠. 사진=위키미디어 공용, Mostly1, Public domain 기준금리가 올라도 내 적금은 그대로?",
+   "char_count": 1848,
+   "char_count_no_space": 1419,
+   "heading_count": 10,
+   "image_count": 6,
+   "title_pattern": "질문형",
+   "keywords": [
+    "금리",
+    "기준금리",
+    "금리인상",
+    "한국은행",
+    "적금"
+   ],
+   "reading_minutes": 4
+  },
+  {
+   "id": "the_hye_jin-224509787761",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "the_hye_jin",
+   "blogger_name": "열달로그의 돈버는 경제노트",
+   "platform": "네이버블로그",
+   "title": "\"애가 비번 찾아 440만원 썼다는데\" 그래도 자녀 증여한도 챙기며 모읍니다",
+   "url": "https://blog.naver.com/the_hye_jin/224509787761",
+   "published_at": "2026-12-09T13:26:02+09:00",
+   "published_date": "2026-12-09",
+   "summary": "아이가 자기 명의로 된 통장의 비밀번호를 알아내 한 달 동안 440만원을 썼다는 사연을 봤다. 우리도 아이 계좌에 돈을 모아주고 있어서 그런지 남 일 같지 않았다. 오늘은 그 이유와 함께, 자녀 증여한도 계산해서 모으는 방법까지 정리해 봤다.",
+   "char_count": 1927,
+   "char_count_no_space": 1453,
+   "heading_count": 8,
+   "image_count": 10,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "자녀증여한도",
+    "자녀증여",
+    "증여한도",
+    "생활재테크",
+    "돈을"
+   ],
+   "reading_minutes": 4
+  },
+  {
+   "id": "moneygrove-224506308968",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "moneygrove",
+   "blogger_name": "moneygrove님의 블로그",
+   "platform": "네이버블로그",
+   "title": "코스피 \"이거 반등 맞나요\" 이번 주 FOMC 앞두고 갈리는 시선",
+   "url": "https://blog.naver.com/moneygrove/224506308968",
+   "published_at": "2026-12-09T13:00:00+09:00",
+   "published_date": "2026-12-09",
+   "summary": "코스피가 하루 만에 5% 빠졌는데 이번 주는 어떻게 봐야 할까요. 오늘은 4일 급락에서 확정된 것 이번 주 일정, 지금 해 볼 것 세 가지를 정리해 볼게요. 확정된 것과 아닌 것 4일 코스피는 276.72포인트 내린 5241.55로 마감했어요.",
+   "char_count": 2075,
+   "char_count_no_space": 1590,
+   "heading_count": 12,
+   "image_count": 4,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "코스피",
+    "코스피급락",
+    "코스피전망",
+    "FOMC",
+    "금리인상"
+   ],
+   "reading_minutes": 4
+  },
+  {
+   "id": "divfree-224509697027",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "divfree",
+   "blogger_name": "MZ아재 배당투자",
+   "platform": "네이버블로그",
+   "title": "SCHD 4분기 배당금 확정(+배당성장 망함)",
+   "url": "https://blog.naver.com/divfree/224509697027",
+   "published_at": "2026-12-09T12:09:56+09:00",
+   "published_date": "2026-12-09",
+   "summary": "많은 투자자들이 기다리고 또 기다리던, SCHD의 4분기 배당금이 확정됐다. 4분기(12월) 배당금 : 0.2798달러 SCHD(슈드)의 4분기 배당금이 확정됐다.",
+   "char_count": 1534,
+   "char_count_no_space": 1185,
+   "heading_count": 0,
+   "image_count": 6,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "SCHD4분기배당금",
+    "SCHD12월배당금",
+    "SCHD배당금",
+    "SCHD배당률",
+    "SCHD배당성장률"
+   ],
+   "reading_minutes": 3
+  },
+  {
+   "id": "the_hye_jin-224509656472",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "the_hye_jin",
+   "blogger_name": "열달로그의 돈버는 경제노트",
+   "platform": "네이버블로그",
+   "title": "인스타 마케팅 효과 높이는 방법 계정 운영 노하우 SNS헬퍼 후기",
+   "url": "https://blog.naver.com/the_hye_jin/224509656472",
+   "published_at": "2026-12-09T11:38:34+09:00",
+   "published_date": "2026-12-09",
+   "summary": "광고 포함 온라인에서 브랜드를 운영하다 보면 사진을 예쁘게 찍는 것만으로는 부족하다는 생각이 들 때가 있다. 예를 들어 반려동물 산책 용품을 판매한다고 했을 때, 제품 사진을 열심히 올리는 것도 물론 중요하지만 고객이 어떤 부분을 궁금해하는지 아는 것도 중요하다. 인스타 마케팅 역시 단순히 게시물을 많이 올리는 것보다 사람들이 관심을 갖고 행동하도록 만드는 과정이 중요하다.",
+   "char_count": 2601,
+   "char_count_no_space": 1969,
+   "heading_count": 8,
+   "image_count": 17,
+   "title_pattern": "후기·경험형",
+   "keywords": [
+    "인스타그램마케팅",
+    "인스타마케팅",
+    "생활재테크",
+    "인스타",
+    "팔로워"
+   ],
+   "reading_minutes": 5
+  },
+  {
+   "id": "moneygrove-224509166637",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "moneygrove",
+   "blogger_name": "moneygrove님의 블로그",
+   "platform": "네이버블로그",
+   "title": "삼성전자 주가 \"목표가는 높다는데\" 거래대금 23%가 말해주는 것",
+   "url": "https://blog.naver.com/moneygrove/224509166637",
+   "published_at": "2026-12-09T10:00:00+09:00",
+   "published_date": "2026-12-09",
+   "summary": "삼성전자 주가가 20만원을 넘었다가 다시 18만원대로 내려왔어요. 목표주가는 왜 이렇게 서로 다를까요. 출처: 뉴시스 (newsis.com) 기사 사진 20만원 회복 뒤 18만원대로 출처: inews24.com (inews24.com) 기사 사진 삼성전자는 12월 3일에 직전 거래일 대비 5,500원 상승해 20만 1,000원에 마감했어요.",
+   "char_count": 2718,
+   "char_count_no_space": 2086,
+   "heading_count": 12,
+   "image_count": 5,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "삼성전자주가",
+    "삼성전자",
+    "삼성전자목표주가",
+    "반도체주",
+    "HBM4"
+   ],
+   "reading_minutes": 5
+  },
+  {
+   "id": "moneygrove-224506281534",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "moneygrove",
+   "blogger_name": "moneygrove님의 블로그",
+   "platform": "네이버블로그",
+   "title": "코스피 \"또 흔들리나 불안한데\" 12월 10일 한날에 겹친 일정이 무려..",
+   "url": "https://blog.naver.com/moneygrove/224506281534",
+   "published_at": "2026-12-09T07:10:00+09:00",
+   "published_date": "2026-12-09",
+   "summary": "하루에 5% 넘게 빠졌는데 한 주로는 올랐다니 어떻게 된 걸까요 오늘은 확정된 숫자와 엇갈린 숫자 다음 주 일정을 정리해 볼게요 출처: yonhapnewstv.co.kr (yonhapnewstv.co.kr) 기사 사진 지난주 확정된 숫자부터 출처: yonhapnewstv.co.kr (yonhapnewstv.co.kr) 기사 사진 12월 4일 코스피는 276.72포인트 5.01% 내린 5241.55로 마감했어요 코스닥도…",
+   "char_count": 2540,
+   "char_count_no_space": 1954,
+   "heading_count": 12,
+   "image_count": 5,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "코스피",
+    "코스피전망",
+    "FOMC",
+    "미국금리",
+    "브로드컴"
+   ],
+   "reading_minutes": 5
+  },
   {
    "id": "minpro38-224509032899",
    "field": "finance",
@@ -60,32 +476,6 @@
    "reading_minutes": 6
   },
   {
-   "id": "whfotkd12-224509179244",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "whfotkd12",
-   "blogger_name": "밥값만 벌자",
-   "platform": "네이버블로그",
-   "title": "삼성전자 주주라면 꼭 알아야할 3가지 : 2027년 삼성전자 주가 전망",
-   "url": "https://blog.naver.com/whfotkd12/224509179244",
-   "published_at": "2026-12-08T23:25:05+09:00",
-   "published_date": "2026-12-08",
-   "summary": "삼성전자가 2026년 들어 기록적인 실적을 보여주고 있어요. 하지만 삼성전자의 주주라면 지금 얼마나 많은 돈을 벌고 있는지보다 한 가지 더 중요한 질문을 던져야 한다고 생각해요. 삼성전자는 10월 29일 발표한 2026년 3분기 실적에서 연결 매출액 195.3조원, 영업이익 107.4조원을 기록했어요.",
-   "char_count": 5424,
-   "char_count_no_space": 4248,
-   "heading_count": 8,
-   "image_count": 6,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "삼성전자",
-    "삼성전자주가",
-    "삼성전자주가전망",
-    "삼성전자2027년전망",
-    "삼성전자실적"
-   ],
-   "reading_minutes": 11
-  },
-  {
    "id": "lalaranee-224509116421",
    "field": "finance",
    "field_label": "재테크 · 주식 · 코인",
@@ -108,6 +498,32 @@
     "삼성전자목표주가",
     "삼성전자급락",
     "반도체주"
+   ],
+   "reading_minutes": 4
+  },
+  {
+   "id": "the_hye_jin-224509102795",
+   "field": "finance",
+   "field_label": "재테크 · 주식 · 코인",
+   "blogger_id": "the_hye_jin",
+   "blogger_name": "열달로그의 돈버는 경제노트",
+   "platform": "네이버블로그",
+   "title": "삼쩜삼 병원비 환급 \"남편은 0원, 나는 돌려받는다\" 의료비 수수료 결제 후기",
+   "url": "https://blog.naver.com/the_hye_jin/224509102795",
+   "published_at": "2026-12-08T22:12:43+09:00",
+   "published_date": "2026-12-08",
+   "summary": "나는 종합소득세 환급을 할 때 삼쩜삼을 이용해서 카카오톡 친구 추가가 되어 있다. 그런데 얼마 전 삼쩜삼에서 병원비 환급이 가능하다고 이어서 진행하라는 알림이 왔다. 평소 삼쩜삼을 잘 이용했던지라 일단 수수료를 결제했고!",
+   "char_count": 1929,
+   "char_count_no_space": 1463,
+   "heading_count": 8,
+   "image_count": 14,
+   "title_pattern": "후기·경험형",
+   "keywords": [
+    "삼쩜삼",
+    "삼쩜삼병원비환급",
+    "삼쩜삼환급",
+    "삼쩜삼환급후기",
+    "삼쩜삼수수료"
    ],
    "reading_minutes": 4
   },
@@ -164,32 +580,6 @@
    "reading_minutes": 6
   },
   {
-   "id": "moneygrove-224506231941",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "moneygrove",
-   "blogger_name": "moneygrove님의 블로그",
-   "platform": "네이버블로그",
-   "title": "코스피 '5%대 급락은 왜 났나', 외국인 순매수 속에 숨은 진짜 변수",
-   "url": "https://blog.naver.com/moneygrove/224506231941",
-   "published_at": "2026-12-08T20:50:00+09:00",
-   "published_date": "2026-12-08",
-   "summary": "주간으로는 크게 올랐는데 왜 불안하다는 말이 나올까요. 오늘은 지난주 시황과 다음 주 일정 지금 해 볼 것 세 가지를 정리해 볼게요. 코스피는 11월 30일부터 12월 4일까지 6.63% 올랐어요.",
-   "char_count": 2914,
-   "char_count_no_space": 2242,
-   "heading_count": 12,
-   "image_count": 3,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "코스피",
-    "코스피전망",
-    "주간증시",
-    "FOMC",
-    "CPI"
-   ],
-   "reading_minutes": 6
-  },
-  {
    "id": "divfree-224508927812",
    "field": "finance",
    "field_label": "재테크 · 주식 · 코인",
@@ -216,82 +606,56 @@
    "reading_minutes": 4
   },
   {
-   "id": "moneygrove-224506445429",
+   "id": "the_hye_jin-224508763146",
    "field": "finance",
    "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "moneygrove",
-   "blogger_name": "moneygrove님의 블로그",
+   "blogger_id": "the_hye_jin",
+   "blogger_name": "열달로그의 돈버는 경제노트",
    "platform": "네이버블로그",
-   "title": "금리 \"나는 변동금리 쪽인데\" 다음 이자 변경 시점에 달린 한 가지",
-   "url": "https://blog.naver.com/moneygrove/224506445429",
-   "published_at": "2026-12-08T18:10:00+09:00",
+   "title": "다비오 인터엑스 수요예측 \"어디 청약해야 수익 날까\" 내 선택은?",
+   "url": "https://blog.naver.com/the_hye_jin/224508763146",
+   "published_at": "2026-12-08T17:00:54+09:00",
    "published_date": "2026-12-08",
-   "summary": "금리가 올랐다는데 내 예금과 대출엔 무슨 일이 생기는지 궁금하셨을 거예요 오늘은 확정된 사실과 아직 전망인 것 예금을 맡기는 방법 대출자가 확인할 것까지 세 가지를 정리해 볼게요 확정된 것과 아직인 것 출처: SBS (biz.sbs.co.kr) 기사 사진 11월 26일 한국은행 금융통화위원회가 기준금리를 연 3.00%에서 3.25%로 0.25%p 올렸어요 이 인상은 확정이에요 추가 인상과 고금리 장기화는 아직 전망 단계예요…",
-   "char_count": 2454,
-   "char_count_no_space": 1870,
-   "heading_count": 12,
-   "image_count": 3,
-   "title_pattern": "정보·가이드형",
+   "summary": "12.9(수) - 12.10(목) 공모주 2종목이 동시에 청약을 진행한다. 최근 상장일 공모가를 하회한 종목들이 많아 꼼꼼하게 분석하는 과정이 필요하다. 9년 차 공모주 투자자인 내가 다비오 vs 인터엑스 수요예측 살펴보고 어디 청약하기로 했는지 정리해 봤다.",
+   "char_count": 1881,
+   "char_count_no_space": 1444,
+   "heading_count": 8,
+   "image_count": 10,
+   "title_pattern": "질문형",
    "keywords": [
-    "금리",
-    "기준금리",
-    "기준금리인상",
-    "한국은행",
-    "금통위"
-   ],
-   "reading_minutes": 5
-  },
-  {
-   "id": "moneygrove-224506164740",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "moneygrove",
-   "blogger_name": "moneygrove님의 블로그",
-   "platform": "네이버블로그",
-   "title": "금리 \"6개월씩 나눌까 1년 묶을까\" FOMC 발표 직전 벌어질 일",
-   "url": "https://blog.naver.com/moneygrove/224506164740",
-   "published_at": "2026-12-08T15:30:00+09:00",
-   "published_date": "2026-12-08",
-   "summary": "기준금리가 올랐다는데 내 예금과 대출은 어떻게 될까요. 오늘은 예금금리 흐름, 6개월 두 번과 1년 비교 대출자가 확인할 점 세 가지를 정리해 볼게요. 확정된 것과 아직 모르는 것 출처: kookje.co.kr (kookje.co.kr) 기사 사진 한국은행 금융통화위원회가 지난달 26일 기준금리를 연 3.00%에서 3.25%로 0.25%p 올렸어요.",
-   "char_count": 2110,
-   "char_count_no_space": 1627,
-   "heading_count": 12,
-   "image_count": 3,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "금리",
-    "기준금리",
-    "예금금리",
-    "정기예금",
-    "적금"
+    "다비오",
+    "다비오수요예측",
+    "인터엑스",
+    "인터엑스수요예측",
+    "공모주"
    ],
    "reading_minutes": 4
   },
   {
-   "id": "whfotkd12-224508518473",
+   "id": "the_hye_jin-224508724154",
    "field": "finance",
    "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "whfotkd12",
-   "blogger_name": "밥값만 벌자",
+   "blogger_id": "the_hye_jin",
+   "blogger_name": "열달로그의 돈버는 경제노트",
    "platform": "네이버블로그",
-   "title": "내가 주식으로 2,500만원을 잃고 느낀 것들",
-   "url": "https://blog.naver.com/whfotkd12/224508518473",
-   "published_at": "2026-12-08T14:00:36+09:00",
+   "title": "사이버보안 관련주 급등 \"해킹 공포가 호재였다.\" ETF 수익률 81%",
+   "url": "https://blog.naver.com/the_hye_jin/224508724154",
+   "published_at": "2026-12-08T16:31:08+09:00",
    "published_date": "2026-12-08",
-   "summary": "저는 주식 투자를 하면서 2,500만원이라는 돈을 잃은 경험이 있어요. 누군가에게는 크지 않은 돈일 수도 있지만, 평범한 직장인에게는 매달 꾸준히 저축해도 모으기까지 상당한 시간이 걸리는 금액이죠.",
-   "char_count": 4626,
-   "char_count_no_space": 3527,
-   "heading_count": 14,
+   "summary": "LG에너지솔루션의 전 세계 공장 15개가 해킹 한 번에 멈췄다. 그리고 글을 쓰기 바로 직전, 나에게도 문자로 \"개인정보 유출\" 사과 문자가 왔다.",
+   "char_count": 2489,
+   "char_count_no_space": 1914,
+   "heading_count": 8,
    "image_count": 8,
    "title_pattern": "정보·가이드형",
    "keywords": [
-    "주식투자",
-    "주식손실",
-    "주식투자실패",
-    "주식투자후기",
-    "2500만원손실"
+    "사이버보안관련주",
+    "보안주",
+    "사이버보안주",
+    "보안관련주",
+    "사이버보안ETF"
    ],
-   "reading_minutes": 9
+   "reading_minutes": 5
   },
   {
    "id": "divfree-224508479120",
@@ -320,110 +684,6 @@
    "reading_minutes": 3
   },
   {
-   "id": "whfotkd12-224508466134",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "whfotkd12",
-   "blogger_name": "밥값만 벌자",
-   "platform": "네이버블로그",
-   "title": "신혼부부 외벌이 월급 300만 원으로 3억 아파트 사도 괜찮을까?",
-   "url": "https://blog.naver.com/whfotkd12/224508466134",
-   "published_at": "2026-12-08T13:19:16+09:00",
-   "published_date": "2026-12-08",
-   "summary": "요즘 제 고민 중 하나는 내 집 마련이에요. 결혼하고 나니 혼자 살 때와는 미래를 바라보는 시선이 많이 달라진 것 같아요. 3억 원대 아파트가 마음에 들어도, 외벌이로 대출 원리금과 생활비를 모두 감당할 수 있을까요?",
-   "char_count": 5088,
-   "char_count_no_space": 3934,
-   "heading_count": 14,
-   "image_count": 9,
-   "title_pattern": "질문형",
-   "keywords": [
-    "신혼부부",
-    "신혼부부내집마련",
-    "외벌이",
-    "외벌이월급300만원",
-    "월급300만원"
-   ],
-   "reading_minutes": 10
-  },
-  {
-   "id": "whfotkd12-224508321361",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "whfotkd12",
-   "blogger_name": "밥값만 벌자",
-   "platform": "네이버블로그",
-   "title": "테슬라 주가 급락의 이유 : 스페이스 X 합병 무산, 지금 위기일까 저점매수 기회일까?",
-   "url": "https://blog.naver.com/whfotkd12/224508321361",
-   "published_at": "2026-12-08T11:24:10+09:00",
-   "published_date": "2026-12-08",
-   "summary": "미국 증시에서 테슬라 주가가 하루 만에 10% 넘게 하락했어요. 현지시간 12월 7일 테슬라는 전 거래일보다 10.36% 하락한 368.12달러에 거래를 마쳤는데요. 가장 직접적인 원인은 테슬라와 스페이스X의 합병 협상 종료 소식이었어요.",
-   "char_count": 5071,
-   "char_count_no_space": 3984,
-   "heading_count": 14,
-   "image_count": 9,
-   "title_pattern": "질문형",
-   "keywords": [
-    "테슬라",
-    "테슬라주가",
-    "테슬라주가전망",
-    "테슬라급락",
-    "테슬라하락이유"
-   ],
-   "reading_minutes": 10
-  },
-  {
-   "id": "moneygrove-224506440408",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "moneygrove",
-   "blogger_name": "moneygrove님의 블로그",
-   "platform": "네이버블로그",
-   "title": "금리 \"나만 늦었나\" 연준 발표 앞두고 변동금리 대출자가 놓친 것",
-   "url": "https://blog.naver.com/moneygrove/224506440408",
-   "published_at": "2026-12-08T11:10:00+09:00",
-   "published_date": "2026-12-08",
-   "summary": "금리가 또 올랐다는데 내 예금과 대출은 어떻게 되는 걸까요 오늘은 확정된 것과 아직 아닌 것 예금 재예치 계산, 대출 이자 점검까지 세 가지를 정리해 볼게요 출처: wowtv.co.kr (wowtv.co.kr) 기사 사진 확정된 것과 아직 아닌 것 출처: 이데일리 (edaily.co.kr) 기사 사진 확정된 것은 한국은행 인상이에요 11월 26일 금융통화위원회가 기준금리를 연 3.00%에서 3.25%로 0.25%p 올렸어요…",
-   "char_count": 2778,
-   "char_count_no_space": 2129,
-   "heading_count": 12,
-   "image_count": 4,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "금리",
-    "기준금리",
-    "한국은행",
-    "기준금리인상",
-    "FOMC"
-   ],
-   "reading_minutes": 6
-  },
-  {
-   "id": "whfotkd12-224508264788",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "whfotkd12",
-   "blogger_name": "밥값만 벌자",
-   "platform": "네이버블로그",
-   "title": "에이엘로봇 주가 전망 : 공모가 대비 반토막 후 17,500원대로 반등!, 다시 살아날 수 있을까?",
-   "url": "https://blog.naver.com/whfotkd12/224508264788",
-   "published_at": "2026-12-08T10:45:39+09:00",
-   "published_date": "2026-12-08",
-   "summary": "지난 11월 코스닥에 상장한 에이엘로봇(471800)은 공모주 청약 당시 높은 경쟁률을 기록했지만, 상장 첫날부터 공모가를 밑돌며 하락세를 이어갔어요. 공모가 17,600원에서 한때 종가 기준 9,160원까지 하락했는데요.",
-   "char_count": 5870,
-   "char_count_no_space": 4644,
-   "heading_count": 14,
-   "image_count": 8,
-   "title_pattern": "질문형",
-   "keywords": [
-    "에이엘로봇",
-    "에이엘로봇주가",
-    "에이엘로봇주가전망",
-    "471800",
-    "에이엘로봇공모가"
-   ],
-   "reading_minutes": 12
-  },
-  {
    "id": "divfree-224508150430",
    "field": "finance",
    "field_label": "재테크 · 주식 · 코인",
@@ -448,32 +708,6 @@
     "SCHD12월배당금"
    ],
    "reading_minutes": 1
-  },
-  {
-   "id": "moneygrove-224506027687",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "moneygrove",
-   "blogger_name": "moneygrove님의 블로그",
-   "platform": "네이버블로그",
-   "title": "금리 '예금 갈아타야 하나', 6개월과 1년 사이 진짜 갈림길",
-   "url": "https://blog.naver.com/moneygrove/224506027687",
-   "published_at": "2026-12-08T07:50:00+09:00",
-   "published_date": "2026-12-08",
-   "summary": "기준금리가 올랐다는데 예금은 어디가 좋을까요 대출이자는 얼마나 늘어날까요 오늘은 예금 금리 변화, 6개월과 1년 비교 대출 이자 점검 세 가지를 정리해 볼게요 출처: wowtv.co.kr (wowtv.co.kr) 기사 사진 확정된 것과 아직인 것 출처: newsway.co.kr (newsway.co.kr) 기사 사진 한국은행이 11월 26일 기준금리를 연 3.00%에서 3.25%로 올렸다고 보도됐어요 다만 한국은행 공식…",
-   "char_count": 2410,
-   "char_count_no_space": 1858,
-   "heading_count": 14,
-   "image_count": 5,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "금리",
-    "기준금리",
-    "예금금리",
-    "적금금리",
-    "한국은행"
-   ],
-   "reading_minutes": 5
   },
   {
    "id": "minpro38-224507667487",
@@ -658,84 +892,6 @@
    "reading_minutes": 4
   },
   {
-   "id": "minpro38-224506300252",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "minpro38",
-   "blogger_name": "쌈짓돈 투자하는 민프로38",
-   "platform": "네이버블로그",
-   "title": "코스피200 정기변경 12월 11일, 편입 11종목과 내 RISE 200에서 바뀌는 것",
-   "url": "https://blog.naver.com/minpro38/224506300252",
-   "published_at": "2026-12-07T04:50:00+09:00",
-   "published_date": "2026-12-07",
-   "summary": "코스피200은 유가증권시장 상장 종목 중에서 시가총액과 거래 유동성, 업종 대표성을 따져 고른 200개 종목으로 만든 대표 지수입니다. 시가총액이 클수록 비중이 커지는 방식이라 지금은 삼성전자와 SK하이닉스 두 종목만으로 지수 비중의 절반 넘게 차지하고 있습니다. 한국거래소는 매년 6월과 12월 두 차례 코스피200 구성 종목을 점검해 기준에 못 미치는 종목을 빼고 그 자리에 새 종목을 넣습니다.",
-   "char_count": 3444,
-   "char_count_no_space": 2684,
-   "heading_count": 15,
-   "image_count": 8,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "코스피200",
-    "코스피200정기변경일",
-    "코스피200정기변경",
-    "코스피200변경",
-    "주식 공부"
-   ],
-   "reading_minutes": 7
-  },
-  {
-   "id": "by-habit-224506458703",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "by-habit",
-   "blogger_name": "이우유의 머니 패스포트",
-   "platform": "네이버블로그",
-   "title": "주식 장기투자 기준 몇 년? 6개월도 길다는 요즘 투자자들",
-   "url": "https://blog.naver.com/by-habit/224506458703",
-   "published_at": "2026-12-06T22:20:14+09:00",
-   "published_date": "2026-12-06",
-   "summary": "장기투자라고 하면 10년, 짧아도 5년 정도는 생각해야 하는 줄 알았다. 그런데 요즘 투자 관련 글을 읽다 보면 6개월이나 1년 정도 보유한 것도 장기투자라고 표현하는 경우가 종종 보인다. 상하이 중국증권박물관 내가 생각하는 장기투자의 기준이 너무 긴 걸까?",
-   "char_count": 2527,
-   "char_count_no_space": 1938,
-   "heading_count": 3,
-   "image_count": 9,
-   "title_pattern": "질문형",
-   "keywords": [
-    "주식장기투자",
-    "장기투자",
-    "장기투자기준",
-    "장기투자기간",
-    "주식보유기간"
-   ],
-   "reading_minutes": 5
-  },
-  {
-   "id": "marketv.tistory.com-247",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "marketv.tistory.com",
-   "blogger_name": "인생 승리에 도움되는 \n아이템 상점",
-   "platform": "티스토리",
-   "title": "비트코인 4만 달러 붕괴 위기 양자컴퓨터 공포가 만든 일주일 정리",
-   "url": "https://marketv.tistory.com/247",
-   "published_at": "2026-12-06T17:10:26+09:00",
-   "published_date": "2026-12-06",
-   "summary": "주말 아침 가상자산 앱을 열었다가 숫자를 몇 번 다시 봤다. 지난주 7천만원대이던 비트코인이 5천만원대 후반까지 내려와 있었다.",
-   "char_count": 5717,
-   "char_count_no_space": 4316,
-   "heading_count": 11,
-   "image_count": 1,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "오늘의 핫이슈",
-    "가상자산 시장",
-    "비트코인 4만달러",
-    "비트코인 급락",
-    "비트코인 시세"
-   ],
-   "reading_minutes": 11
-  },
-  {
    "id": "lalaranee-224506129929",
    "field": "finance",
    "field_label": "재테크 · 주식 · 코인",
@@ -758,32 +914,6 @@
     "예적금",
     "자산관리",
     "코스피상승"
-   ],
-   "reading_minutes": 3
-  },
-  {
-   "id": "divfree-224505965384",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "divfree",
-   "blogger_name": "MZ아재 배당투자",
-   "platform": "네이버블로그",
-   "title": "고점에 물렸어? 자식에게 물려줘!",
-   "url": "https://blog.naver.com/divfree/224505965384",
-   "published_at": "2026-12-06T13:25:16+09:00",
-   "published_date": "2026-12-06",
-   "summary": "삼성전자 37만원, 하이닉스 298만원. 올해 6월, 지금으로부터 겨우 6개월 전 주가다.",
-   "char_count": 1679,
-   "char_count_no_space": 1288,
-   "heading_count": 0,
-   "image_count": 3,
-   "title_pattern": "질문형",
-   "keywords": [
-    "대대손손매매법",
-    "우정잉주식",
-    "반도체ETF",
-    "삼성전자주가",
-    "하이닉스주가"
    ],
    "reading_minutes": 3
   },
@@ -812,58 +942,6 @@
     "D램가격"
    ],
    "reading_minutes": 7
-  },
-  {
-   "id": "marketv.tistory.com-245",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "marketv.tistory.com",
-   "blogger_name": "인생 승리에 도움되는 \n아이템 상점",
-   "platform": "티스토리",
-   "title": "2027년 최저임금 1만 700원 국민연금 10% 월급명세서에서 달라지는 것",
-   "url": "https://marketv.tistory.com/245",
-   "published_at": "2026-12-06T07:11:49+09:00",
-   "published_date": "2026-12-06",
-   "summary": "12월 첫 주말에 내년 급여 계산을 다시 해봤다. 연말정산 준비를 하다가 1월 월급명세서가 어떻게 바뀌는지 물어보는 지인이 있어서, 확정된 숫자만 골라 정리했다.",
-   "char_count": 5158,
-   "char_count_no_space": 4019,
-   "heading_count": 10,
-   "image_count": 1,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "2027 4대보험료",
-    "2027 최저임금",
-    "고용보험 가입 기준",
-    "국민연금 보험료율",
-    "실업급여 하한액"
-   ],
-   "reading_minutes": 10
-  },
-  {
-   "id": "marketv.tistory.com-242",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "marketv.tistory.com",
-   "blogger_name": "인생 승리에 도움되는 \n아이템 상점",
-   "platform": "티스토리",
-   "title": "산업은행도 뚫린 은행권 해킹 8곳 내 정보 유출 확인법과 지금 챙길 것",
-   "url": "https://marketv.tistory.com/242",
-   "published_at": "2026-12-05T17:11:09+09:00",
-   "published_date": "2026-12-05",
-   "summary": "금요일 저녁에 날아온 국책은행 소식 9월 말 신한은행을 시작으로 은행권 개인정보 유출이 두 달 넘게 이어지던 중, 이번에는 국책은행인 한국산업은행 이름이 올랐습니다. 산업은행은 3일 퇴직연금·뱅킹 시스템에서 비정상 외부 접근 정황을 확인하고 해당 IP를 차단하는 등 긴급 조치를 했다고 4일 밝혔습니다.",
-   "char_count": 5438,
-   "char_count_no_space": 4187,
-   "heading_count": 11,
-   "image_count": 0,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "개인정보 유출 확인",
-    "개인정보노출자 사고예방시스템",
-    "내계좌 한눈에",
-    "보이스피싱 예방",
-    "산업은행 해킹"
-   ],
-   "reading_minutes": 11
   },
   {
    "id": "10get-224504964163",
@@ -996,32 +1074,6 @@
    "reading_minutes": 7
   },
   {
-   "id": "marketv.tistory.com-232",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "marketv.tistory.com",
-   "blogger_name": "인생 승리에 도움되는 \n아이템 상점",
-   "platform": "티스토리",
-   "title": "2027 서민&middot;청년 금융지원 총정리: 햇살론 이자 50% 환급&middot;민생지킴대출&middot;새출발기금 연장",
-   "url": "https://marketv.tistory.com/232",
-   "published_at": "2026-12-03T17:14:17+09:00",
-   "published_date": "2026-12-03",
-   "summary": "금리가 조금씩 내려가는 흐름이 보인다고는 해도, 당장 매달 빠져나가는 대출 이자와 장사 자금, 그리고 빠듯한 월급에서 목돈을 모으는 일은 여전히 버겁습니다. 특히 제도권 은행 문턱에서 한 번 거절당하고 나면 어디서부터 다시 알아봐야 할지 막막해지기 쉽습니다.",
-   "char_count": 7106,
-   "char_count_no_space": 5502,
-   "heading_count": 7,
-   "image_count": 1,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "2027금융지원",
-    "금융위예산",
-    "민생지킴대출",
-    "새출발기금연장",
-    "서민금융"
-   ],
-   "reading_minutes": 14
-  },
-  {
    "id": "sogon90.tistory.com-647",
    "field": "finance",
    "field_label": "재테크 · 주식 · 코인",
@@ -1046,32 +1098,6 @@
     "주식주문"
    ],
    "reading_minutes": 4
-  },
-  {
-   "id": "marketv.tistory.com-231",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "marketv.tistory.com",
-   "blogger_name": "인생 승리에 도움되는 \n아이템 상점",
-   "platform": "티스토리",
-   "title": "2027 세법 개정안 국회 통과 총정리: 월세 세액공제 1,400만원&middot;1주택 종부세 14억&middot;코인 과세 2029년 유예",
-   "url": "https://marketv.tistory.com/231",
-   "published_at": "2026-12-03T07:09:17+09:00",
-   "published_date": "2026-12-03",
-   "summary": "연말이 다가오면 직장인과 자영업자, 그리고 집을 가진 사람이나 월세를 내는 사람 모두 내년 세금이 어떻게 바뀔지 신경이 쓰이기 마련입니다. 어제 밤, 그러니까 2026년 12월 2일 늦은 시각에 국회 본회의에서 내년도 예산안과 함께 굵직한 세법 개정안이 통과됐습니다.",
-   "char_count": 5586,
-   "char_count_no_space": 4296,
-   "heading_count": 7,
-   "image_count": 1,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "1주택 종부세",
-    "2027 세법개정안",
-    "가상자산 과세 유예",
-    "다주택자 양도세",
-    "양도세 장특공제"
-   ],
-   "reading_minutes": 11
   },
   {
    "id": "sogon90.tistory.com-646",
@@ -1204,32 +1230,6 @@
    "reading_minutes": 4
   },
   {
-   "id": "lalaranee-224495011102",
-   "field": "finance",
-   "field_label": "재테크 · 주식 · 코인",
-   "blogger_id": "lalaranee",
-   "blogger_name": "아이원트모어",
-   "platform": "네이버블로그",
-   "title": "\"13년 모은 결혼자금이…\" 주식으로 3억 넘게 손실 본 30대",
-   "url": "https://blog.naver.com/lalaranee/224495011102",
-   "published_at": "2026-11-27T20:18:52+09:00",
-   "published_date": "2026-11-27",
-   "summary": "13년 동안 열심히 모은 결혼자금이 몇 달 사이 절반 넘게 줄어든다면 어떤 기분일까요? 최근 국내 증시가 크게 출렁이면서 주식 투자로 손실을 본 투자자들의 사연이 잇따라 전해지고 있어요. 13년 동안 모은 결혼자금 5억 원대 직장인 익명 커뮤니티 블라인드에 올라온 한 투자자의 사연이에요.",
-   "char_count": 2094,
-   "char_count_no_space": 1600,
-   "heading_count": 10,
-   "image_count": 3,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "주식투자",
-    "주식투자손실",
-    "주식손실",
-    "결혼자금",
-    "코스피"
-   ],
-   "reading_minutes": 4
-  },
-  {
    "id": "sogon90.tistory.com-643",
    "field": "finance",
    "field_label": "재테크 · 주식 · 코인",
@@ -1334,6 +1334,344 @@
    "reading_minutes": 8
   },
   {
+   "id": "ai-webmaking.tistory.com-26252ec9fd",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "ai-webmaking.tistory.com",
+   "blogger_name": "AI로 이런 것까지 가능할까?",
+   "platform": "티스토리",
+   "title": "챗GPT 닷츠(dots) 사용법 총정리, 플러스에서도 쓰는 AI 비서 시작부터 한도까지",
+   "url": "https://ai-webmaking.tistory.com/entry/%EC%B1%97GPT-%EB%8B%B7%EC%B8%A0dots-%EC%82%AC%EC%9A%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC-%ED%94%8C%EB%9F%AC%EC%8A%A4%EC%97%90%EC%84%9C%EB%8F%84-%EC%93%B0%EB%8A%94-AI-%EB%B9%84%EC%84%9C-%EC%8B%9C%EC%9E%91%EB%B6%80%ED%84%B0-%ED%95%9C%EB%8F%84%EA%B9%8C%EC%A7%80",
+   "published_at": "2026-12-10T06:54:42+09:00",
+   "published_date": "2026-12-10",
+   "summary": "\"내가 자고 있는 사이에 AI가 알아서 일을 해놓는다면?\" 얼마 전까지는 월 수십만 원짜리 Pro 요금제에서만 가능했던 이야기예요. 그런데 2026년 12월 2일, OpenAI가 AI 비서 기능 닷츠(dots)를 챗GPT 플러스에도 열었습니다.",
+   "char_count": 3537,
+   "char_count_no_space": 2708,
+   "heading_count": 12,
+   "image_count": 3,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "AI 신기능 써보기",
+    "AI비서",
+    "ai에이전트",
+    "ChatGPTDots",
+    "닷츠사용법"
+   ],
+   "reading_minutes": 7
+  },
+  {
+   "id": "ai-siljeon-lab-224510556023",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "ai-siljeon-lab",
+   "blogger_name": "AI 실전연구소",
+   "platform": "네이버블로그",
+   "title": "네이버 AI 슬롭, 검색 상위 저품질 블로그 글 92% 감소… AI 글쓰기 괜찮을까?",
+   "url": "https://blog.naver.com/ai-siljeon-lab/224510556023",
+   "published_at": "2026-12-10T00:50:00+09:00",
+   "published_date": "2026-12-10",
+   "summary": "AI로 글을 작성하거나 이미지를 만들었다는 이유만으로 네이버 블로그에서 저품질 판정을 받는 것은 아니며, 창작자의 경험과 전문성, 독창적인 정보가 담겨 있다면 AI를 활용한 콘텐츠도 좋은 평가를 받을 수 있습니다. 2026년 12월 9일 조선일보 보도에 따르면 네이버의 새 콘텐츠 판정 시스템 도입 후 검색 상위 10위 내 저품질 블로그 콘텐츠가 92% 감소했습니다.",
+   "char_count": 3730,
+   "char_count_no_space": 2842,
+   "heading_count": 0,
+   "image_count": 6,
+   "title_pattern": "질문형",
+   "keywords": [
+    "네이버AI슬롭",
+    "AI슬롭",
+    "AI슬롭뜻",
+    "네이버블로그",
+    "블로그저품질"
+   ],
+   "reading_minutes": 7
+  },
+  {
+   "id": "wanglan.tistory.com-5ab61f79fe",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "wanglan.tistory.com",
+   "blogger_name": "AI 세상에서 살아남기",
+   "platform": "티스토리",
+   "title": "Codex CLI 0.175.0 업데이트 내용 정리 (패치노트)",
+   "url": "https://wanglan.tistory.com/entry/Codex-CLI-01750-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC-%ED%8C%A8%EC%B9%98%EB%85%B8%ED%8A%B8",
+   "published_at": "2026-12-09T23:14:27+09:00",
+   "published_date": "2026-12-09",
+   "summary": "Codex CLI 공식 변경 기록을 한국어로 정리한 개인 기록용 패치노트입니다(OpenAI와 무관). 자세한 내용은 아래 원문 링크를 참고해 주세요. 버전: 0.175.0 (직전 버전 0.174.0) 배포일: 2026년 12월 9일 원문: Codex CLI 공식 변경 기록 한눈에 보기 codex exec --cloud로 스크립트에서 Cloud 작업을 실행하고 출력을 JSON으로 스트리밍할 수 있게 되었습니다.",
+   "char_count": 1608,
+   "char_count_no_space": 1288,
+   "heading_count": 5,
+   "image_count": 2,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "AI-update-new",
+    "ai 코딩 도구",
+    "Codex",
+    "Codex 0.175.0",
+    "codex cli"
+   ],
+   "reading_minutes": 3
+  },
+  {
+   "id": "shinjungbun-224510337505",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "shinjungbun",
+   "blogger_name": "AI 생활백서",
+   "platform": "네이버블로그",
+   "title": "검열 없는 AI 챗봇 찾기 전 꼭 알아둘 위험 5가지 (개인정보·연애 의존 주의)",
+   "url": "https://blog.naver.com/shinjungbun/224510337505",
+   "published_at": "2026-12-09T21:11:11+09:00",
+   "published_date": "2026-12-09",
+   "summary": "이미지: 직접 제작 요즘 AI 남자친구, AI 대리연애 이야기가 심심치 않게 들려오죠. 밤마다 내 얘기를 끝까지 들어주고 다정하게 답해주니 빠져드는 마음, 저도 충분히 이해가 됩니다.",
+   "char_count": 1929,
+   "char_count_no_space": 1460,
+   "heading_count": 9,
+   "image_count": 3,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "검열없는AI",
+    "AI챗봇",
+    "AI남자친구",
+    "AI대리연애",
+    "개인정보보호"
+   ],
+   "reading_minutes": 4
+  },
+  {
+   "id": "shinjungbun-224507807676",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "shinjungbun",
+   "blogger_name": "AI 생활백서",
+   "platform": "네이버블로그",
+   "title": "AI 뉴스 브리핑 직접 만드는 법, 제미나이·챗GPT로 매일 아침 5분 자동화",
+   "url": "https://blog.naver.com/shinjungbun/224507807676",
+   "published_at": "2026-12-09T20:00:00+09:00",
+   "published_date": "2026-12-09",
+   "summary": "이미지: 직접 제작 아침에 눈 뜨자마자 뉴스 앱을 서너 개 열고, 관심 없는 기사만 넘기다 정작 출근 준비는 허둥지둥. 읽고 나도 머리에 남는 건 별로 없고요. 이 글에서는 제미나이와 챗GPT에서 매일 정해진 시간에 뉴스를 요약해 받는 설정 방법, 그리고 그대로 복사해 쓸 수 있는 프롬프트를 정리해 드릴게요.",
+   "char_count": 2091,
+   "char_count_no_space": 1578,
+   "heading_count": 10,
+   "image_count": 3,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "AI뉴스브리핑",
+    "제미나이",
+    "챗GPT",
+    "제미나이예약작업",
+    "챗GPT예약작업"
+   ],
+   "reading_minutes": 4
+  },
+  {
+   "id": "ai-siljeon-lab-224510198479",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "ai-siljeon-lab",
+   "blogger_name": "AI 실전연구소",
+   "platform": "네이버블로그",
+   "title": "나노바나나3 사용법, 무료 AI로 포스터 제작부터 가격 수정까지 직접 테스트",
+   "url": "https://blog.naver.com/ai-siljeon-lab/224510198479",
+   "published_at": "2026-12-09T18:46:21+09:00",
+   "published_date": "2026-12-09",
+   "summary": "AI로 만든 홍보 포스터의 가격만 바꾸고 싶다면 어떨까요? 나노바나나 3는 원하는 요소를 직접 선택해 수정할 수 있습니다.",
+   "char_count": 5207,
+   "char_count_no_space": 4005,
+   "heading_count": 4,
+   "image_count": 8,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "E8DCC8도",
+    "나노바나나3",
+    "나노바나나3사용법",
+    "나노바나나3무료",
+    "나노바나나"
+   ],
+   "reading_minutes": 10
+  },
+  {
+   "id": "shanyastory-224509765006",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "shanyastory",
+   "blogger_name": "주목, 뼈발라 IT 연구소",
+   "platform": "네이버블로그",
+   "title": "캔바 AI 코라 열렸는데, 무료로 상업용까지 써도 될까?",
+   "url": "https://blog.naver.com/shanyastory/224509765006",
+   "published_at": "2026-12-09T13:07:58+09:00",
+   "published_date": "2026-12-09",
+   "summary": "어제 밤에 블로그 썸네일 만들려고 캔바를 열었더니, 편집기 왼쪽 위에 늘 있던 Canva AI 버튼이 낯선 C 버튼으로 바뀌어 있더라고요. 눌렀더니 대화창이 열리면서 캔바가 만든 새 AI 어시스턴트 코라(Cora)가 반겼습니다.",
+   "char_count": 2976,
+   "char_count_no_space": 2238,
+   "heading_count": 5,
+   "image_count": 6,
+   "title_pattern": "질문형",
+   "keywords": [
+    "캔바AI",
+    "캔바코라",
+    "CanvaCora",
+    "캔바무료",
+    "AI디자인"
+   ],
+   "reading_minutes": 6
+  },
+  {
+   "id": "shinjungbun-224507799072",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "shinjungbun",
+   "blogger_name": "AI 생활백서",
+   "platform": "네이버블로그",
+   "title": "카카오톡 AI 챗봇 활용법, 설정부터 일상·업무 활용 예시까지",
+   "url": "https://blog.naver.com/shinjungbun/224507799072",
+   "published_at": "2026-12-09T12:00:00+09:00",
+   "published_date": "2026-12-09",
+   "summary": "이미지: 직접 제작 AI를 써 보고 싶은데 앱을 새로 깔고 가입하는 것부터 귀찮아서 미뤄 본 적 있으시죠? 그런데 매일 열어 보는 카카오톡 안에서 AI를 불러 쓸 수 있다면 이야기가 달라집니다.",
+   "char_count": 2037,
+   "char_count_no_space": 1527,
+   "heading_count": 11,
+   "image_count": 3,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "카카오톡AI",
+    "카카오톡챗봇",
+    "AI챗봇",
+    "AI활용법",
+    "카톡AI사용법"
+   ],
+   "reading_minutes": 4
+  },
+  {
+   "id": "wanglan.tistory.com-b32a6a8351",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "wanglan.tistory.com",
+   "blogger_name": "AI 세상에서 살아남기",
+   "platform": "티스토리",
+   "title": "Claude Code 2.1.340 업데이트 내용 정리 (패치노트)",
+   "url": "https://wanglan.tistory.com/entry/Claude-Code-21340-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC-%ED%8C%A8%EC%B9%98%EB%85%B8%ED%8A%B8",
+   "published_at": "2026-12-09T11:49:06+09:00",
+   "published_date": "2026-12-09",
+   "summary": "Claude Code 공식 변경 기록을 한국어로 정리한 개인 기록용 패치노트입니다(Anthropic과 무관). 자세한 내용은 아래 원문 링크를 참고해 주세요.",
+   "char_count": 6277,
+   "char_count_no_space": 4998,
+   "heading_count": 6,
+   "image_count": 2,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "AI-update-new",
+    "ai 코딩 도구",
+    "Anthropic",
+    "claude code",
+    "Claude Code 2.1.340"
+   ],
+   "reading_minutes": 13
+  },
+  {
+   "id": "shanyastory-224509465534",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "shanyastory",
+   "blogger_name": "주목, 뼈발라 IT 연구소",
+   "platform": "네이버블로그",
+   "title": "네이버 AI 비서 앱 이달 출시, 왜 피클부터 막았을까?",
+   "url": "https://blog.naver.com/shanyastory/224509465534",
+   "published_at": "2026-12-09T09:09:49+09:00",
+   "published_date": "2026-12-09",
+   "summary": "요즘 주변에서 네이버 AI 비서 이야기가 부쩍 자주 나오길래, 어제 저녁에 저도 직접 검색창부터 열어 봤습니다. 예약이나 쇼핑을 대신 해준다는 피클 로그인 연동이 막혔다는 소식이 들리자마자, 네이버가 이달 안에 자체 앱을 내놓는다는 뉴스가 쏟아지고 있더라고요.",
+   "char_count": 2920,
+   "char_count_no_space": 2178,
+   "heading_count": 3,
+   "image_count": 5,
+   "title_pattern": "질문형",
+   "keywords": [
+    "네이버AI비서",
+    "네이버AI비서앱",
+    "피클AI",
+    "카나나스페이스",
+    "카카오AI"
+   ],
+   "reading_minutes": 6
+  },
+  {
+   "id": "dlrnltnr22-224509445745",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "dlrnltnr22",
+   "blogger_name": "AI로 일 줄이는 1인 사업자",
+   "platform": "네이버블로그",
+   "title": "클로드 아티팩트로 표·웹페이지 직접 해보니, 5단계 만에 나온 결과",
+   "url": "https://blog.naver.com/dlrnltnr22/224509445745",
+   "published_at": "2026-12-09T08:49:02+09:00",
+   "published_date": "2026-12-09",
+   "summary": "아티팩트는 클로드가 만든 결과물 중에서 남에게 보여 줄 만한 걸 가리켜요. Anthropic 고객지원 문서를 보면 문서, 대시보드, 작은 인터랙티브 도구 같은 게 대화 옆 창에 따로 열리고, 그 창에서 바로 고치거나 공유할 수 있다고 나와 있습니다.",
+   "char_count": 2676,
+   "char_count_no_space": 2053,
+   "heading_count": 2,
+   "image_count": 9,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "클로드아티팩트",
+    "클로드",
+    "Claude",
+    "아티팩트사용법",
+    "AI활용"
+   ],
+   "reading_minutes": 5
+  },
+  {
+   "id": "ai_research_center-224486320163",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "ai_research_center",
+   "blogger_name": "부수입 실험실",
+   "platform": "네이버블로그",
+   "title": "AI 대본 쓰기, 40분 유튜브 대본을 4단계로 나눠 받는 법",
+   "url": "https://blog.naver.com/ai_research_center/224486320163",
+   "published_at": "2026-12-09T07:00:00+09:00",
+   "published_date": "2026-12-09",
+   "summary": "AI 대본 쓰기에서 가장 흔한 실수는 \"40분짜리 대본 써 줘\" 한 줄로 끝내는 겁니다. 긴 대본은 네 번에 나눠 받아야 이야기가 무너지지 않아요.",
+   "char_count": 2218,
+   "char_count_no_space": 1670,
+   "heading_count": 0,
+   "image_count": 2,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "AI대본쓰기",
+    "유튜브대본",
+    "챗GPT대본",
+    "AI대본",
+    "유튜브롱폼"
+   ],
+   "reading_minutes": 5
+  },
+  {
+   "id": "ai-webmaking.tistory.com-dcee2d33b8",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "ai-webmaking.tistory.com",
+   "blogger_name": "AI로 이런 것까지 가능할까?",
+   "platform": "티스토리",
+   "title": "블로그 도표, AI가 그리고 티스토리 본문에 직접 넣었다: 사진 1장으로 인포그래픽 글 완성한 과정 (막혔던 4가지 포함)",
+   "url": "https://ai-webmaking.tistory.com/entry/%EB%B8%94%EB%A1%9C%EA%B7%B8-%EB%8F%84%ED%91%9C-AI%EA%B0%80-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%ED%8B%B0%EC%8A%A4%ED%86%A0%EB%A6%AC-%EB%B3%B8%EB%AC%B8%EC%97%90-%EC%A7%81%EC%A0%91-%EB%84%A3%EC%97%88%EB%8B%A4-%EC%82%AC%EC%A7%84-1%EC%9E%A5%EC%9C%BC%EB%A1%9C-%EC%9D%B8%ED%8F%AC%EA%B7%B8%EB%9E%98%ED%94%BD-%EA%B8%80-%EC%99%84%EC%84%B1%ED%95%9C-%EA%B3%BC%EC%A0%95-%EB%A7%89%ED%98%94%EB%8D%98-4%EA%B0%80%EC%A7%80-%ED%8F%AC%ED%95%A8",
+   "published_at": "2026-12-09T06:53:34+09:00",
+   "published_date": "2026-12-09",
+   "summary": "딸 테니스 블로그에 \"아이싱(얼음찜질)\" 글을 하나 올리려던 참이었어요. 운동 끝나고 다리에 얼음주머니를 감고 있는 사진이 한 장 있었고, 저는 Claude에게 딱 이렇게만 말했습니다.",
+   "char_count": 2315,
+   "char_count_no_space": 1755,
+   "heading_count": 9,
+   "image_count": 5,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "AI로 만들어 봤다",
+    "생활&middot;업무 도구",
+    "ai블로그자동화",
+    "AI인포그래픽",
+    "블로그도표만들기"
+   ],
+   "reading_minutes": 5
+  },
+  {
    "id": "lifenote_log-224509329910",
    "field": "ai_monetize",
    "field_label": "AI · IT · 부업 · 수익화",
@@ -1358,6 +1696,32 @@
     "챗GPT서치"
    ],
    "reading_minutes": 8
+  },
+  {
+   "id": "ai-siljeon-lab-224509107836",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "ai-siljeon-lab",
+   "blogger_name": "AI 실전연구소",
+   "platform": "네이버블로그",
+   "title": "노션 AI 사용법, 11초 만에 업무 보고서 양식 생성? 무료 범위부터 요금제까지",
+   "url": "https://blog.naver.com/ai-siljeon-lab/224509107836",
+   "published_at": "2026-12-08T22:17:38+09:00",
+   "published_date": "2026-12-08",
+   "summary": "노션 AI에 업무 보고서 양식을 요청하자 새로운 페이지가 생성됐습니다. 화면에 표시된 작업 시간은 11초. 노션(Notion)은 문서 관리를 넘어 AI가 업무를 수행하는 공간으로 발전하고 있습니다.",
+   "char_count": 5750,
+   "char_count_no_space": 4404,
+   "heading_count": 6,
+   "image_count": 7,
+   "title_pattern": "질문형",
+   "keywords": [
+    "노션",
+    "노션AI",
+    "노션AI사용법",
+    "노션사용법",
+    "노션AI무료"
+   ],
+   "reading_minutes": 12
   },
   {
    "id": "dlrnltnr22-224509099290",
@@ -1464,32 +1828,6 @@
    "reading_minutes": 5
   },
   {
-   "id": "nadobada7-224508167640",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "nadobada7",
-   "blogger_name": "부업으로 살아남기",
-   "platform": "네이버블로그",
-   "title": "쿠팡 부업 시작 순서, 상품 찾기부터 본사입까지 총정리",
-   "url": "https://blog.naver.com/nadobada7/224508167640",
-   "published_at": "2026-12-08T17:00:00+09:00",
-   "published_date": "2026-12-08",
-   "summary": "쿠팡 부업은 물건을 많이 들이기 전에 숫자와 반응을 먼저 확인하는 순서가 중요합니다. 상품 찾기부터 본사입까지의 흐름을 정리했어요.",
-   "char_count": 1366,
-   "char_count_no_space": 1047,
-   "heading_count": 0,
-   "image_count": 3,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "쿠팡부업",
-    "로켓그로스",
-    "쿠팡셀러",
-    "직장인부업",
-    "상품소싱"
-   ],
-   "reading_minutes": 3
-  },
-  {
    "id": "dlrnltnr22-224508717451",
    "field": "ai_monetize",
    "field_label": "AI · IT · 부업 · 수익화",
@@ -1512,6 +1850,32 @@
     "Claude",
     "업무자동화",
     "AI업무자동화"
+   ],
+   "reading_minutes": 6
+  },
+  {
+   "id": "shanyastory-224508490064",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "shanyastory",
+   "blogger_name": "주목, 뼈발라 IT 연구소",
+   "platform": "네이버블로그",
+   "title": "클로드 무료 한도, 금방 막히는 이유와 5시간 리셋 시간",
+   "url": "https://blog.naver.com/shanyastory/224508490064",
+   "published_at": "2026-12-08T13:39:05+09:00",
+   "published_date": "2026-12-08",
+   "summary": "클로드 무료 한도, 5시간 리셋과 절약 핵심 요약 요즘 커뮤니티를 보면 클로드를 무료로 쓰다가 몇 마디 나누지도 않았는데 갑자기 차단당해서 당황했다는 글이 자주 올라옵니다. 저도 처음 클로드를 썼을 때 보고서 초안 하나를 붙잡고 몇 번 수정 요청을 했더니 금세 제한 안내가 떠서 작업이 끊겼던 적이 있습니다.",
+   "char_count": 2963,
+   "char_count_no_space": 2216,
+   "heading_count": 4,
+   "image_count": 6,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "클로드무료한도",
+    "클로드리셋",
+    "클로드무료",
+    "클로드한도",
+    "클로드사용법"
    ],
    "reading_minutes": 6
   },
@@ -1542,32 +1906,6 @@
    "reading_minutes": 4
   },
   {
-   "id": "nadobada7-224507648569",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "nadobada7",
-   "blogger_name": "부업으로 살아남기",
-   "platform": "네이버블로그",
-   "title": "AI 상세페이지, 표시만 하면 끝일까? 온라인 셀러가 확인할 2026 규정",
-   "url": "https://blog.naver.com/nadobada7/224507648569",
-   "published_at": "2026-12-08T12:00:00+09:00",
-   "published_date": "2026-12-08",
-   "summary": "AI 상세페이지는 표시만 하면 끝나지 않습니다. AI기본법 시행, 공정위 지침 개정, 11월 27일 개정법 시행으로 기준이 바뀌었고, 핵심은 AI 사용 여부보다 소비자가 상품을 오인하느냐입니다. ✔ 표시광고법 AI기본법을 지켜도 따로 적용됩니다.",
-   "char_count": 1922,
-   "char_count_no_space": 1478,
-   "heading_count": 0,
-   "image_count": 4,
-   "title_pattern": "질문형",
-   "keywords": [
-    "AI상세페이지",
-    "쿠팡셀러",
-    "표시광고법",
-    "인공지능기본법",
-    "AI생성이미지"
-   ],
-   "reading_minutes": 4
-  },
-  {
    "id": "wanglan.tistory.com-d1883a215e",
    "field": "ai_monetize",
    "field_label": "AI · IT · 부업 · 수익화",
@@ -1594,56 +1932,56 @@
    "reading_minutes": 22
   },
   {
-   "id": "daynote4949-224508105839",
+   "id": "shanyastory-224508126673",
    "field": "ai_monetize",
    "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "daynote4949",
-   "blogger_name": "매일의 발견을 기록하는 공간",
+   "blogger_id": "shanyastory",
+   "blogger_name": "주목, 뼈발라 IT 연구소",
    "platform": "네이버블로그",
-   "title": "챗 GPT로 병원 방문 전 질문 목록 만들기｜진료 준비부터 건강관리까지｜생활 속 AI 활용 17강",
-   "url": "https://blog.naver.com/daynote4949/224508105839",
-   "published_at": "2026-12-08T08:24:38+09:00",
+   "title": "AI 비서 전화 대행, 내 번호로는 아직 못 거는 이유",
+   "url": "https://blog.naver.com/shanyastory/224508126673",
+   "published_at": "2026-12-08T08:49:53+09:00",
    "published_date": "2026-12-08",
-   "summary": "쉽게 배우는 AI 생활학교 중장년층을 위한 무료 AI 입문 강의 PART 02. 생활 속 AI 활용 배움에는 나이가 없어요!",
-   "char_count": 5701,
-   "char_count_no_space": 4254,
-   "heading_count": 1,
-   "image_count": 12,
+   "summary": "지난주에 점심 약속을 잡으려고 식당에 전화를 걸어야 했는데 회의 시간과 딱 겹쳤습니다. 그때 AI 비서한테 대신 걸어 달라고 하면 되겠다 싶었는데, 막상 알아보니 내 번호로는 전화를 걸 수 없는 구조였습니다.",
+   "char_count": 3014,
+   "char_count_no_space": 2280,
+   "heading_count": 4,
+   "image_count": 5,
    "title_pattern": "정보·가이드형",
    "keywords": [
-    "쉽게배우는AI생활학교",
-    "AI생활학교",
-    "챗GPT",
-    "챗GPT사용법",
-    "챗GPT활용법"
+    "AI비서",
+    "AI비서전화",
+    "AI대리발신",
+    "피클",
+    "AI에이전트"
    ],
-   "reading_minutes": 11
+   "reading_minutes": 6
   },
   {
-   "id": "nadobada7-224507150222",
+   "id": "ai-siljeon-lab-224508102711",
    "field": "ai_monetize",
    "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "nadobada7",
-   "blogger_name": "부업으로 살아남기",
+   "blogger_id": "ai-siljeon-lab",
+   "blogger_name": "AI 실전연구소",
    "platform": "네이버블로그",
-   "title": "전기자전거 배달 부업 3시간, 면허보다 먼저 볼 것이 있었습니다",
-   "url": "https://blog.naver.com/nadobada7/224507150222",
-   "published_at": "2026-12-08T08:00:00+09:00",
+   "title": "피클 AI 새 약관 시행, 대리 결제 실수와 계정 정지까지 내 책임일까?",
+   "url": "https://blog.naver.com/ai-siljeon-lab/224508102711",
+   "published_at": "2026-12-08T08:20:38+09:00",
    "published_date": "2026-12-08",
-   "summary": "전기자전거 배달 부업은 자전거 구동 방식부터 확인해야 해요. 면허, 교육, 비용이 여기서 갈립니다.",
-   "char_count": 1247,
-   "char_count_no_space": 948,
-   "heading_count": 0,
-   "image_count": 4,
-   "title_pattern": "숫자·리스트형",
+   "summary": "전화부터 예약, 상품 주문과 결제까지 대신 처리하는 AI 비서 피클(Pickle)이 2026년 12월 8일부터 개정 이용약관을 시행합니다. 새 약관 시행을 앞두고 AI가 잘못된 주문이나 결제를 하더라도 이용자가 책임져야 한다는 주장과 네이버·쿠팡 계정 이용 제한에 대한 우려가 제기됐습니다.",
+   "char_count": 8349,
+   "char_count_no_space": 6340,
+   "heading_count": 2,
+   "image_count": 9,
+   "title_pattern": "질문형",
    "keywords": [
-    "전기자전거배달",
-    "배달부업",
-    "전기자전거배달수익",
-    "퇴근후부업",
-    "직장인부업"
+    "피클AI",
+    "피클AI새약관",
+    "피클AI이용약관",
+    "피클AI결제",
+    "피클AI계정정지"
    ],
-   "reading_minutes": 2
+   "reading_minutes": 17
   },
   {
    "id": "lifenote_log-224508075381",
@@ -1672,30 +2010,30 @@
    "reading_minutes": 8
   },
   {
-   "id": "gr9gpvz1969-224508042068",
+   "id": "ai-webmaking.tistory.com-2a8bba50c8",
    "field": "ai_monetize",
    "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "gr9gpvz1969",
-   "blogger_name": "스마트라이프",
-   "platform": "네이버블로그",
-   "title": "콘텐츠 소비 트렌드 변화와 연재 힌트",
-   "url": "https://blog.naver.com/gr9gpvz1969/224508042068",
-   "published_at": "2026-12-08T06:28:45+09:00",
+   "blogger_id": "ai-webmaking.tistory.com",
+   "blogger_name": "AI로 이런 것까지 가능할까?",
+   "platform": "티스토리",
+   "title": "피클 AI 사용법｜가입&middot;초대 대기열부터 전화 문의&middot;예약 승인까지 (그림 가이드)",
+   "url": "https://ai-webmaking.tistory.com/entry/%ED%94%BC%ED%81%B4-AI-%EC%82%AC%EC%9A%A9%EB%B2%95%EF%BD%9C%EA%B0%80%EC%9E%85%C2%B7%EC%B4%88%EB%8C%80-%EB%8C%80%EA%B8%B0%EC%97%B4%EB%B6%80%ED%84%B0-%EC%A0%84%ED%99%94-%EB%AC%B8%EC%9D%98%C2%B7%EC%98%88%EC%95%BD-%EC%8A%B9%EC%9D%B8%EA%B9%8C%EC%A7%80-%EA%B7%B8%EB%A6%BC-%EA%B0%80%EC%9D%B4%EB%93%9C",
+   "published_at": "2026-12-08T06:51:47+09:00",
    "published_date": "2026-12-08",
-   "summary": "✨ 긴 글 앞에서 멈칫했던 순간 정성 들여 쓴 글이나 연재 회차가 모바일 화면에서 금방 닫힐 때 아쉽죠? 2025년 11월 27일 KBS 1라디오 방송에서 정은우 센터장이 짚은 2030 소비 흐름을 보면 사람들이 즐기는 방식이 꽤 달라졌어요.",
-   "char_count": 1910,
-   "char_count_no_space": 1413,
-   "heading_count": 0,
-   "image_count": 3,
+   "summary": "식당에 전화해서 빈자리를 물어보거나, 여러 사이트를 열어 영업시간을 비교하는 일은 은근히 시간을 잡아먹습니다. 피클 AI(Pickle)는 이런 일의 일부를 채팅으로 맡길 수 있는 스마트폰용 개인 AI 에이전트예요.",
+   "char_count": 3677,
+   "char_count_no_space": 2729,
+   "heading_count": 16,
+   "image_count": 8,
    "title_pattern": "정보·가이드형",
    "keywords": [
-    "콘텐츠소비트렌드",
-    "웹소설연재",
-    "블로그글쓰기",
-    "2030트렌드",
-    "모바일가독성"
+    "AI 신기능 써보기",
+    "ai에이전트",
+    "AI전화예약",
+    "피클AIPickleAI",
+    "피클가입"
    ],
-   "reading_minutes": 4
+   "reading_minutes": 7
   },
   {
    "id": "bugaf.com-4e07887d98",
@@ -1722,6 +2060,32 @@
     "수익화노하우"
    ],
    "reading_minutes": 7
+  },
+  {
+   "id": "ai-siljeon-lab-224507969233",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "ai-siljeon-lab",
+   "blogger_name": "AI 실전연구소",
+   "platform": "네이버블로그",
+   "title": "망고보드 AI 사용법, 무료 300포인트로 카드뉴스 7장 제작 그대로 쓰면 안 되는 이유",
+   "url": "https://blog.naver.com/ai-siljeon-lab/224507969233",
+   "published_at": "2026-12-08T02:16:33+09:00",
+   "published_date": "2026-12-08",
+   "summary": "무료 계정에 제공되는 AI 300포인트로 카드뉴스 7장을 한 번에 생성했습니다. 별도의 결제 없이 이미지 파일 다운로드까지 마쳤으며, 결과물에서도 눈에 띄는 워터마크는 확인되지 않았습니다. 국내 온라인 디자인 플랫폼 망고보드의 'AI 디자이너'를 직접 사용해 본 결과입니다.",
+   "char_count": 7144,
+   "char_count_no_space": 5447,
+   "heading_count": 0,
+   "image_count": 7,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "망고보드",
+    "망고보드AI",
+    "망고보드사용법",
+    "망고보드무료",
+    "망고보드가격"
+   ],
+   "reading_minutes": 14
   },
   {
    "id": "wanglan.tistory.com-ea4b2a9442",
@@ -1776,58 +2140,6 @@
    "reading_minutes": 21
   },
   {
-   "id": "dlrnltnr22-224507771454",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "dlrnltnr22",
-   "blogger_name": "AI로 일 줄이는 1인 사업자",
-   "platform": "네이버블로그",
-   "title": "AI 이미지 부업 따져봤어요, 블로그 5개 돌리며 본 비용과 한계",
-   "url": "https://blog.naver.com/dlrnltnr22/224507771454",
-   "published_at": "2026-12-07T22:11:16+09:00",
-   "published_date": "2026-12-07",
-   "summary": "요즘 AI 이미지 부업 얘기가 자주 들려요. 그림을 못 그려도 문장 몇 줄이면 이미지가 나오니 시작이 쉬워 보이죠.",
-   "char_count": 2213,
-   "char_count_no_space": 1659,
-   "heading_count": 4,
-   "image_count": 5,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "AI이미지부업",
-    "AI부업",
-    "스톡이미지",
-    "AI이미지",
-    "생성형AI"
-   ],
-   "reading_minutes": 4
-  },
-  {
-   "id": "shinjungbun-224505202814",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "shinjungbun",
-   "blogger_name": "AI 생활백서",
-   "platform": "네이버블로그",
-   "title": "노션 AI 가격 정리, 무료 한도와 유료 전환 기준 한 번에 보기",
-   "url": "https://blog.naver.com/shinjungbun/224505202814",
-   "published_at": "2026-12-07T20:00:00+09:00",
-   "published_date": "2026-12-07",
-   "summary": "이미지: 직접 제작 노션에서 AI 버튼을 눌렀다가 '체험 한도에 도달했어요'라는 안내를 보고 멈칫한 적 있으신가요? 결제해야 하나 싶다가도, 정확히 뭐가 달라지는지 몰라서 그냥 닫아버리게 됩니다.",
-   "char_count": 2007,
-   "char_count_no_space": 1498,
-   "heading_count": 13,
-   "image_count": 3,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "노션AI",
-    "노션요금제",
-    "노션AI가격",
-    "노션무료",
-    "노션플러스"
-   ],
-   "reading_minutes": 4
-  },
-  {
    "id": "lifenote_log-224507539586",
    "field": "ai_monetize",
    "field_label": "AI · IT · 부업 · 수익화",
@@ -1854,134 +2166,30 @@
    "reading_minutes": 9
   },
   {
-   "id": "nadobada7-224506925153",
+   "id": "shanyastory-224507262807",
    "field": "ai_monetize",
    "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "nadobada7",
-   "blogger_name": "부업으로 살아남기",
+   "blogger_id": "shanyastory",
+   "blogger_name": "주목, 뼈발라 IT 연구소",
    "platform": "네이버블로그",
-   "title": "네이버 블로그 검색노출 기준 3가지, 글 쓰기 전에 확인할 순서",
-   "url": "https://blog.naver.com/nadobada7/224506925153",
-   "published_at": "2026-12-07T17:00:00+09:00",
+   "title": "구글 AI 스튜디오 무료 사용법, 어디까지 공짜일까?",
+   "url": "https://blog.naver.com/shanyastory/224507262807",
+   "published_at": "2026-12-07T15:05:31+09:00",
    "published_date": "2026-12-07",
-   "summary": "네이버 블로그 검색노출은 키워드를 넣기 전에 검색 결과에 어떤 글이 보이는지부터 확인하는 데서 시작합니다. 기준을 잡고, 빈자리를 찾고, 자동발행 위험을 줄이는 순서로 정리했어요. ✔ 경쟁도: 광고 영역이 많이 붙는 키워드는 네이버 블로그 검색노출 경쟁이 센 편이라, 세부 키워드로 좁혀 보는 쪽이 현실적입니다.",
-   "char_count": 1255,
-   "char_count_no_space": 949,
-   "heading_count": 0,
-   "image_count": 4,
-   "title_pattern": "숫자·리스트형",
+   "summary": "구글 AI 스튜디오 무료 사용법과 과금 기준 핵심 정리 제미나이 유료 결제를 고민하다가 개발자용 화면으로 들어가면 공짜로 쓴다던데 하는 이야기를 듣고 Google AI Studio를 열어 보신 적 있으실 겁니다. 저도 처음 접속했을 때는 메뉴가 대부분 영어인 데다 API 키나 프로젝트 같은 낯선 단어가 떠서 잘못 누르면 카드에서 돈이 빠져나가는 건 아닌지 한참을 망설였거든요.",
+   "char_count": 2979,
+   "char_count_no_space": 2260,
+   "heading_count": 4,
+   "image_count": 6,
+   "title_pattern": "질문형",
    "keywords": [
-    "네이버블로그",
-    "네이버블로그검색노출",
-    "블로그상위노출",
-    "검색노출",
-    "지역키워드"
+    "구글AI스튜디오",
+    "AI스튜디오무료",
+    "제미나이무료",
+    "구글제미나이",
+    "AI스튜디오"
    ],
-   "reading_minutes": 3
-  },
-  {
-   "id": "daynote4949-224507055207",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "daynote4949",
-   "blogger_name": "매일의 발견을 기록하는 공간",
-   "platform": "네이버블로그",
-   "title": "챗GPT로 어려운 문서 쉽게 이해하기｜PDF·안내문·공문서 요약하는 방법｜생활 속 AI 활용 16강",
-   "url": "https://blog.naver.com/daynote4949/224507055207",
-   "published_at": "2026-12-07T12:30:46+09:00",
-   "published_date": "2026-12-07",
-   "summary": "쉽게 배우는 AI 생활학교 PART 02. 생활 속 AI 활용 어려운 문서도 쉽게 이해할 수 있어요!",
-   "char_count": 4207,
-   "char_count_no_space": 3156,
-   "heading_count": 1,
-   "image_count": 15,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "쉽게배우는AI생활학교",
-    "AI생활학교",
-    "챗GPT",
-    "챗GPT사용법",
-    "챗GPT활용법"
-   ],
-   "reading_minutes": 8
-  },
-  {
-   "id": "shinjungbun-224505199913",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "shinjungbun",
-   "blogger_name": "AI 생활백서",
-   "platform": "네이버블로그",
-   "title": "AI 번역 안경, 사기 전 꼭 볼 것 (통역 정확도·가격·프라이버시)",
-   "url": "https://blog.naver.com/shinjungbun/224505199913",
-   "published_at": "2026-12-07T12:00:00+09:00",
-   "published_date": "2026-12-07",
-   "summary": "이미지: 직접 제작 해외 식당에서 메뉴판 앞에 서서 스마트폰 번역 앱을 켰다 껐다 해 보신 적 있으시죠. 저도 손에 짐이 가득한데 폰까지 들고 있으려면 은근히 불편하더라고요.",
-   "char_count": 2228,
-   "char_count_no_space": 1693,
-   "heading_count": 11,
-   "image_count": 3,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "AI번역안경",
-    "번역안경추천",
-    "AI안경",
-    "스마트안경",
-    "실시간통역"
-   ],
-   "reading_minutes": 4
-  },
-  {
-   "id": "nadobada7-224506870628",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "nadobada7",
-   "blogger_name": "부업으로 살아남기",
-   "platform": "네이버블로그",
-   "title": "구매대행 강의 4개월 후기, 결제 금액부터 계정 정지까지 총정리",
-   "url": "https://blog.naver.com/nadobada7/224506870628",
-   "published_at": "2026-12-07T12:00:00+09:00",
-   "published_date": "2026-12-07",
-   "summary": "279만 원짜리 구매대행 강의를 4개월간 그대로 적용한 사례를 숫자 중심으로 정리했어요. 2026년 11월 공개 자료의 사례이며, 결과를 보는 기준과 점검 방법까지 담았습니다.",
-   "char_count": 1681,
-   "char_count_no_space": 1272,
-   "heading_count": 0,
-   "image_count": 3,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "구매대행강의",
-    "해외구매대행",
-    "구매대행후기",
-    "쿠팡셀러",
-    "스마트스토어"
-   ],
-   "reading_minutes": 3
-  },
-  {
-   "id": "wanglan.tistory.com-f3031b7535",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "wanglan.tistory.com",
-   "blogger_name": "AI 세상에서 살아남기",
-   "platform": "티스토리",
-   "title": "Claude Code에서 쓰던 훅(Hooks)은 Codex에 따로 등록해야 합니다",
-   "url": "https://wanglan.tistory.com/entry/Claude-Code%EC%97%90%EC%84%9C-%EC%93%B0%EB%8D%98-%ED%9B%85Hooks%EC%9D%80-Codex%EC%97%90-%EB%94%B0%EB%A1%9C-%EB%93%B1%EB%A1%9D%ED%95%B4%EC%95%BC-%ED%95%A9%EB%8B%88%EB%8B%A4",
-   "published_at": "2026-12-07T10:11:54+09:00",
-   "published_date": "2026-12-07",
-   "summary": "세 줄 요약 · Claude Code와 Codex 모두 AI가 명령을 실행하기 전에 훅으로 검사하고 막을 수 있습니다. · 같은 검사 코드를 사용할 수 있지만 훅을 등록하는 파일과 실행을 승인하는 방식은 다릅니다.",
-   "char_count": 4978,
-   "char_count_no_space": 3922,
-   "heading_count": 10,
-   "image_count": 2,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "나만의 인사이트",
-    "AI 에이전트",
-    "AI 훅",
-    "claude code",
-    "codex cli"
-   ],
-   "reading_minutes": 10
+   "reading_minutes": 6
   },
   {
    "id": "ai_research_center-224486319370",
@@ -2008,6 +2216,32 @@
     "부업비용"
    ],
    "reading_minutes": 4
+  },
+  {
+   "id": "ai-webmaking.tistory.com-08b14e200b",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "ai-webmaking.tistory.com",
+   "blogger_name": "AI로 이런 것까지 가능할까?",
+   "platform": "티스토리",
+   "title": "게슈탈트 AI(Gestalt)란? 디자이너도 이긴 AI 디자인 모델, 접근 신청 방법 4단계 + GPT&middot;클로드&middot;제미나이 비교",
+   "url": "https://ai-webmaking.tistory.com/entry/%EA%B2%8C%EC%8A%88%ED%83%88%ED%8A%B8-AIGestalt%EB%9E%80-%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88%EB%8F%84-%EC%9D%B4%EA%B8%B4-AI-%EB%94%94%EC%9E%90%EC%9D%B8-%EB%AA%A8%EB%8D%B8-%EC%A0%91%EA%B7%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95-4%EB%8B%A8%EA%B3%84-GPT%C2%B7%ED%81%B4%EB%A1%9C%EB%93%9C%C2%B7%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4-%EB%B9%84%EA%B5%90",
+   "published_at": "2026-12-07T06:51:10+09:00",
+   "published_date": "2026-12-07",
+   "summary": "지난달 AI 업계에서 꽤 이상한 일이 있었습니다. 실제 고객 의뢰로 웹사이트를 만들게 하고 현직 디자이너들이 이름을 가린 채 승부를 가리는 평가에서, 이름도 개발사도 없는 모델이 GPT·클로드는 물론 사람 디자이너 작품까지 제치고 1위를 해버린 거죠.",
+   "char_count": 4852,
+   "char_count_no_space": 3729,
+   "heading_count": 11,
+   "image_count": 4,
+   "title_pattern": "질문형",
+   "keywords": [
+    "AI 신기능 써보기",
+    "AI디자인",
+    "ai비교",
+    "AI웹디자인",
+    "ContraLabs"
+   ],
+   "reading_minutes": 10
   },
   {
    "id": "lifenote_log-224506706293",
@@ -2062,58 +2296,6 @@
    "reading_minutes": 7
   },
   {
-   "id": "wanglan.tistory.com-de527795db",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "wanglan.tistory.com",
-   "blogger_name": "AI 세상에서 살아남기",
-   "platform": "티스토리",
-   "title": "AI가 보안 취약점을 더 잘 찾아도 관리자는 바빠질 수 있습니다",
-   "url": "https://wanglan.tistory.com/entry/AI%EA%B0%80-%EB%B3%B4%EC%95%88-%EC%B7%A8%EC%95%BD%EC%A0%90%EC%9D%84-%EB%8D%94-%EC%9E%98-%EC%B0%BE%EC%95%84%EB%8F%84-%EA%B4%80%EB%A6%AC%EC%9E%90%EB%8A%94-%EB%B0%94%EB%B9%A0%EC%A7%88-%EC%88%98-%EC%9E%88%EC%8A%B5%EB%8B%88%EB%8B%A4",
-   "published_at": "2026-12-06T22:12:55+09:00",
-   "published_date": "2026-12-06",
-   "summary": "세 줄 요약 · AI로 기존 프로그램의 문제를 발견하기 쉬워졌지만, 신고가 많아지면서 검토하는 사람의 일도 늘었습니다. · curl은 부실한 신고 때문에 포상금을 없앴는데, 이후에는 정확한 신고가 많아져도 대응하기 어려웠습니다.",
-   "char_count": 3278,
-   "char_count_no_space": 2497,
-   "heading_count": 8,
-   "image_count": 2,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "나만의 인사이트",
-    "AI 보안",
-    "ai 시대 개발자",
-    "AI 취약점 신고",
-    "AI 코딩"
-   ],
-   "reading_minutes": 7
-  },
-  {
-   "id": "shinjungbun-224501834672",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "shinjungbun",
-   "blogger_name": "AI 생활백서",
-   "platform": "네이버블로그",
-   "title": "AI PPT 10분 만에 만드는 법, 챗GPT 목차부터 감마 저장까지 단계별 순서",
-   "url": "https://blog.naver.com/shinjungbun/224501834672",
-   "published_at": "2026-12-06T20:00:00+09:00",
-   "published_date": "2026-12-06",
-   "summary": "이미지: 직접 제작 내일 아침 발표인데 슬라이드는 아직 흰 화면이고, 도형 위치 맞추다 보면 어느새 밤 11시가 되어 있는 경험, 한 번쯤 있으시죠? 저도 이맘때 보고용 자료를 준비할 때면 시작 버튼 누르기 전부터 한숨이 나오더라고요. 요즘은 챗GPT나 클로드로 목차를 잡고, 감마(Gamma)에 넣어 슬라이드를 만든 뒤, 파워포인트 파일로 내려받는 흐름이 널리 쓰입니다.",
-   "char_count": 2213,
-   "char_count_no_space": 1682,
-   "heading_count": 11,
-   "image_count": 3,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "AIPPT",
-    "PPT만들기",
-    "감마",
-    "감마AI",
-    "챗GPT"
-   ],
-   "reading_minutes": 4
-  },
-  {
    "id": "cppjava.tistory.com-466",
    "field": "ai_monetize",
    "field_label": "AI · IT · 부업 · 수익화",
@@ -2138,6 +2320,32 @@
     "쇼츠수익화"
    ],
    "reading_minutes": 21
+  },
+  {
+   "id": "ai-webmaking.tistory.com-9e0879dd9c",
+   "field": "ai_monetize",
+   "field_label": "AI · IT · 부업 · 수익화",
+   "blogger_id": "ai-webmaking.tistory.com",
+   "blogger_name": "AI로 이런 것까지 가능할까?",
+   "platform": "티스토리",
+   "title": "챗GPT로 크리스마스 카드&middot;2027 정미년 연하장 만들기: 한글 안 깨지는 프롬프트 4개 + 무료 카드 이미지",
+   "url": "https://ai-webmaking.tistory.com/entry/%EC%B1%97GPT%EB%A1%9C-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%B9%B4%EB%93%9C%C2%B72027-%EC%A0%95%EB%AF%B8%EB%85%84-%EC%97%B0%ED%95%98%EC%9E%A5-%EB%A7%8C%EB%93%A4%EA%B8%B0-%ED%95%9C%EA%B8%80-%EC%95%88-%EA%B9%A8%EC%A7%80%EB%8A%94-%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8-4%EA%B0%9C-%EB%AC%B4%EB%A3%8C-%EC%B9%B4%EB%93%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80",
+   "published_at": "2026-12-06T17:59:38+09:00",
+   "published_date": "2026-12-06",
+   "summary": "올해는 카드 문구 고민하다 결국 단톡방에 \"메리 크리스마스~\" 한 줄 보내고 끝내기 싫어서, 챗GPT에게 카드를 통째로 맡겨 봤습니다. 크리스마스 카드 하나, 2027년 정미년 연하장 두 장(가족용·거래처용), 아이 그림 느낌 카드 하나까지 총 4장을 만들었는데요.",
+   "char_count": 4479,
+   "char_count_no_space": 3356,
+   "heading_count": 10,
+   "image_count": 5,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "프롬프트 실험실",
+    "2027새해인사",
+    "AI카드만들기",
+    "새해인사이미지",
+    "연하장"
+   ],
+   "reading_minutes": 9
   },
   {
    "id": "lifenote_log-224505971364",
@@ -2166,32 +2374,6 @@
    "reading_minutes": 8
   },
   {
-   "id": "gr9gpvz1969-224505686595",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "gr9gpvz1969",
-   "blogger_name": "스마트라이프",
-   "platform": "네이버블로그",
-   "title": "블로그 체류 시간 늘리는 2026 SEO 핵심 전략, 지금 뭘 바꿔야 할까?",
-   "url": "https://blog.naver.com/gr9gpvz1969/224505686595",
-   "published_at": "2026-12-06T06:42:32+09:00",
-   "published_date": "2026-12-06",
-   "summary": "🚀 블로그 체류 시간이 줄어드는 이유 솔직히 저도 예전엔 글만 길게 쓰면 블로그 체류 시간이 자연스럽게 늘 줄 알았어요. 정작 발행하고 보면 금방 나가 버리더군요.",
-   "char_count": 1922,
-   "char_count_no_space": 1434,
-   "heading_count": 0,
-   "image_count": 4,
-   "title_pattern": "질문형",
-   "keywords": [
-    "블로그체류시간",
-    "체류시간늘리기",
-    "SEO전략",
-    "수익형블로그",
-    "검색최적화"
-   ],
-   "reading_minutes": 4
-  },
-  {
    "id": "bugaf.com-fefdf8174f",
    "field": "ai_monetize",
    "field_label": "AI · IT · 부업 · 수익화",
@@ -2216,136 +2398,6 @@
     "수익화노하우"
    ],
    "reading_minutes": 9
-  },
-  {
-   "id": "daynote4949-224504916953",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "daynote4949",
-   "blogger_name": "매일의 발견을 기록하는 공간",
-   "platform": "네이버블로그",
-   "title": "챗 GPT로 가족 모임 초대장 만들기｜생일잔치부터 가족 행사까지｜생활 속 AI 활용 15강",
-   "url": "https://blog.naver.com/daynote4949/224504916953",
-   "published_at": "2026-12-05T11:39:14+09:00",
-   "published_date": "2026-12-05",
-   "summary": "쉽게 배우는 AI 생활학교 PART 02. 생활 속 AI 활용 어렵게 배우지 말고, 오늘 하나씩 직접 해봐요!",
-   "char_count": 3244,
-   "char_count_no_space": 2433,
-   "heading_count": 2,
-   "image_count": 15,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "챗GPT",
-    "챗GPT사용법",
-    "챗GPT활용법",
-    "챗GPT초대장",
-    "AI초대장"
-   ],
-   "reading_minutes": 6
-  },
-  {
-   "id": "gr9gpvz1969-224504849397",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "gr9gpvz1969",
-   "blogger_name": "스마트라이프",
-   "platform": "네이버블로그",
-   "title": "2026년 블로그 트렌드, 아직도 옛날 방식 쓰세요?",
-   "url": "https://blog.naver.com/gr9gpvz1969/224504849397",
-   "published_at": "2026-12-05T10:19:10+09:00",
-   "published_date": "2026-12-05",
-   "summary": "솔직히 저도 옛날 방식만 고집하다가 글이 제자리걸음을 한 적이 있어요. 검색 환경과 제작 도구가 빠르게 바뀌고 있거든요.",
-   "char_count": 1932,
-   "char_count_no_space": 1449,
-   "heading_count": 0,
-   "image_count": 3,
-   "title_pattern": "질문형",
-   "keywords": [
-    "블로그트렌드",
-    "2026년블로그트렌드",
-    "블로그운영",
-    "블로그마케팅",
-    "콘텐츠전략"
-   ],
-   "reading_minutes": 4
-  },
-  {
-   "id": "gr9gpvz1969-224504708936",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "gr9gpvz1969",
-   "blogger_name": "스마트라이프",
-   "platform": "네이버블로그",
-   "title": "블로그 수익화, AI 시대에 살아남는 기준",
-   "url": "https://blog.naver.com/gr9gpvz1969/224504708936",
-   "published_at": "2026-12-05T05:51:22+09:00",
-   "published_date": "2026-12-05",
-   "summary": "솔직히 저도 한때는 블로그 수익화가 어렵다고 느꼈어요. 자동 글쓰기가 흔해지면서 흔들린 적이 많거든요.",
-   "char_count": 2692,
-   "char_count_no_space": 2003,
-   "heading_count": 0,
-   "image_count": 3,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "블로그수익화",
-    "블로그운영",
-    "개인브랜딩",
-    "전자책판매",
-    "제휴마케팅"
-   ],
-   "reading_minutes": 5
-  },
-  {
-   "id": "daynote4949-224503663367",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "daynote4949",
-   "blogger_name": "매일의 발견을 기록하는 공간",
-   "platform": "네이버블로그",
-   "title": "챗 GPT로 냉장고 속 재료 활용하기｜사진 한 장으로 오늘의 요리 추천받기｜생활 속 AI 활용 14강",
-   "url": "https://blog.naver.com/daynote4949/224503663367",
-   "published_at": "2026-12-04T10:27:15+09:00",
-   "published_date": "2026-12-04",
-   "summary": "쉽게 배우는 AI 생활학교 PART 02. 생활 속 AI 활용 어렵게 배우지 말고, 오늘 하나씩 직접 해봐요!",
-   "char_count": 3434,
-   "char_count_no_space": 2561,
-   "heading_count": 3,
-   "image_count": 16,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "챗GPT",
-    "챗GPT사용법",
-    "챗GPT활용법",
-    "챗GPT요리추천",
-    "챗GPT레시피"
-   ],
-   "reading_minutes": 7
-  },
-  {
-   "id": "gr9gpvz1969-224503648771",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "gr9gpvz1969",
-   "blogger_name": "스마트라이프",
-   "platform": "네이버블로그",
-   "title": "네이버 블로그 수익화 초보가 바로 쓰는 6단계 실전 가이드",
-   "url": "https://blog.naver.com/gr9gpvz1969/224503648771",
-   "published_at": "2026-12-04T10:15:38+09:00",
-   "published_date": "2026-12-04",
-   "summary": "🚀 네이버 블로그 수익화, 초반부터 조급해하지 마세요 솔직히 저도 네이버 블로그 수익화를 처음 시작했을 때 수익이 눈에 보이지 않아 한참 헤맸어요. 열심히만 쓰면 언젠가 되겠지 싶었거든요.",
-   "char_count": 2432,
-   "char_count_no_space": 1823,
-   "heading_count": 0,
-   "image_count": 3,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "네이버블로그수익화",
-    "블로그수익화",
-    "블로그지수",
-    "애드포스트",
-    "키워드리서치"
-   ],
-   "reading_minutes": 5
   },
   {
    "id": "ai_research_center-224486318455",
@@ -2426,32 +2478,6 @@
    "reading_minutes": 8
   },
   {
-   "id": "daynote4949-224502166252",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "daynote4949",
-   "blogger_name": "매일의 발견을 기록하는 공간",
-   "platform": "네이버블로그",
-   "title": "챗GPT로 일주일 식단표 만들기｜저녁 메뉴 고민부터 장보기 목록까지｜생활 속 AI 활용 13강",
-   "url": "https://blog.naver.com/daynote4949/224502166252",
-   "published_at": "2026-12-03T08:02:44+09:00",
-   "published_date": "2026-12-03",
-   "summary": "쉽게 배우는 AI 생활학교 PART 02. 생활 속 AI 활용 어렵게 배우지 말고, 오늘 하나씩 직접 해봐요!",
-   "char_count": 6271,
-   "char_count_no_space": 4675,
-   "heading_count": 3,
-   "image_count": 14,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "챗GPT",
-    "챗GPT사용법",
-    "챗GPT활용법",
-    "챗GPT식단표",
-    "챗GPT식단추천"
-   ],
-   "reading_minutes": 13
-  },
-  {
    "id": "bugaf.com-440e9e8f0f",
    "field": "ai_monetize",
    "field_label": "AI · IT · 부업 · 수익화",
@@ -2530,30 +2556,264 @@
    "reading_minutes": 4
   },
   {
-   "id": "ai_research_center-224453275872",
-   "field": "ai_monetize",
-   "field_label": "AI · IT · 부업 · 수익화",
-   "blogger_id": "ai_research_center",
-   "blogger_name": "부수입 실험실",
+   "id": "kor5411-224510493094",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "kor5411",
+   "blogger_name": "빈센트 아케이브",
    "platform": "네이버블로그",
-   "title": "유튜브 수익 구조 5가지, AI 채널도 똑같이 돈을 법니다",
-   "url": "https://blog.naver.com/ai_research_center/224453275872",
-   "published_at": "2026-11-27T07:00:00+09:00",
-   "published_date": "2026-11-27",
-   "summary": "유튜브 수익 구조는 AI로 만든 채널이라고 특별히 다르지 않습니다. 조회수 광고, 멤버십, 후원, 쇼핑 태그까지 유튜브 안에서 버는 방법 5가지를 정리했습니다.",
-   "char_count": 2129,
-   "char_count_no_space": 1629,
+   "title": "눈이 아픈 고양이 치즈, 동물병원 가는 길｜치즈야, 얼른 낫자",
+   "url": "https://blog.naver.com/kor5411/224510493094",
+   "published_at": "2026-12-09T23:34:30+09:00",
+   "published_date": "2026-12-09",
+   "summary": "오늘은 지인과 함께 살고 있는 고양이, 치즈의 이야기를 남겨보려고 해요. 새하얀 털에 분홍색 코가 참 예쁜 아이인데, 눈이 아프다는 소식을 듣게 됐습니다.",
+   "char_count": 1431,
+   "char_count_no_space": 1086,
    "heading_count": 0,
-   "image_count": 2,
-   "title_pattern": "숫자·리스트형",
+   "image_count": 4,
+   "title_pattern": "정보·가이드형",
    "keywords": [
-    "첫글",
-    "유튜브수익구조",
-    "유튜브수익",
-    "유튜브수익창출",
-    "AI유튜브"
+    "고양이치즈",
+    "치즈야힘내",
+    "치즈야아프지마",
+    "고양이일상",
+    "반려묘일상"
+   ],
+   "reading_minutes": 3
+  },
+  {
+   "id": "moryworld-224510358218",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "moryworld",
+   "blogger_name": "포동이는 먼치킨✨",
+   "platform": "네이버블로그",
+   "title": "물그릇은 이제 그만! 음수량 증가를 돕는 고양이정수기 추천 퓨어나인 S7",
+   "url": "https://blog.naver.com/moryworld/224510358218",
+   "published_at": "2026-12-09T21:30:29+09:00",
+   "published_date": "2026-12-09",
+   "summary": "음수량 증가를 돕는 고양이정수기 추천 퓨어나인 S7 고양이에게 있어 음수량은 늘 고민되는 문제이고 숙제인 것 같아요. 냥카페 시절 방광이 조금 안 좋았다던 포동이의 음수량 보충을 위해 많은 신경을 쓰고 있는데요, 예전부터 자동급수기를 사용하면 물을 더 잘 먹을까 궁금하긴 했는데 마침 좋은 기회가 생겨 써 보게 되었는데 결과부터 말씀드리면 대만족!",
+   "char_count": 2707,
+   "char_count_no_space": 2044,
+   "heading_count": 4,
+   "image_count": 12,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "고양이물그릇",
+    "고양이음수량",
+    "고양이정수기",
+    "고양이정수기추천",
+    "퓨어나인S7"
+   ],
+   "reading_minutes": 5
+  },
+  {
+   "id": "kor5411-224510341658",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "kor5411",
+   "blogger_name": "빈센트 아케이브",
+   "platform": "네이버블로그",
+   "title": "고양이 브이로그｜상자에는 앞발만 입주한 앙꼬의 일상",
+   "url": "https://blog.naver.com/kor5411/224510341658",
+   "published_at": "2026-12-09T21:15:02+09:00",
+   "published_date": "2026-12-09",
+   "summary": "앙꼬의 사진과 영상을 모아 짧은 고양이 브이로그를 만들어봤어요. 이번에 가장 웃음이 났던 장면은 작은 상자 앞에 자리 잡은 모습입니다. 상자 안을 자세히 보면 들어가 있는 건 두 앞발뿐인데, 앙꼬의 얼굴은 아주 진지해요.",
+   "char_count": 1149,
+   "char_count_no_space": 868,
+   "heading_count": 0,
+   "image_count": 6,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "앙꼬",
+    "앙꼬의일상",
+    "고양이브이로그",
+    "고양이일상",
+    "귀여운고양이"
+   ],
+   "reading_minutes": 2
+  },
+  {
+   "id": "dani_da-224501990953",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "dani_da",
+   "blogger_name": "다다의 모든것",
+   "platform": "네이버블로그",
+   "title": "고양이 크리스마스 트리에 자꾸 올라간다면 장식이 아니라 높이를 보세요",
+   "url": "https://blog.naver.com/dani_da/224501990953",
+   "published_at": "2026-12-09T21:10:00+09:00",
+   "published_date": "2026-12-09",
+   "summary": "트리 상자를 꺼내자마자 고양이가 제일 먼저 달려와서 박스 안에 쏙 들어가 앉더라구요ㅋㅋㅋ 귀여운 건 거기까지였어요. 그 눈이 벌써 트리 꼭대기를 보고 있었거든요...;; 올해 고양이 크리스마스 트리 세우면서 헤맨 순서대로 장식을 줄이기 전에 먼저 볼 것들을 적어 볼게요.",
+   "char_count": 2120,
+   "char_count_no_space": 1590,
+   "heading_count": 14,
+   "image_count": 12,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "고양이크리스마스트리",
+    "고양이크리스마스트리안전",
+    "고양이트리넘어짐방지",
+    "고양이트리장식물어뜯음",
+    "고양이크리스마스트리고정"
    ],
    "reading_minutes": 4
+  },
+  {
+   "id": "petguide.tistory.com-dbb9928a4d",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "petguide.tistory.com",
+   "blogger_name": "반려동물 이야기",
+   "platform": "티스토리",
+   "title": "강아지 코 마름, 코가 마르면 아픈 걸까? 괜찮은 경우 vs 병원 갈 때",
+   "url": "https://petguide.tistory.com/entry/%EA%B0%95%EC%95%84%EC%A7%80-%EC%BD%94-%EB%A7%88%EB%A6%84-%EC%BD%94%EA%B0%80-%EB%A7%88%EB%A5%B4%EB%A9%B4-%EC%95%84%ED%94%88-%EA%B1%B8%EA%B9%8C-%EA%B4%9C%EC%B0%AE%EC%9D%80-%EA%B2%BD%EC%9A%B0-vs-%EB%B3%91%EC%9B%90-%EA%B0%88-%EB%95%8C",
+   "published_at": "2026-12-09T19:37:12+09:00",
+   "published_date": "2026-12-09",
+   "summary": "※이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. \"코가 말라 있으면 아픈 거래.\" 한 번쯤 들어 본 말이죠. 그래서 강아지 코를 만졌는데 바싹 말라 있으면 괜히 불안해져요.",
+   "char_count": 2013,
+   "char_count_no_space": 1486,
+   "heading_count": 7,
+   "image_count": 4,
+   "title_pattern": "질문형",
+   "keywords": [
+    "댕댕이의 세계",
+    "강아지",
+    "강아지간식",
+    "강아지건강",
+    "강아지사료"
+   ],
+   "reading_minutes": 4
+  },
+  {
+   "id": "heestory1212-224509867178",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "heestory1212",
+   "blogger_name": "SURI ZIPSA",
+   "platform": "네이버블로그",
+   "title": "고양이 마따다비, 정말 좋아할까? 직접 사서 줘봤어요",
+   "url": "https://blog.naver.com/heestory1212/224509867178",
+   "published_at": "2026-12-09T19:30:00+09:00",
+   "published_date": "2026-12-09",
+   "summary": "🐾 마당냥이였던 수리가 우리 가족이 되기까지의 이야기 👉 1편부터 보기 길고양이 입양 이야기 | 마당냥이 수리를 처음 만난 날 (가족이 되기까지①) 햇살 아래에서 편안하게 잠든 수리를 보면, 처음부터 우리 집 고양이였을 것 같지만 사실은 아니에요. blog.naver.com 저희 수리는 캣닢에는 별다른 관심이 없는 고양이입니다.",
+   "char_count": 4100,
+   "char_count_no_space": 3127,
+   "heading_count": 2,
+   "image_count": 17,
+   "title_pattern": "질문형",
+   "keywords": [
+    "고양이마따다비",
+    "마따다비스틱",
+    "고양이마따다비후기",
+    "고양이장난감",
+    "고양이놀이"
+   ],
+   "reading_minutes": 8
+  },
+  {
+   "id": "dhrkfl88-224510140373",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "dhrkfl88",
+   "blogger_name": "리트리버 다루와 이루",
+   "platform": "네이버블로그",
+   "title": "반려동물 앱 추천! 쇼핑만 해도 유기동물 후원으로 이어지는 펫뮤(PETMU)",
+   "url": "https://blog.naver.com/dhrkfl88/224510140373",
+   "published_at": "2026-12-09T17:50:24+09:00",
+   "published_date": "2026-12-09",
+   "summary": "펫뮤로부터 원고료를 지원받아 보호소 사료 기부 목적으로 작성한 글입니다. 평소대로 쇼핑만 해도 유기견 보호소에 기부가 되는 펫뮤 펫뮤(PETMU) 앱 이란? 바로 펫뮤(PETMU) 앱 인데,반려동물 보호자들이 일상도 공유할 수 있고, 반려견과의 산책 기록도 남길 수 있으며 제일 좋은 것은 쇼핑을 통해 유기동물 보호소 후원에도 참여할 수 있는 반려생활 커뮤니티 앱이랍니다.",
+   "char_count": 2507,
+   "char_count_no_space": 1915,
+   "heading_count": 6,
+   "image_count": 18,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "반려동물앱",
+    "쇼핑으로유기견돕기",
+    "펫뮤",
+    "PETMU",
+    "유기동물보호소후원앱"
+   ],
+   "reading_minutes": 5
+  },
+  {
+   "id": "mn0-0nm.tistory.com-38a43c6353",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "mn0-0nm.tistory.com",
+   "blogger_name": "냥집사의 정보공유",
+   "platform": "티스토리",
+   "title": "개냥이 끝판왕 아비시니안(아비니시안) 고양이 성격, 수명, 유전병, 입양 전 필독 가이드",
+   "url": "https://mn0-0nm.tistory.com/entry/%EA%B0%9C%EB%83%A5%EC%9D%B4-%EB%81%9D%ED%8C%90%EC%99%95-%EC%95%84%EB%B9%84%EC%8B%9C%EB%8B%88%EC%95%88%EC%95%84%EB%B9%84%EB%8B%88%EC%8B%9C%EC%95%88-%EA%B3%A0%EC%96%91%EC%9D%B4-%EC%84%B1%EA%B2%A9-%EC%88%98%EB%AA%85-%EC%9C%A0%EC%A0%84%EB%B3%91-%EC%9E%85%EC%96%91-%EC%A0%84-%ED%95%84%EB%8F%85-%EA%B0%80%EC%9D%B4%EB%93%9C",
+   "published_at": "2026-12-09T11:05:25+09:00",
+   "published_date": "2026-12-09",
+   "summary": "집사님들 반려묘와 함께하는 행복한 공간입니다! 고양이 입양을 고민하거나 묘종을 알아보다 보면 한 번쯤 시선을 빼앗기는 매력적인 품종이 있습니다. 바로 날렵한 근육질 몸매와 신비로운 눈빛을 가진 아비시니안(Abyssinian)입니다.",
+   "char_count": 3264,
+   "char_count_no_space": 2512,
+   "heading_count": 6,
+   "image_count": 7,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "고양이 백과",
+    "품종.특징",
+    "고양이",
+    "아비시니안",
+    "성격"
+   ],
+   "reading_minutes": 7
+  },
+  {
+   "id": "pippin86-224509206589",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "pippin86",
+   "blogger_name": "비정상묘담",
+   "platform": "네이버블로그",
+   "title": "고양이 두 마리를 10년 키워보니 | 좋아하는 장난감도 놀아주는 방법도 달랐어요",
+   "url": "https://blog.naver.com/pippin86/224509206589",
+   "published_at": "2026-12-09T09:30:00+09:00",
+   "published_date": "2026-12-09",
+   "summary": "10년차 집사가 끄적이는 다묘생활, 집사 블로그 비정상묘담🐾입니다. 돈 주고 산 장난감에는 시큰둥하더니 사은품으로 받은 양털공을 던져주자 달려가서 물고 오는 콩이.",
+   "char_count": 2173,
+   "char_count_no_space": 1657,
+   "heading_count": 5,
+   "image_count": 21,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "고양이장난감",
+    "고양이낚시대",
+    "고양이장난감추천",
+    "고양이낚시대장난감",
+    "고양이낚시대장난감리필"
+   ],
+   "reading_minutes": 4
+  },
+  {
+   "id": "heevely119-224509455311",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "heevely119",
+   "blogger_name": "보리로운 하루",
+   "platform": "네이버블로그",
+   "title": "냥춘기 시작인가요? 캣닢 장난감 앞에서 폭주한 보리 고양이의 하루ㅋㅋㅋ",
+   "url": "https://blog.naver.com/heevely119/224509455311",
+   "published_at": "2026-12-09T08:59:50+09:00",
+   "published_date": "2026-12-09",
+   "summary": "혹시 이게 바로 냥춘기 시작인가요? 😂 예전에는 캣닢 장난감의 캣닢 사탕 부분에만 관심을 보이더니, 이제는 장난감에 달린 야자나무 잎까지 이빨로 물어뜯기 시작했답니다.",
+   "char_count": 1400,
+   "char_count_no_space": 1076,
+   "heading_count": 6,
+   "image_count": 0,
+   "title_pattern": "질문형",
+   "keywords": [
+    "고양이일상",
+    "반려묘일상",
+    "고양이블로그",
+    "고양이장난감",
+    "캣닢장난감"
+   ],
+   "reading_minutes": 3
   },
   {
    "id": "kor5411-224509232952",
@@ -2632,6 +2892,32 @@
     "고양이체중"
    ],
    "reading_minutes": 11
+  },
+  {
+   "id": "heestory1212-224508221249",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "heestory1212",
+   "blogger_name": "SURI ZIPSA",
+   "platform": "네이버블로그",
+   "title": "2027년 달력은 우리 집 고양이 수리로 만들었습니다!",
+   "url": "https://blog.naver.com/heestory1212/224508221249",
+   "published_at": "2026-12-08T19:30:00+09:00",
+   "published_date": "2026-12-08",
+   "summary": "🐾 수리와 가족이 되기까지 마당냥이였던 수리가 우리 가족이 되기까지의 이야기 👉 1편부터 보기 길고양이 입양 이야기 | 마당냥이 수리를 처음 만난 날 (가족이 되기까지①) 햇살 아래에서 편안하게 잠든 수리를 보면, 처음부터 우리 집 고양이였을 것 같지만 사실은 아니에요. blog.naver.com 어느새 12월, 연말입니다.",
+   "char_count": 3869,
+   "char_count_no_space": 2957,
+   "heading_count": 0,
+   "image_count": 41,
+   "title_pattern": "숫자·리스트형",
+   "keywords": [
+    "집사의기록",
+    "제주일상",
+    "제주살이",
+    "제주라이프",
+    "고양이일상"
+   ],
+   "reading_minutes": 8
   },
   {
    "id": "petguide.tistory.com-f3d03e1fda",
@@ -2788,6 +3074,32 @@
     "강아지사료"
    ],
    "reading_minutes": 5
+  },
+  {
+   "id": "heestory1212-224507523635",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "heestory1212",
+   "blogger_name": "SURI ZIPSA",
+   "platform": "네이버블로그",
+   "title": "고양이가 좋아하는 자리, 식탁 의자 위 쿠션",
+   "url": "https://blog.naver.com/heestory1212/224507523635",
+   "published_at": "2026-12-07T19:20:00+09:00",
+   "published_date": "2026-12-07",
+   "summary": "🐾 수리와 가족이 되기까지 마당냥이였던 수리가 우리 가족이 되기까지의 이야기 👉 1편부터 보기 길고양이 입양 이야기 | 마당냥이 수리를 처음 만난 날 (가족이 되기까지①) 햇살 아래에서 편안하게 잠든 수리를 보면, 처음부터 우리 집 고양이였을 것 같지만 사실은 아니에요. blog.naver.com 겨울에는 주로 좌식 생활을 유지하는 편인데요.",
+   "char_count": 2159,
+   "char_count_no_space": 1650,
+   "heading_count": 0,
+   "image_count": 13,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "고양이가좋아하는자리",
+    "고양이쿠션",
+    "고양이휴식공간",
+    "고양이일상",
+    "고양이식탁쿠션"
+   ],
+   "reading_minutes": 4
   },
   {
    "id": "kor5411-224507520066",
@@ -2972,58 +3284,6 @@
    "reading_minutes": 5
   },
   {
-   "id": "kor5411-224506401873",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "kor5411",
-   "blogger_name": "빈센트 아케이브",
-   "platform": "네이버블로그",
-   "title": "2026 궁디팡팡 캣페스타 마지막 날 후기 | 앙꼬 용품 쇼핑부터 냐옹신 강의까지",
-   "url": "https://blog.naver.com/kor5411/224506401873",
-   "published_at": "2026-12-06T21:24:22+09:00",
-   "published_date": "2026-12-06",
-   "summary": "🐾 집에 와서 사진을 넘겨보니 제 손에 들린 게 계속 바뀌더라고요. 입구에서는 ‘12.6’이 찍힌 빨간 팔찌, 전시장 안에서는 노란 이벤트 카드, 마지막 사진에서는 큼직한 초록 쇼핑백.",
-   "char_count": 1666,
-   "char_count_no_space": 1265,
-   "heading_count": 0,
-   "image_count": 10,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "궁디팡팡캣페스타",
-    "궁디팡팡후기",
-    "서울세텍",
-    "고양이박람회",
-    "고양이용품"
-   ],
-   "reading_minutes": 3
-  },
-  {
-   "id": "kor5411-224506397499",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "kor5411",
-   "blogger_name": "빈센트 아케이브",
-   "platform": "네이버블로그",
-   "title": "고양이 양치·발톱깎기, 어디서부터? 궁디팡팡 냐옹신 강의에서 배운 첫걸음",
-   "url": "https://blog.naver.com/kor5411/224506397499",
-   "published_at": "2026-12-06T21:19:58+09:00",
-   "published_date": "2026-12-06",
-   "summary": "발톱을 하나도 안 깎았는데, 오늘 발톱깎기 연습은 성공일 수 있을까요? 올해 마지막 궁디팡팡 캣페스타에서 제가 제일 반갑게 들은 이야기가 이거였어요.",
-   "char_count": 1673,
-   "char_count_no_space": 1262,
-   "heading_count": 0,
-   "image_count": 8,
-   "title_pattern": "질문형",
-   "keywords": [
-    "초보집사",
-    "고양이양치",
-    "고양이발톱깎기",
-    "고양이칫솔",
-    "궁디팡팡캣페스타"
-   ],
-   "reading_minutes": 3
-  },
-  {
    "id": "dani_da-224500293208",
    "field": "pet_cat",
    "field_label": "반려동물 · 고양이 · 일상",
@@ -3074,6 +3334,32 @@
     "아기고양이"
    ],
    "reading_minutes": 12
+  },
+  {
+   "id": "heestory1212-224505920073",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "heestory1212",
+   "blogger_name": "SURI ZIPSA",
+   "platform": "네이버블로그",
+   "title": "제주 시골집 마당냥이들, 길고양이 가족이 가끔 찾아옵니다.",
+   "url": "https://blog.naver.com/heestory1212/224505920073",
+   "published_at": "2026-12-06T19:30:00+09:00",
+   "published_date": "2026-12-06",
+   "summary": "🐾 수리와 가족이 되기까지 마당냥이였던 수리가 우리 가족이 되기까지의 이야기 👉 1편부터 보기 길고양이 입양 이야기 | 마당냥이 수리를 처음 만난 날 (가족이 되기까지①) 햇살 아래에서 편안하게 잠든 수리를 보면, 처음부터 우리 집 고양이였을 것 같지만 사실은 아니에요. blog.naver.com 수리를 만났던 그 마당에, 요즘은 동네 냥이들이 찾아오는 날들이 있습니다.",
+   "char_count": 2881,
+   "char_count_no_space": 2195,
+   "heading_count": 0,
+   "image_count": 13,
+   "title_pattern": "정보·가이드형",
+   "keywords": [
+    "제주고양이",
+    "제주길고양이",
+    "제주마당냥이",
+    "제주시골집",
+    "시골집일상"
+   ],
+   "reading_minutes": 6
   },
   {
    "id": "petguide.tistory.com-32718e9589",
@@ -3232,32 +3518,6 @@
    "reading_minutes": 7
   },
   {
-   "id": "pippin86-224505548534",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "pippin86",
-   "blogger_name": "비정상묘담",
-   "platform": "네이버블로그",
-   "title": "새벽에 고양이가 갑자기 아플 때 | 응급처치부터 24시 병원까지",
-   "url": "https://blog.naver.com/pippin86/224505548534",
-   "published_at": "2026-12-06T00:04:47+09:00",
-   "published_date": "2026-12-06",
-   "summary": "10년차 집사가 끄적이는 다묘생활, 집사 블로그 비정상묘담🐾입니다. 고양이가 갑자기 토한다면 아침까지 기다려도 될까요?",
-   "char_count": 3657,
-   "char_count_no_space": 2794,
-   "heading_count": 5,
-   "image_count": 21,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "고양이응급처치",
-    "고양이응급시대처방법",
-    "고양이응급상황",
-    "고양이24시간진료",
-    "고양이응급진료"
-   ],
-   "reading_minutes": 7
-  },
-  {
    "id": "heevely119-224505545086",
    "field": "pet_cat",
    "field_label": "반려동물 · 고양이 · 일상",
@@ -3308,6 +3568,32 @@
     "고양이화장실오래앉아있음"
    ],
    "reading_minutes": 4
+  },
+  {
+   "id": "heestory1212-224504883162",
+   "field": "pet_cat",
+   "field_label": "반려동물 · 고양이 · 일상",
+   "blogger_id": "heestory1212",
+   "blogger_name": "SURI ZIPSA",
+   "platform": "네이버블로그",
+   "title": "고양이 습식사료 후기 | 웰니스 타이니 테이스터 플레이크 (참치와 연어)",
+   "url": "https://blog.naver.com/heestory1212/224504883162",
+   "published_at": "2026-12-05T19:30:00+09:00",
+   "published_date": "2026-12-05",
+   "summary": "🐾 수리와 가족이 되기까지 마당냥이였던 수리가 우리 가족이 되기까지의 이야기 👉 1편부터 보기 길고양이 입양 이야기 | 마당냥이 수리를 처음 만난 날 (가족이 되기까지①) 햇살 아래에서 편안하게 잠든 수리를 보면, 처음부터 우리 집 고양이였을 것 같지만 사실은 아니에요. blog.naver.com 오늘은 제가 직접 먹여보고 싶어서 구매해 본 웰니스 타이니 테이스터 플레이크 주식 파우치 후기를 작성해 보려고 합니다.",
+   "char_count": 3188,
+   "char_count_no_space": 2426,
+   "heading_count": 0,
+   "image_count": 17,
+   "title_pattern": "후기·경험형",
+   "keywords": [
+    "웰니스습식",
+    "웰니스고양이사료",
+    "웰니스타이니테이스터",
+    "타이니테이스터플레이크",
+    "고양이습식사료"
+   ],
+   "reading_minutes": 6
   },
   {
    "id": "petguide.tistory.com-0f1d4e36ce",
@@ -3440,110 +3726,6 @@
    "reading_minutes": 4
   },
   {
-   "id": "dani_da-224500208926",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "dani_da",
-   "blogger_name": "다다의 모든것",
-   "platform": "네이버블로그",
-   "title": "고양이 턱드름? 사료 묻은 줄 알았던 검은 점, 닦기 전에 보세요",
-   "url": "https://blog.naver.com/dani_da/224500208926",
-   "published_at": "2026-12-04T21:10:00+09:00",
-   "published_date": "2026-12-04",
-   "summary": "고양이 턱드름은 생각도 못 하고 처음엔 사료가 묻은 줄 알았어요. '밥을 얼마나 야무지게 먹은 거야ㅋㅋ' 했거든요.",
-   "char_count": 2351,
-   "char_count_no_space": 1767,
-   "heading_count": 16,
-   "image_count": 13,
-   "title_pattern": "질문형",
-   "keywords": [
-    "고양이턱드름",
-    "고양이턱드름관리",
-    "고양이턱검은점",
-    "고양이턱검은깨",
-    "고양이턱드름원인"
-   ],
-   "reading_minutes": 5
-  },
-  {
-   "id": "petguide.tistory.com-e8e6a9d27f",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "petguide.tistory.com",
-   "blogger_name": "반려동물 이야기",
-   "platform": "티스토리",
-   "title": "아이와 고양이 키우기, 몇 살에 어떤 돌봄을 맡길 수 있을까?",
-   "url": "https://petguide.tistory.com/entry/%EC%95%84%EC%9D%B4%EC%99%80-%EA%B3%A0%EC%96%91%EC%9D%B4-%ED%82%A4%EC%9A%B0%EA%B8%B0-%EB%AA%87-%EC%82%B4%EC%97%90-%EC%96%B4%EB%96%A4-%EB%8F%8C%EB%B4%84%EC%9D%84-%EB%A7%A1%EA%B8%B8-%EC%88%98-%EC%9E%88%EC%9D%84%EA%B9%8C",
-   "published_at": "2026-12-04T19:48:10+09:00",
-   "published_date": "2026-12-04",
-   "summary": "※이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. \"아이가 몇 살쯤 되면 고양이를 키워도 될까요?\" 정답 나이는 따로 없어요. 아이가 어려도 고양이와 함께 살 수 있고, 다만 나이에 따라 아이가 맡을 수 있는 일과 어른이 지켜봐야 하는 일이 달라져요.",
-   "char_count": 1678,
-   "char_count_no_space": 1261,
-   "heading_count": 5,
-   "image_count": 4,
-   "title_pattern": "질문형",
-   "keywords": [
-    "냥냥이의 세계",
-    "고양이",
-    "고양이사료",
-    "고양이용품",
-    "고양이장난감"
-   ],
-   "reading_minutes": 3
-  },
-  {
-   "id": "mn0-0nm.tistory.com-6a852c530e",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "mn0-0nm.tistory.com",
-   "blogger_name": "냥집사의 정보공유",
-   "platform": "티스토리",
-   "title": "버밀라 고양이의 모든 것: 유래부터 성격, 수명, 입양 전 체크리스트까지 완벽 정리",
-   "url": "https://mn0-0nm.tistory.com/entry/%EB%B2%84%EB%B0%80%EB%9D%BC-%EA%B3%A0%EC%96%91%EC%9D%B4%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%83-%EC%9C%A0%EB%9E%98%EB%B6%80%ED%84%B0-%EC%84%B1%EA%B2%A9-%EC%88%98%EB%AA%85-%EC%9E%85%EC%96%91-%EC%A0%84-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8%EA%B9%8C%EC%A7%80-%EC%99%84%EB%B2%BD-%EC%A0%95%EB%A6%AC",
-   "published_at": "2026-12-04T15:36:59+09:00",
-   "published_date": "2026-12-04",
-   "summary": "집사님들 반려묘와 함께하는 행복한 공간입니다! 오늘은 전 세계 애묘인들 사이에서 '아이라인을 그린 듯한 고양이', '우아한 은빛 요정'으로 불리며 사랑받고 있는 버밀라(Burmilla) 고양이에 대해 자세히 알아보겠습니다. 버밀라 고양이의 탄생 비화부터 외형적 특징, 성격, 그리고 건강 관리법까지 꼼꼼하게 정리해 드릴게요.",
-   "char_count": 3510,
-   "char_count_no_space": 2703,
-   "heading_count": 5,
-   "image_count": 6,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "고양이 백과",
-    "품종.특징",
-    "버밀라",
-    "고양이",
-    "고양이의"
-   ],
-   "reading_minutes": 7
-  },
-  {
-   "id": "heevely119-224503570870",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "heevely119",
-   "blogger_name": "보리로운 하루",
-   "platform": "네이버블로그",
-   "title": "싱가푸라 고양이 특징과 성격, 세계에서 가장 작은 고양이 품종일까?",
-   "url": "https://blog.naver.com/heevely119/224503570870",
-   "published_at": "2026-12-04T09:05:32+09:00",
-   "published_date": "2026-12-04",
-   "summary": "고양이를 좋아하다 보면 정말 다양한 품종이 있다는 걸 알게 되는데요. 오늘은 작고 아담한 체구에 커다란 눈과 귀까지 가지고 있어 유독 사랑스러운 싱가푸라 고양이에 대해 알아보려고 해요. 이름부터 조금 특별한 싱가푸라 고양이!",
-   "char_count": 1963,
-   "char_count_no_space": 1495,
-   "heading_count": 8,
-   "image_count": 10,
-   "title_pattern": "질문형",
-   "keywords": [
-    "싱가푸라고양이",
-    "싱가푸라",
-    "싱가푸라고양이특징",
-    "싱가푸라성격",
-    "고양이품종"
-   ],
-   "reading_minutes": 4
-  },
-  {
    "id": "dhrkfl88-224503533458",
    "field": "pet_cat",
    "field_label": "반려동물 · 고양이 · 일상",
@@ -3594,32 +3776,6 @@
     "반려동물있는집크리스마스트리장식품주의"
    ],
    "reading_minutes": 5
-  },
-  {
-   "id": "dhrkfl88-224500747223",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "dhrkfl88",
-   "blogger_name": "리트리버 다루와 이루",
-   "platform": "네이버블로그",
-   "title": "고양이가 우는 이유/ 새벽마다 집사를 깨우는 울음 소리 왜?",
-   "url": "https://blog.naver.com/dhrkfl88/224500747223",
-   "published_at": "2026-12-02T08:28:47+09:00",
-   "published_date": "2026-12-02",
-   "summary": "고양이는 사람처럼 말을 할 수 없기 때문에 울음소리로 자신의 감정이나 요구를 표현합니다. 집에서 생활하는 고양이는 보호자와 소통하기 위해 다양한 울음소리를 내기도 하기 때문에 어떤 표현인지를 잘 알아야 합니다.",
-   "char_count": 1857,
-   "char_count_no_space": 1396,
-   "heading_count": 2,
-   "image_count": 5,
-   "title_pattern": "질문형",
-   "keywords": [
-    "고양이울음",
-    "고양이가우는이유",
-    "고양이울음소리",
-    "고양이집사",
-    "리트리버 다루와 이루"
-   ],
-   "reading_minutes": 4
   },
   {
    "id": "moryworld-224500579890",
@@ -3674,32 +3830,6 @@
    "reading_minutes": 4
   },
   {
-   "id": "alflwlq-224497500916",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "alflwlq",
-   "blogger_name": "Mini 와 JJuni의 일상♥",
-   "platform": "네이버블로그",
-   "title": "[고양이 일상] 12년 함께한 깽깽이, 어느새 3살 쿠키·크림이♥ 앞으로도 오래오래 같이 살자!",
-   "url": "https://blog.naver.com/alflwlq/224497500916",
-   "published_at": "2026-11-30T00:15:58+09:00",
-   "published_date": "2026-11-30",
-   "summary": "오늘은 맛집도 카페도 아니고 우리 집 냥이들 이야기 들고 왔어요ㅎㅎ 요즘 사진첩을 정리하다가 깽깽이랑 같이 산 세월이 벌써 12년이라는 걸 새삼 느꼈거든요 그래서 오늘은 세 마리 소소한 하루를 한번 남겨보려고 해요~~ 🐈 12년을 함께한 첫째, 깽깽이 첫 번째 주인공은 우리 깽깽이예요!",
-   "char_count": 1237,
-   "char_count_no_space": 939,
-   "heading_count": 0,
-   "image_count": 10,
-   "title_pattern": "숫자·리스트형",
-   "keywords": [
-    "고양이일상",
-    "고양이세마리",
-    "다묘가정",
-    "다묘가정일상",
-    "집사일상"
-   ],
-   "reading_minutes": 2
-  },
-  {
    "id": "moryworld-224495231653",
    "field": "pet_cat",
    "field_label": "반려동물 · 고양이 · 일상",
@@ -3724,110 +3854,6 @@
     "고양이습식사료"
    ],
    "reading_minutes": 3
-  },
-  {
-   "id": "moryworld-224493443378",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "moryworld",
-   "blogger_name": "포동이는 먼치킨✨",
-   "platform": "네이버블로그",
-   "title": "고양이와 이불의 모든 것! 추천 소재, 소변 테러하는 이유",
-   "url": "https://blog.naver.com/moryworld/224493443378",
-   "published_at": "2026-11-26T18:24:20+09:00",
-   "published_date": "2026-11-26",
-   "summary": "추천 소재, 소변 테러하는 이유 내 자리야 얌마,, 저희 집 고양이 포동이는 제가 새로 쿠션이나 방석을 사거나 하면 어느새 자기가 다 차지하고 있더라구요.. 푹신하면 그냥 다 자기가 차지하는 거 같은데 어떤 날에는 퇴근하고 집에 돌아와 보면 제가 눕는 자리에 제가 베는 베개를 베고 사람처럼 누워있어서 어이없을 때도 많은데요, 이번 포스팅에서는 고양이와 이불에 대한 여러가지 궁금증들을 알아보도록 할게요!",
-   "char_count": 2159,
-   "char_count_no_space": 1622,
-   "heading_count": 4,
-   "image_count": 16,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "고양이이불",
-    "고양이소변",
-    "초보 냥집사",
-    "고양이",
-    "이불"
-   ],
-   "reading_minutes": 4
-  },
-  {
-   "id": "alflwlq-224489873892",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "alflwlq",
-   "blogger_name": "Mini 와 JJuni의 일상♥",
-   "platform": "네이버블로그",
-   "title": "[강릉감자빵 맛집] 강릉이래요 꿀감자빵, 강릉중앙시장 먹거리 솔직 후기",
-   "url": "https://blog.naver.com/alflwlq/224489873892",
-   "published_at": "2026-11-24T13:45:11+09:00",
-   "published_date": "2026-11-24",
-   "summary": "강릉 하면 떠오르는 먹거리 중 하나가 바로 감자빵이잖아요 ㅎㅎ 저도 예전에 강릉이나 춘천에 놀러 갔을 때 감자빵을 먹어본 적이 있는데, 또 먹고 싶어도 은근 거리가 있어서 먹기가 힘들었거든요..ㅠㅠ 근데!!! 택배가 가능한 감자빵맛집이 있다지 뭐에요? 그래서 바~~로 주문해서 강릉중앙시장 맛집으로 알려진 강릉이래요 꿀감자빵을 먹어보게 되었어요!!!",
-   "char_count": 3405,
-   "char_count_no_space": 2665,
-   "heading_count": 2,
-   "image_count": 16,
-   "title_pattern": "후기·경험형",
-   "keywords": [
-    "강릉감자빵",
-    "강릉감자빵맛집",
-    "강릉이래요",
-    "강릉이래요감자빵",
-    "강릉꿀감자빵"
-   ],
-   "reading_minutes": 7
-  },
-  {
-   "id": "alflwlq-224478432179",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "alflwlq",
-   "blogger_name": "Mini 와 JJuni의 일상♥",
-   "platform": "네이버블로그",
-   "title": "[부천역 빵집 추천] 찰찰보리식빵 부천역점 솔직후기!",
-   "url": "https://blog.naver.com/alflwlq/224478432179",
-   "published_at": "2026-11-16T00:41:14+09:00",
-   "published_date": "2026-11-16",
-   "summary": "빵을 워낙 좋아하는 저희는 지나가다가 맛있어 보이는 빵집이 보이면 그냥 지나치기가 참 어려운데요ㅎㅎ 이번에는 찰찰보리식빵 부천역직영점에 다녀왔어요!",
-   "char_count": 2801,
-   "char_count_no_space": 2191,
-   "heading_count": 2,
-   "image_count": 18,
-   "title_pattern": "후기·경험형",
-   "keywords": [
-    "부천역빵집",
-    "부천역빵집추천",
-    "부천빵집",
-    "부천빵집추천",
-    "부천역베이커리"
-   ],
-   "reading_minutes": 6
-  },
-  {
-   "id": "alflwlq-224472451223",
-   "field": "pet_cat",
-   "field_label": "반려동물 · 고양이 · 일상",
-   "blogger_id": "alflwlq",
-   "blogger_name": "Mini 와 JJuni의 일상♥",
-   "platform": "네이버블로그",
-   "title": "고양이 세 마리와 함께하는 집사 일상♥ 깽깽이, 쿠키, 크림이의 어느날",
-   "url": "https://blog.naver.com/alflwlq/224472451223",
-   "published_at": "2026-11-11T05:27:29+09:00",
-   "published_date": "2026-11-11",
-   "summary": "미니에요~ 오늘은 맛집이나 여행 이야기가 아닌, 저희 집 귀염둥이들의 소소한 일상을 들고 왔어요ㅎㅎ 저희 집에는 무려 고양이가 세 마리나 살고 있답니다!",
-   "char_count": 1868,
-   "char_count_no_space": 1458,
-   "heading_count": 0,
-   "image_count": 10,
-   "title_pattern": "정보·가이드형",
-   "keywords": [
-    "고양이일상",
-    "고양이세마리",
-    "다묘가정",
-    "다묘가정일상",
-    "집사일상"
-   ],
-   "reading_minutes": 4
   }
  ],
  "bloggers": [
@@ -3875,30 +3901,7 @@
    ],
    "last_published_at": "2026-12-04T01:19:38+09:00",
    "activity_score": 16.7,
-   "recent_post_count": 26
-  },
-  {
-   "id": "marketv.tistory.com",
-   "name": "인생 승리에 도움되는 \n아이템 상점",
-   "platform": "티스토리",
-   "url": "https://marketv.tistory.com/",
-   "rss_url": "https://marketv.tistory.com/rss",
-   "field": "finance",
-   "post_count": 5,
-   "avg_char_count": 5801,
-   "avg_image_count": 0.8,
-   "avg_heading_count": 9.2,
-   "top_keywords": [
-    "오늘의 핫이슈",
-    "가상자산 시장",
-    "비트코인 4만달러",
-    "비트코인 급락",
-    "비트코인 시세",
-    "2027 4대보험료"
-   ],
-   "last_published_at": "2026-12-06T17:10:26+09:00",
-   "activity_score": 15.68,
-   "recent_post_count": 30
+   "recent_post_count": 28
   },
   {
    "id": "divfree",
@@ -3908,18 +3911,18 @@
    "rss_url": "https://rss.blog.naver.com/divfree.xml",
    "field": "finance",
    "post_count": 5,
-   "avg_char_count": 1475,
-   "avg_image_count": 5.2,
+   "avg_char_count": 1446,
+   "avg_image_count": 5.8,
    "avg_heading_count": 0.4,
    "top_keywords": [
-    "미국주식",
-    "SCHD주가",
+    "SCHD12월배당금",
     "SCHD배당성장률",
-    "배당성장ETF",
-    "배당투자",
-    "둔촌주공분양가"
+    "미국주식",
+    "SCHD4분기배당금",
+    "SCHD배당금",
+    "SCHD배당률"
    ],
-   "last_published_at": "2026-12-08T19:25:56+09:00",
+   "last_published_at": "2026-12-09T12:09:56+09:00",
    "activity_score": 15.64,
    "recent_post_count": 30
   },
@@ -3931,19 +3934,19 @@
    "rss_url": "https://rss.blog.naver.com/minpro38.xml",
    "field": "finance",
    "post_count": 5,
-   "avg_char_count": 2996,
-   "avg_image_count": 6.6,
-   "avg_heading_count": 13.0,
+   "avg_char_count": 2835,
+   "avg_image_count": 6.4,
+   "avg_heading_count": 12.6,
    "top_keywords": [
-    "배당기준일",
-    "배당락일",
-    "삼성전자배당기준일",
-    "현대차배당기준일",
-    "하이닉스배당기준일",
-    "환노출"
+    "맥쿼리인프라",
+    "맥쿼리인프라배당금",
+    "맥쿼리인프라배당일",
+    "맥쿼리인프라배당락일",
+    "맥쿼리인프라배당기준일",
+    "배당기준일"
    ],
-   "last_published_at": "2026-12-09T05:00:00+09:00",
-   "activity_score": 15.63,
+   "last_published_at": "2026-12-10T05:00:00+09:00",
+   "activity_score": 15.64,
    "recent_post_count": 30
   },
   {
@@ -3977,42 +3980,19 @@
    "rss_url": "https://rss.blog.naver.com/lalaranee.xml",
    "field": "finance",
    "post_count": 5,
-   "avg_char_count": 1964,
-   "avg_image_count": 4.2,
+   "avg_char_count": 1914,
+   "avg_image_count": 4.8,
    "avg_heading_count": 8.8,
    "top_keywords": [
-    "코스피",
-    "삼성전자주가",
-    "삼성전자",
-    "삼성전자목표주가",
-    "삼성전자급락",
-    "반도체주"
+    "금리",
+    "기준금리",
+    "금리인상",
+    "한국은행",
+    "적금",
+    "삼성전자주가"
    ],
-   "last_published_at": "2026-12-08T22:26:14+09:00",
+   "last_published_at": "2026-12-09T14:53:33+09:00",
    "activity_score": 15.63,
-   "recent_post_count": 30
-  },
-  {
-   "id": "by-habit",
-   "name": "이우유의 머니 패스포트",
-   "platform": "네이버블로그",
-   "url": "https://blog.naver.com/by-habit",
-   "rss_url": "https://rss.blog.naver.com/by-habit.xml",
-   "field": "finance",
-   "post_count": 5,
-   "avg_char_count": 2109,
-   "avg_image_count": 9.2,
-   "avg_heading_count": 3.0,
-   "top_keywords": [
-    "국민연금",
-    "국민연금예상수령액",
-    "국민연금납입기간",
-    "국민연금예상수령액조회",
-    "국민연금납부액조회",
-    "테슬라"
-   ],
-   "last_published_at": "2026-12-08T21:57:10+09:00",
-   "activity_score": 15.62,
    "recent_post_count": 30
   },
   {
@@ -4023,18 +4003,18 @@
    "rss_url": "https://rss.blog.naver.com/whfotkd12.xml",
    "field": "finance",
    "post_count": 5,
-   "avg_char_count": 5215,
-   "avg_image_count": 8.0,
-   "avg_heading_count": 12.8,
+   "avg_char_count": 4124,
+   "avg_image_count": 6.6,
+   "avg_heading_count": 9.6,
    "top_keywords": [
-    "삼성전자",
-    "삼성전자주가",
-    "삼성전자주가전망",
-    "삼성전자2027년전망",
-    "삼성전자실적",
+    "이랜시스",
+    "이랜시스주가",
+    "이랜시스주가전망",
+    "이랜시스급등이유",
+    "이랜시스실적",
     "주식투자"
    ],
-   "last_published_at": "2026-12-08T23:25:05+09:00",
+   "last_published_at": "2026-12-09T20:39:24+09:00",
    "activity_score": 15.62,
    "recent_post_count": 30
   },
@@ -4046,19 +4026,65 @@
    "rss_url": "https://rss.blog.naver.com/moneygrove.xml",
    "field": "finance",
    "post_count": 5,
-   "avg_char_count": 2533,
-   "avg_image_count": 3.6,
-   "avg_heading_count": 12.4,
+   "avg_char_count": 2438,
+   "avg_image_count": 4.6,
+   "avg_heading_count": 12.0,
    "top_keywords": [
-    "금리",
-    "기준금리",
-    "한국은행",
+    "코스피",
+    "코스피전망",
     "FOMC",
-    "기준금리인상",
-    "예금금리"
+    "SK하이닉스주가",
+    "SK하이닉스",
+    "SK하이닉스목표주가"
    ],
-   "last_published_at": "2026-12-08T20:50:00+09:00",
+   "last_published_at": "2026-12-09T21:20:00+09:00",
    "activity_score": 15.62,
+   "recent_post_count": 30
+  },
+  {
+   "id": "the_hye_jin",
+   "name": "열달로그의 돈버는 경제노트",
+   "platform": "네이버블로그",
+   "url": "https://blog.naver.com/the_hye_jin",
+   "rss_url": "https://rss.blog.naver.com/the_hye_jin.xml",
+   "field": "finance",
+   "post_count": 5,
+   "avg_char_count": 2165,
+   "avg_image_count": 11.8,
+   "avg_heading_count": 8.0,
+   "top_keywords": [
+    "생활재테크",
+    "자녀증여한도",
+    "자녀증여",
+    "증여한도",
+    "돈을",
+    "인스타그램마케팅"
+   ],
+   "last_published_at": "2026-12-09T13:26:02+09:00",
+   "activity_score": 15.62,
+   "recent_post_count": 30
+  },
+  {
+   "id": "by-habit",
+   "name": "이우유의 머니 패스포트",
+   "platform": "네이버블로그",
+   "url": "https://blog.naver.com/by-habit",
+   "rss_url": "https://rss.blog.naver.com/by-habit.xml",
+   "field": "finance",
+   "post_count": 5,
+   "avg_char_count": 2003,
+   "avg_image_count": 8.8,
+   "avg_heading_count": 3.4,
+   "top_keywords": [
+    "파킹통장",
+    "파킹통장뜻",
+    "파킹통장이자",
+    "파킹통장금리",
+    "파킹통장CMA",
+    "국민연금"
+   ],
+   "last_published_at": "2026-12-09T22:01:47+09:00",
+   "activity_score": 15.61,
    "recent_post_count": 30
   },
   {
@@ -4092,18 +4118,18 @@
    "rss_url": "https://rss.blog.naver.com/dlrnltnr22.xml",
    "field": "ai_monetize",
    "post_count": 5,
-   "avg_char_count": 2452,
-   "avg_image_count": 6.4,
-   "avg_heading_count": 2.8,
+   "avg_char_count": 2544,
+   "avg_image_count": 7.2,
+   "avg_heading_count": 2.4,
    "top_keywords": [
     "클로드",
     "Claude",
-    "AI부업",
+    "AI활용",
     "클로드사용법",
-    "AI자동화",
-    "블로그부업"
+    "클로드아티팩트",
+    "아티팩트사용법"
    ],
-   "last_published_at": "2026-12-08T22:09:13+09:00",
+   "last_published_at": "2026-12-09T08:49:02+09:00",
    "activity_score": 15.62,
    "recent_post_count": 30
   },
@@ -4115,18 +4141,64 @@
    "rss_url": "https://wanglan.tistory.com/rss",
    "field": "ai_monetize",
    "post_count": 5,
-   "avg_char_count": 6433,
+   "avg_char_count": 6359,
    "avg_image_count": 2.0,
-   "avg_heading_count": 7.0,
+   "avg_heading_count": 5.6,
    "top_keywords": [
     "AI-update-new",
     "ai 코딩 도구",
-    "claude code",
     "Anthropic",
-    "codex cli",
-    "나만의 인사이트"
+    "claude code",
+    "Codex",
+    "codex cli"
    ],
-   "last_published_at": "2026-12-08T10:21:28+09:00",
+   "last_published_at": "2026-12-09T23:14:27+09:00",
+   "activity_score": 15.62,
+   "recent_post_count": 30
+  },
+  {
+   "id": "shanyastory",
+   "name": "주목, 뼈발라 IT 연구소",
+   "platform": "네이버블로그",
+   "url": "https://blog.naver.com/shanyastory",
+   "rss_url": "https://rss.blog.naver.com/shanyastory.xml",
+   "field": "ai_monetize",
+   "post_count": 5,
+   "avg_char_count": 2970,
+   "avg_image_count": 5.6,
+   "avg_heading_count": 4.0,
+   "top_keywords": [
+    "캔바AI",
+    "캔바코라",
+    "CanvaCora",
+    "캔바무료",
+    "AI디자인",
+    "네이버AI비서"
+   ],
+   "last_published_at": "2026-12-09T13:07:58+09:00",
+   "activity_score": 15.62,
+   "recent_post_count": 30
+  },
+  {
+   "id": "ai-siljeon-lab",
+   "name": "AI 실전연구소",
+   "platform": "네이버블로그",
+   "url": "https://blog.naver.com/ai-siljeon-lab",
+   "rss_url": "https://rss.blog.naver.com/ai-siljeon-lab.xml",
+   "field": "ai_monetize",
+   "post_count": 5,
+   "avg_char_count": 6036,
+   "avg_image_count": 7.4,
+   "avg_heading_count": 2.4,
+   "top_keywords": [
+    "네이버AI슬롭",
+    "AI슬롭",
+    "AI슬롭뜻",
+    "네이버블로그",
+    "블로그저품질",
+    "E8DCC8도"
+   ],
+   "last_published_at": "2026-12-10T00:50:00+09:00",
    "activity_score": 15.62,
    "recent_post_count": 30
   },
@@ -4138,18 +4210,18 @@
    "rss_url": "https://rss.blog.naver.com/shinjungbun.xml",
    "field": "ai_monetize",
    "post_count": 5,
-   "avg_char_count": 2180,
+   "avg_char_count": 2102,
    "avg_image_count": 3.0,
-   "avg_heading_count": 11.4,
+   "avg_heading_count": 10.4,
    "top_keywords": [
-    "AI영어회화",
-    "영어회화프롬프트",
-    "챗GPT영어",
-    "제미나이영어",
-    "영어말하기연습",
-    "AI번역기"
+    "AI챗봇",
+    "검열없는AI",
+    "AI남자친구",
+    "AI대리연애",
+    "개인정보보호",
+    "AI뉴스브리핑"
    ],
-   "last_published_at": "2026-12-08T20:00:00+09:00",
+   "last_published_at": "2026-12-09T21:11:11+09:00",
    "activity_score": 15.61,
    "recent_post_count": 30
   },
@@ -4184,20 +4256,43 @@
    "rss_url": "https://rss.blog.naver.com/ai_research_center.xml",
    "field": "ai_monetize",
    "post_count": 5,
-   "avg_char_count": 2202,
+   "avg_char_count": 2220,
    "avg_image_count": 2.0,
    "avg_heading_count": 0.0,
    "top_keywords": [
     "AI부업",
-    "첫글",
-    "AI부업비용",
-    "AI제작비",
-    "부업실험",
-    "부업비용"
+    "AI대본쓰기",
+    "유튜브대본",
+    "챗GPT대본",
+    "AI대본",
+    "유튜브롱폼"
    ],
-   "last_published_at": "2026-12-07T07:00:00+09:00",
-   "activity_score": 15.36,
-   "recent_post_count": 19
+   "last_published_at": "2026-12-09T07:00:00+09:00",
+   "activity_score": 15.41,
+   "recent_post_count": 20
+  },
+  {
+   "id": "ai-webmaking.tistory.com",
+   "name": "AI로 이런 것까지 가능할까?",
+   "platform": "티스토리",
+   "url": "https://ai-webmaking.tistory.com/",
+   "rss_url": "https://ai-webmaking.tistory.com/rss",
+   "field": "ai_monetize",
+   "post_count": 5,
+   "avg_char_count": 3772,
+   "avg_image_count": 5.0,
+   "avg_heading_count": 11.6,
+   "top_keywords": [
+    "AI 신기능 써보기",
+    "ai에이전트",
+    "AI비서",
+    "ChatGPTDots",
+    "닷츠사용법",
+    "AI로 만들어 봤다"
+   ],
+   "last_published_at": "2026-12-10T06:54:42+09:00",
+   "activity_score": 15.4,
+   "recent_post_count": 10
   },
   {
    "id": "cppjava.tistory.com",
@@ -4223,75 +4318,6 @@
    "recent_post_count": 10
   },
   {
-   "id": "nadobada7",
-   "name": "부업으로 살아남기",
-   "platform": "네이버블로그",
-   "url": "https://blog.naver.com/nadobada7",
-   "rss_url": "https://rss.blog.naver.com/nadobada7.xml",
-   "field": "ai_monetize",
-   "post_count": 5,
-   "avg_char_count": 1494,
-   "avg_image_count": 3.6,
-   "avg_heading_count": 0.0,
-   "top_keywords": [
-    "쿠팡셀러",
-    "직장인부업",
-    "쿠팡부업",
-    "로켓그로스",
-    "상품소싱",
-    "AI상세페이지"
-   ],
-   "last_published_at": "2026-12-08T17:00:00+09:00",
-   "activity_score": 14.62,
-   "recent_post_count": 30
-  },
-  {
-   "id": "daynote4949",
-   "name": "매일의 발견을 기록하는 공간",
-   "platform": "네이버블로그",
-   "url": "https://blog.naver.com/daynote4949",
-   "rss_url": "https://rss.blog.naver.com/daynote4949.xml",
-   "field": "ai_monetize",
-   "post_count": 5,
-   "avg_char_count": 4571,
-   "avg_image_count": 14.4,
-   "avg_heading_count": 2.0,
-   "top_keywords": [
-    "챗GPT",
-    "챗GPT사용법",
-    "챗GPT활용법",
-    "쉽게배우는AI생활학교",
-    "AI생활학교",
-    "챗GPT초대장"
-   ],
-   "last_published_at": "2026-12-08T08:24:38+09:00",
-   "activity_score": 14.61,
-   "recent_post_count": 30
-  },
-  {
-   "id": "gr9gpvz1969",
-   "name": "스마트라이프",
-   "platform": "네이버블로그",
-   "url": "https://blog.naver.com/gr9gpvz1969",
-   "rss_url": "https://rss.blog.naver.com/gr9gpvz1969.xml",
-   "field": "ai_monetize",
-   "post_count": 5,
-   "avg_char_count": 2177,
-   "avg_image_count": 3.2,
-   "avg_heading_count": 0.0,
-   "top_keywords": [
-    "블로그운영",
-    "블로그수익화",
-    "콘텐츠소비트렌드",
-    "웹소설연재",
-    "블로그글쓰기",
-    "2030트렌드"
-   ],
-   "last_published_at": "2026-12-08T06:28:45+09:00",
-   "activity_score": 14.11,
-   "recent_post_count": 30
-  },
-  {
    "id": "petguide.tistory.com",
    "name": "반려동물 이야기",
    "platform": "티스토리",
@@ -4299,20 +4325,43 @@
    "rss_url": "https://petguide.tistory.com/rss",
    "field": "pet_cat",
    "post_count": 5,
-   "avg_char_count": 1900,
+   "avg_char_count": 1967,
    "avg_image_count": 4.0,
-   "avg_heading_count": 6.8,
+   "avg_heading_count": 7.2,
    "top_keywords": [
-    "냥냥이의 세계",
-    "고양이",
     "댕댕이의 세계",
     "강아지",
     "강아지간식",
-    "고양이사료"
+    "강아지사료",
+    "냥냥이의 세계",
+    "고양이"
    ],
-   "last_published_at": "2026-12-08T18:58:46+09:00",
+   "last_published_at": "2026-12-09T19:37:12+09:00",
    "activity_score": 16.41,
    "recent_post_count": 30
+  },
+  {
+   "id": "mn0-0nm.tistory.com",
+   "name": "냥집사의 정보공유",
+   "platform": "티스토리",
+   "url": "https://mn0-0nm.tistory.com/",
+   "rss_url": "https://mn0-0nm.tistory.com/rss",
+   "field": "pet_cat",
+   "post_count": 5,
+   "avg_char_count": 3530,
+   "avg_image_count": 6.6,
+   "avg_heading_count": 5.6,
+   "top_keywords": [
+    "고양이 백과",
+    "품종.특징",
+    "고양이",
+    "성격",
+    "아비시니안",
+    "쇼트"
+   ],
+   "last_published_at": "2026-12-09T11:05:25+09:00",
+   "activity_score": 16.02,
+   "recent_post_count": 10
   },
   {
    "id": "dani_da",
@@ -4322,18 +4371,18 @@
    "rss_url": "https://rss.blog.naver.com/dani_da.xml",
    "field": "pet_cat",
    "post_count": 5,
-   "avg_char_count": 2836,
-   "avg_image_count": 14.2,
-   "avg_heading_count": 21.2,
+   "avg_char_count": 2789,
+   "avg_image_count": 14.0,
+   "avg_heading_count": 20.8,
    "top_keywords": [
-    "고양이1박외출",
-    "고양이펫시터",
-    "고양이방문돌봄",
-    "펫시터인수인계",
-    "고양이돌봄메모",
-    "고양이알약먹이기"
+    "고양이크리스마스트리",
+    "고양이크리스마스트리안전",
+    "고양이트리넘어짐방지",
+    "고양이트리장식물어뜯음",
+    "고양이크리스마스트리고정",
+    "고양이1박외출"
    ],
-   "last_published_at": "2026-12-08T21:10:00+09:00",
+   "last_published_at": "2026-12-09T21:10:00+09:00",
    "activity_score": 15.61,
    "recent_post_count": 30
   },
@@ -4345,18 +4394,18 @@
    "rss_url": "https://rss.blog.naver.com/pippin86.xml",
    "field": "pet_cat",
    "post_count": 5,
-   "avg_char_count": 2567,
+   "avg_char_count": 2270,
    "avg_image_count": 16.2,
    "avg_heading_count": 5.4,
    "top_keywords": [
-    "고양이키우는비용",
-    "고양이비용",
-    "고양이한달비용",
-    "고양이한달모래값",
-    "고양이한달사료값",
-    "고양이울음소리"
+    "고양이장난감",
+    "고양이낚시대",
+    "고양이장난감추천",
+    "고양이낚시대장난감",
+    "고양이낚시대장난감리필",
+    "고양이키우는비용"
    ],
-   "last_published_at": "2026-12-08T09:30:00+09:00",
+   "last_published_at": "2026-12-09T09:30:00+09:00",
    "activity_score": 15.61,
    "recent_post_count": 30
   },
@@ -4368,18 +4417,18 @@
    "rss_url": "https://rss.blog.naver.com/kor5411.xml",
    "field": "pet_cat",
    "post_count": 5,
-   "avg_char_count": 1556,
-   "avg_image_count": 7.0,
+   "avg_char_count": 1404,
+   "avg_image_count": 5.4,
    "avg_heading_count": 0.0,
    "top_keywords": [
-    "앙꼬의일상",
     "고양이일상",
-    "궁디팡팡캣페스타",
-    "페슬러두부킹",
-    "두부킹참숯",
-    "고양이두부모래"
+    "앙꼬의일상",
+    "고양이치즈",
+    "치즈야힘내",
+    "치즈야아프지마",
+    "반려묘일상"
    ],
-   "last_published_at": "2026-12-09T00:26:36+09:00",
+   "last_published_at": "2026-12-09T23:34:30+09:00",
    "activity_score": 15.61,
    "recent_post_count": 30
   },
@@ -4414,18 +4463,41 @@
    "rss_url": "https://rss.blog.naver.com/heevely119.xml",
    "field": "pet_cat",
    "post_count": 5,
-   "avg_char_count": 1610,
-   "avg_image_count": 6.4,
-   "avg_heading_count": 6.8,
+   "avg_char_count": 1497,
+   "avg_image_count": 4.4,
+   "avg_heading_count": 6.4,
    "top_keywords": [
     "고양이일상",
     "반려묘일상",
-    "고양이펜션",
-    "고양이호텔",
-    "냥이펜션",
-    "고양이위탁"
+    "고양이블로그",
+    "고양이장난감",
+    "캣닢장난감",
+    "고양이펜션"
    ],
-   "last_published_at": "2026-12-07T10:05:34+09:00",
+   "last_published_at": "2026-12-09T08:59:50+09:00",
+   "activity_score": 15.6,
+   "recent_post_count": 30
+  },
+  {
+   "id": "heestory1212",
+   "name": "SURI ZIPSA",
+   "platform": "네이버블로그",
+   "url": "https://blog.naver.com/heestory1212",
+   "rss_url": "https://rss.blog.naver.com/heestory1212.xml",
+   "field": "pet_cat",
+   "post_count": 5,
+   "avg_char_count": 3239,
+   "avg_image_count": 20.2,
+   "avg_heading_count": 0.4,
+   "top_keywords": [
+    "고양이일상",
+    "고양이마따다비",
+    "마따다비스틱",
+    "고양이마따다비후기",
+    "고양이장난감",
+    "고양이놀이"
+   ],
+   "last_published_at": "2026-12-09T19:30:00+09:00",
    "activity_score": 15.6,
    "recent_post_count": 30
   },
@@ -4437,65 +4509,19 @@
    "rss_url": "https://rss.blog.naver.com/moryworld.xml",
    "field": "pet_cat",
    "post_count": 5,
-   "avg_char_count": 1980,
-   "avg_image_count": 16.4,
+   "avg_char_count": 2089,
+   "avg_image_count": 15.6,
    "avg_heading_count": 3.6,
    "top_keywords": [
-    "초보 냥집사",
-    "고양이",
     "고양이 용품 리뷰",
-    "고양이입양",
-    "고양이키우기",
-    "입양"
+    "고양이물그릇",
+    "고양이음수량",
+    "고양이정수기",
+    "고양이정수기추천",
+    "퓨어나인S7"
    ],
-   "last_published_at": "2026-12-04T21:39:15+09:00",
+   "last_published_at": "2026-12-09T21:30:29+09:00",
    "activity_score": 15.11,
-   "recent_post_count": 30
-  },
-  {
-   "id": "mn0-0nm.tistory.com",
-   "name": "냥집사의 정보공유",
-   "platform": "티스토리",
-   "url": "https://mn0-0nm.tistory.com/",
-   "rss_url": "https://mn0-0nm.tistory.com/rss",
-   "field": "pet_cat",
-   "post_count": 5,
-   "avg_char_count": 3579,
-   "avg_image_count": 6.4,
-   "avg_heading_count": 5.4,
-   "top_keywords": [
-    "고양이 백과",
-    "품종.특징",
-    "고양이",
-    "고양이의",
-    "쇼트",
-    "코트"
-   ],
-   "last_published_at": "2026-12-08T11:00:28+09:00",
-   "activity_score": 15.02,
-   "recent_post_count": 10
-  },
-  {
-   "id": "alflwlq",
-   "name": "Mini 와 JJuni의 일상♥",
-   "platform": "네이버블로그",
-   "url": "https://blog.naver.com/alflwlq",
-   "rss_url": "https://rss.blog.naver.com/alflwlq.xml",
-   "field": "pet_cat",
-   "post_count": 4,
-   "avg_char_count": 2327,
-   "avg_image_count": 13.5,
-   "avg_heading_count": 1.0,
-   "top_keywords": [
-    "고양이일상",
-    "고양이세마리",
-    "다묘가정",
-    "다묘가정일상",
-    "집사일상",
-    "강릉감자빵"
-   ],
-   "last_published_at": "2026-11-30T00:15:58+09:00",
-   "activity_score": 14.11,
    "recent_post_count": 30
   },
   {
@@ -4506,19 +4532,19 @@
    "rss_url": "https://rss.blog.naver.com/dhrkfl88.xml",
    "field": "pet_cat",
    "post_count": 5,
-   "avg_char_count": 2079,
-   "avg_image_count": 8.2,
-   "avg_heading_count": 3.2,
+   "avg_char_count": 2209,
+   "avg_image_count": 10.8,
+   "avg_heading_count": 4.0,
    "top_keywords": [
-    "길고양이",
-    "길냥이",
-    "새끼길고양이",
-    "길고양이새끼",
-    "길고양이돌봄",
-    "말티푸미용"
+    "반려동물앱",
+    "쇼핑으로유기견돕기",
+    "펫뮤",
+    "PETMU",
+    "유기동물보호소후원앱",
+    "길고양이"
    ],
-   "last_published_at": "2026-12-07T08:24:28+09:00",
-   "activity_score": 13.6,
+   "last_published_at": "2026-12-09T17:50:24+09:00",
+   "activity_score": 14.6,
    "recent_post_count": 30
   }
  ],
@@ -4528,104 +4554,106 @@
    "label": "재테크 · 주식 · 코인",
    "post_count": 50,
    "blogger_count": 10,
-   "avg_char_count": 3614,
-   "median_char_count": 2895,
-   "avg_heading_count": 9.7,
-   "avg_image_count": 5.3,
+   "avg_char_count": 3098,
+   "median_char_count": 2540,
+   "avg_heading_count": 9.2,
+   "avg_image_count": 6.5,
    "top_keywords": [
     {
-     "word": "미국",
-     "count": 230
-    },
-    {
      "word": "만원",
-     "count": 213
+     "count": 239
     },
     {
-     "word": "AI",
-     "count": 163
+     "word": "미국",
+     "count": 205
     },
     {
      "word": "ETF",
-     "count": 148
+     "count": 184
     },
     {
-     "word": "금리",
-     "count": 128
+     "word": "AI",
+     "count": 162
     },
     {
      "word": "ISA",
-     "count": 115
+     "count": 110
     },
     {
      "word": "삼성전자",
-     "count": 103
-    },
-    {
-     "word": "반도체",
-     "count": 97
-    },
-    {
-     "word": "기준",
      "count": 93
     },
     {
      "word": "주가",
-     "count": 87
+     "count": 89
     },
     {
-     "word": "이후",
-     "count": 83
+     "word": "반도체",
+     "count": 84
     },
     {
-     "word": "투자",
+     "word": "배당금",
      "count": 81
     },
     {
-     "word": "달러",
-     "count": 79
+     "word": "투자",
+     "count": 80
     },
     {
-     "word": "코스피",
-     "count": 78
+     "word": "금리",
+     "count": 80
+    },
+    {
+     "word": "SCHD",
+     "count": 75
+    },
+    {
+     "word": "배당",
+     "count": 71
+    },
+    {
+     "word": "기준",
+     "count": 70
     }
    ],
    "title_pattern_stats": [
     {
-     "pattern": "질문형",
-     "count": 19,
-     "ratio": 38.0,
+     "pattern": "정보·가이드형",
+     "count": 18,
+     "ratio": 36.0,
      "examples": [
-      "배당받으려면 12월 28일까지? 배당 기준일 vs 배당락일",
-      "환율 1,320원대, 미국 S&P500 ETF 환노출 vs 환헤지(H) 지금 갈아탈까?",
-      "신혼부부 외벌이 월급 300만 원으로 3억 아파트 사도 괜찮을까?"
+      "다들 파킹통장에 돈 넣는다는데, 내 통장엔 5만원뿐이다",
+      "SK하이닉스 주가 \"대구발 소식 뭐길래\" 확인해 볼 게 하나 더 있다",
+      "내가 분석없이 매수한 결과 : 마이너스 700만원 손실을 봤다."
+     ]
+    },
+    {
+     "pattern": "질문형",
+     "count": 18,
+     "ratio": 36.0,
+     "examples": [
+      "맥쿼리인프라 배당금 350원? 12월 말 분배금 받으려면 28일까지!",
+      "요즘 사회초년생 월급 얼마 받을까? : 2026년 첫 월급, 연봉 상승률과 자취생 저축 방법",
+      "금리 “내 적금은 왜 그대로지?”…회사채 ETF 순자산 1.4조, 주목받는 이유"
      ]
     },
     {
      "pattern": "숫자·리스트형",
-     "count": 16,
-     "ratio": 32.0,
+     "count": 10,
+     "ratio": 20.0,
      "examples": [
-      "삼성전자 주주라면 꼭 알아야할 3가지 : 2027년 삼성전자 주가 전망",
-      "금리 \"6개월씩 나눌까 1년 묶을까\" FOMC 발표 직전 벌어질 일",
-      "SCHD 4분기 배당 받으려면 오늘까지 매수!"
-     ]
-    },
-    {
-     "pattern": "정보·가이드형",
-     "count": 13,
-     "ratio": 26.0,
-     "examples": [
-      "삼성전자 주가 “1월까지 버텨야 하나”…18만 원대에서 눈길 가는 ‘이것’",
-      "국민연금 예상수령액 월 176만원, 좋아했는데 미처 몰랐던 사실",
-      "코스피 '5%대 급락은 왜 났나', 외국인 순매수 속에 숨은 진짜 변수"
+      "이랜시스 주가 급등 이유 : 삼성전자 휴머노이드 로봇 수혜주, 2027년 전망은",
+      "SCHD 4분기 배당금 확정(+배당성장 망함)",
+      "코스피 \"또 흔들리나 불안한데\" 12월 10일 한날에 겹친 일정이 무려.."
      ]
     },
     {
      "pattern": "후기·경험형",
-     "count": 1,
-     "ratio": 2.0,
+     "count": 3,
+     "ratio": 6.0,
      "examples": [
+      "인스타 마케팅 효과 높이는 방법 계정 운영 노하우 SNS헬퍼 후기",
+      "삼쩜삼 병원비 환급 \"남편은 0원, 나는 돌려받는다\" 의료비 수수료 결제 후기",
       "투자자산운용사 합격 후기 (삼수생의 꿀팁)"
      ]
     },
@@ -4639,14 +4667,14 @@
     }
    ],
    "platform_stats": {
-    "네이버블로그": 35,
-    "티스토리": 15
+    "네이버블로그": 40,
+    "티스토리": 10
    },
    "writing_tips": [
-    "이 분야 상위 블로거의 글은 평균 3,614자(중간값 2,895자)입니다. 1,400~2,800자 사이를 목표로 잡으면 무난합니다.",
-    "제목은 ‘질문형’ 형식이 38%로 가장 많습니다. 예: 배당받으려면 12월 28일까지? 배당 기준일 vs 배당락일",
-    "가장 자주 등장한 키워드는 미국, 만원, AI, ETF입니다. 제목·첫 문단·소제목에 이 키워드를 자연스럽게 넣어 보세요.",
-    "평균 소제목 9.7개, 이미지 5.3장을 씁니다. 소제목으로 3~5구간을 나누고 구간마다 이미지나 표를 1개씩 넣는 구성이 잘 읽힙니다."
+    "이 분야 상위 블로거의 글은 평균 3,098자(중간값 2,540자)입니다. 1,250~2,500자 사이를 목표로 잡으면 무난합니다.",
+    "제목은 ‘정보·가이드형’ 형식이 36%로 가장 많습니다. 예: 다들 파킹통장에 돈 넣는다는데, 내 통장엔 5만원뿐이다",
+    "가장 자주 등장한 키워드는 만원, 미국, ETF, AI입니다. 제목·첫 문단·소제목에 이 키워드를 자연스럽게 넣어 보세요.",
+    "평균 소제목 9.2개, 이미지 6.5장을 씁니다. 소제목으로 3~5구간을 나누고 구간마다 이미지나 표를 1개씩 넣는 구성이 잘 읽힙니다."
    ],
    "top_posts": [
     "sogon90.tistory.com-641",
@@ -4659,87 +4687,97 @@
    "label": "AI · IT · 부업 · 수익화",
    "post_count": 47,
    "blogger_count": 10,
-   "avg_char_count": 3647,
-   "median_char_count": 2534,
-   "avg_heading_count": 4.1,
-   "avg_image_count": 5.1,
+   "avg_char_count": 4125,
+   "median_char_count": 3389,
+   "avg_heading_count": 5.5,
+   "avg_image_count": 4.9,
    "top_keywords": [
     {
      "word": "AI",
-     "count": 625
-    },
-    {
-     "word": "블로그",
-     "count": 195
+     "count": 827
     },
     {
      "word": "문제를",
-     "count": 165
+     "count": 197
     },
     {
      "word": "고쳤습니다",
-     "count": 151
+     "count": 194
     },
     {
-     "word": "GPT",
-     "count": 145
+     "word": "무료",
+     "count": 161
+    },
+    {
+     "word": "블로그",
+     "count": 157
     },
     {
      "word": "Claude",
-     "count": 125
+     "count": 157
     },
     {
      "word": "프롬프트",
-     "count": 117
-    },
-    {
-     "word": "활용",
-     "count": 103
-    },
-    {
-     "word": "가지",
-     "count": 89
+     "count": 142
     },
     {
      "word": "이미지",
+     "count": 138
+    },
+    {
+     "word": "공식",
+     "count": 125
+    },
+    {
+     "word": "GPT",
+     "count": 105
+    },
+    {
+     "word": "가지",
+     "count": 96
+    },
+    {
+     "word": "클로드",
+     "count": 94
+    },
+    {
+     "word": "단계",
+     "count": 91
+    },
+    {
+     "word": "디자인",
      "count": 88
-    },
-    {
-     "word": "유튜브",
-     "count": 81
-    },
-    {
-     "word": "Code",
-     "count": 79
-    },
-    {
-     "word": "핵심",
-     "count": 78
-    },
-    {
-     "word": "검색",
-     "count": 74
     }
    ],
    "title_pattern_stats": [
-    {
-     "pattern": "정보·가이드형",
-     "count": 21,
-     "ratio": 44.7,
-     "examples": [
-      "AI 영어회화 프롬프트 모음, 챗GPT·제미나이에 복붙만 하세요",
-      "쿠팡 부업 시작 순서, 상품 찾기부터 본사입까지 총정리",
-      "Claude Code 2.1.339 업데이트 내용 정리 (패치노트)"
-     ]
-    },
     {
      "pattern": "숫자·리스트형",
      "count": 18,
      "ratio": 38.3,
      "examples": [
-      "AI 부업 직접 해보니, 블로그 5개 운영 전 꼭 볼 현실과 한계",
-      "클로드 사용법 처음 써보기(첫 질문·요약·다듬기), 초보도 5단계",
-      "클로드 프로젝트 기능 쓰는 법, 초보도 5단계 복붙 프롬프트"
+      "검열 없는 AI 챗봇 찾기 전 꼭 알아둘 위험 5가지 (개인정보·연애 의존 주의)",
+      "AI 뉴스 브리핑 직접 만드는 법, 제미나이·챗GPT로 매일 아침 5분 자동화",
+      "클로드 아티팩트로 표·웹페이지 직접 해보니, 5단계 만에 나온 결과"
+     ]
+    },
+    {
+     "pattern": "정보·가이드형",
+     "count": 17,
+     "ratio": 36.2,
+     "examples": [
+      "챗GPT 닷츠(dots) 사용법 총정리, 플러스에서도 쓰는 AI 비서 시작부터 한도까지",
+      "Codex CLI 0.175.0 업데이트 내용 정리 (패치노트)",
+      "나노바나나3 사용법, 무료 AI로 포스터 제작부터 가격 수정까지 직접 테스트"
+     ]
+    },
+    {
+     "pattern": "질문형",
+     "count": 7,
+     "ratio": 14.9,
+     "examples": [
+      "네이버 AI 슬롭, 검색 상위 저품질 블로그 글 92% 감소… AI 글쓰기 괜찮을까?",
+      "캔바 AI 코라 열렸는데, 무료로 상업용까지 써도 될까?",
+      "네이버 AI 비서 앱 이달 출시, 왜 피클부터 막았을까?"
      ]
     },
     {
@@ -4751,27 +4789,17 @@
       "AI 번역기 추천 갤럭시 AI·파파고·딥엘 용도별 비교 (여행·업무·공부)",
       "PPT 디자인 AI 툴 추천 TOP 4 총정리 (감마·캔바 AI·MS 코파일럿·미리캔버스 AI 실사용 비교 및 무료 한도)"
      ]
-    },
-    {
-     "pattern": "질문형",
-     "count": 3,
-     "ratio": 6.4,
-     "examples": [
-      "AI 상세페이지, 표시만 하면 끝일까? 온라인 셀러가 확인할 2026 규정",
-      "블로그 체류 시간 늘리는 2026 SEO 핵심 전략, 지금 뭘 바꿔야 할까?",
-      "2026년 블로그 트렌드, 아직도 옛날 방식 쓰세요?"
-     ]
     }
    ],
    "platform_stats": {
-    "네이버블로그": 35,
-    "티스토리": 12
+    "티스토리": 17,
+    "네이버블로그": 30
    },
    "writing_tips": [
-    "이 분야 상위 블로거의 글은 평균 3,647자(중간값 2,534자)입니다. 1,250~2,500자 사이를 목표로 잡으면 무난합니다.",
-    "제목은 ‘정보·가이드형’ 형식이 45%로 가장 많습니다. 예: AI 영어회화 프롬프트 모음, 챗GPT·제미나이에 복붙만 하세요",
-    "가장 자주 등장한 키워드는 AI, 블로그, 문제를, 고쳤습니다입니다. 제목·첫 문단·소제목에 이 키워드를 자연스럽게 넣어 보세요.",
-    "평균 소제목 4.1개, 이미지 5.1장을 씁니다. 소제목으로 3~5구간을 나누고 구간마다 이미지나 표를 1개씩 넣는 구성이 잘 읽힙니다."
+    "이 분야 상위 블로거의 글은 평균 4,125자(중간값 3,389자)입니다. 1,650~3,300자 사이를 목표로 잡으면 무난합니다.",
+    "제목은 ‘숫자·리스트형’ 형식이 38%로 가장 많습니다. 예: 검열 없는 AI 챗봇 찾기 전 꼭 알아둘 위험 5가지 (개인정보·연애 의존 주의)",
+    "가장 자주 등장한 키워드는 AI, 문제를, 고쳤습니다, 무료입니다. 제목·첫 문단·소제목에 이 키워드를 자연스럽게 넣어 보세요.",
+    "평균 소제목 5.5개, 이미지 4.9장을 씁니다. 소제목으로 3~5구간을 나누고 구간마다 이미지나 표를 1개씩 넣는 구성이 잘 읽힙니다."
    ],
    "top_posts": [
     "cppjava.tistory.com-460",
@@ -4782,109 +4810,108 @@
   "pet_cat": {
    "field": "pet_cat",
    "label": "반려동물 · 고양이 · 일상",
-   "post_count": 49,
+   "post_count": 50,
    "blogger_count": 10,
-   "avg_char_count": 2581,
-   "median_char_count": 2120,
-   "avg_heading_count": 6.9,
-   "avg_image_count": 11.7,
+   "avg_char_count": 2633,
+   "median_char_count": 2277,
+   "avg_heading_count": 6.8,
+   "avg_image_count": 12.2,
    "top_keywords": [
     {
      "word": "고양이",
-     "count": 933
+     "count": 857
     },
     {
      "word": "강아지",
-     "count": 98
+     "count": 119
     },
     {
      "word": "추천",
-     "count": 78
-    },
-    {
-     "word": "화장실",
-     "count": 62
-    },
-    {
-     "word": "집사",
-     "count": 59
-    },
-    {
-     "word": "모든",
-     "count": 58
-    },
-    {
-     "word": "간식",
-     "count": 58
+     "count": 82
     },
     {
      "word": "입양",
-     "count": 57
+     "count": 63
+    },
+    {
+     "word": "장난감",
+     "count": 63
     },
     {
      "word": "급여",
-     "count": 55
+     "count": 60
     },
     {
-     "word": "해요",
+     "word": "물을",
+     "count": 57
+    },
+    {
+     "word": "간식",
+     "count": 53
+    },
+    {
+     "word": "가지",
+     "count": 53
+    },
+    {
+     "word": "집사",
+     "count": 53
+    },
+    {
+     "word": "반려동물",
      "count": 52
     },
     {
      "word": "자주",
+     "count": 51
+    },
+    {
+     "word": "먹는",
+     "count": 51
+    },
+    {
+     "word": "해요",
      "count": 49
-    },
-    {
-     "word": "성격",
-     "count": 49
-    },
-    {
-     "word": "주세요",
-     "count": 48
-    },
-    {
-     "word": "물을",
-     "count": 45
     }
    ],
    "title_pattern_stats": [
     {
      "pattern": "정보·가이드형",
-     "count": 20,
-     "ratio": 40.8,
+     "count": 24,
+     "ratio": 48.0,
      "examples": [
-      "는그런것들 보안한모레라고 작성고양이 모래가 자꾸 튀어서, 궁디팡팡에서 추천받은 페슬러 두부킹 참숯 내돈내산",
-      "흰 고양이 앙꼬의 두 표정, 코를 콕 했을 때와 산타옷 입었을 때",
-      "고양이 알약 먹이기, 뱉고 거품 물었을 때 바로 다시 줘도 될까"
+      "눈이 아픈 고양이 치즈, 동물병원 가는 길｜치즈야, 얼른 낫자",
+      "물그릇은 이제 그만! 음수량 증가를 돕는 고양이정수기 추천 퓨어나인 S7",
+      "고양이 브이로그｜상자에는 앞발만 입주한 앙꼬의 일상"
      ]
     },
     {
      "pattern": "질문형",
-     "count": 20,
-     "ratio": 40.8,
+     "count": 18,
+     "ratio": 36.0,
      "examples": [
-      "고양이 1박 외출, 펫시터에게 \"밥은 여기 있어요\"면 충분할까요?",
-      "고양이 뱃살 비만이 건강에 안 좋을까? 비만도 체크와 츄의 다이어트 경험",
-      "고양이 발톱 깎기, 얼마나 자주? 싫어할 때 순서와 피 났을 때"
+      "강아지 코 마름, 코가 마르면 아픈 걸까? 괜찮은 경우 vs 병원 갈 때",
+      "고양이 마따다비, 정말 좋아할까? 직접 사서 줘봤어요",
+      "냥춘기 시작인가요? 캣닢 장난감 앞에서 폭주한 보리 고양이의 하루ㅋㅋㅋ"
      ]
     },
     {
      "pattern": "숫자·리스트형",
      "count": 5,
-     "ratio": 10.2,
+     "ratio": 10.0,
      "examples": [
-      "쇼트 코트(단모종) 고양이의 모든 것: 대표 품종 5가지부터 털 빠짐 관리, 입양 전 필수 체크리스트까지 총정리",
-      "서로 다른 곳에서 데려온 두 고양이 | 10년을 함께 살아도 울음소리가 다른 이유",
-      "2026 궁디팡팡 캣페스타 마지막 날 후기 | 앙꼬 용품 쇼핑부터 냐옹신 강의까지"
+      "고양이 두 마리를 10년 키워보니 | 좋아하는 장난감도 놀아주는 방법도 달랐어요",
+      "2027년 달력은 우리 집 고양이 수리로 만들었습니다!",
+      "쇼트 코트(단모종) 고양이의 모든 것: 대표 품종 5가지부터 털 빠짐 관리, 입양 전 필수 체크리스트까지 총정리"
      ]
     },
     {
      "pattern": "후기·경험형",
-     "count": 3,
-     "ratio": 6.1,
+     "count": 2,
+     "ratio": 4.0,
      "examples": [
-      "고양이 관절영양제 추천, 먼치킨 슬개골 관리를 위한 급여 시기 및 후기",
-      "[강릉감자빵 맛집] 강릉이래요 꿀감자빵, 강릉중앙시장 먹거리 솔직 후기",
-      "[부천역 빵집 추천] 찰찰보리식빵 부천역점 솔직후기!"
+      "고양이 습식사료 후기 | 웰니스 타이니 테이스터 플레이크 (참치와 연어)",
+      "고양이 관절영양제 추천, 먼치킨 슬개골 관리를 위한 급여 시기 및 후기"
      ]
     },
     {
@@ -4897,14 +4924,14 @@
     }
    ],
    "platform_stats": {
-    "네이버블로그": 39,
+    "네이버블로그": 40,
     "티스토리": 10
    },
    "writing_tips": [
-    "이 분야 상위 블로거의 글은 평균 2,581자(중간값 2,120자)입니다. 1,050~2,100자 사이를 목표로 잡으면 무난합니다.",
-    "제목은 ‘정보·가이드형’ 형식이 41%로 가장 많습니다. 예: 는그런것들 보안한모레라고 작성고양이 모래가 자꾸 튀어서, 궁디팡팡에서 추천받은 페슬러 두부킹 참숯 내돈내산",
-    "가장 자주 등장한 키워드는 고양이, 강아지, 추천, 화장실입니다. 제목·첫 문단·소제목에 이 키워드를 자연스럽게 넣어 보세요.",
-    "평균 소제목 6.9개, 이미지 11.7장을 씁니다. 소제목으로 3~5구간을 나누고 구간마다 이미지나 표를 1개씩 넣는 구성이 잘 읽힙니다."
+    "이 분야 상위 블로거의 글은 평균 2,633자(중간값 2,277자)입니다. 1,100~2,200자 사이를 목표로 잡으면 무난합니다.",
+    "제목은 ‘정보·가이드형’ 형식이 48%로 가장 많습니다. 예: 눈이 아픈 고양이 치즈, 동물병원 가는 길｜치즈야, 얼른 낫자",
+    "가장 자주 등장한 키워드는 고양이, 강아지, 추천, 입양입니다. 제목·첫 문단·소제목에 이 키워드를 자연스럽게 넣어 보세요.",
+    "평균 소제목 6.8개, 이미지 12.2장을 씁니다. 소제목으로 3~5구간을 나누고 구간마다 이미지나 표를 1개씩 넣는 구성이 잘 읽힙니다."
    ],
    "top_posts": [
     "misoanjel_-224505998884",
@@ -4915,19 +4942,19 @@
   "all": {
    "field": "all",
    "label": "전체",
-   "post_count": 146,
+   "post_count": 147,
    "blogger_count": 30,
-   "avg_char_count": 3278,
-   "median_char_count": 2396,
-   "avg_heading_count": 7.0,
-   "avg_image_count": 7.4,
+   "avg_char_count": 3268,
+   "median_char_count": 2534,
+   "avg_heading_count": 7.2,
+   "avg_image_count": 7.9,
    "top_keywords": [
     {
      "word": "AI",
-     "count": 14
+     "count": 13
     },
     {
-     "word": "미국",
+     "word": "만원",
      "count": 8
     },
     {
@@ -4935,11 +4962,11 @@
      "count": 8
     },
     {
-     "word": "만원",
+     "word": "미국",
      "count": 7
     },
     {
-     "word": "블로그",
+     "word": "문제를",
      "count": 7
     },
     {
@@ -4947,7 +4974,11 @@
      "count": 7
     },
     {
-     "word": "문제를",
+     "word": "ETF",
+     "count": 6
+    },
+    {
+     "word": "고쳤습니다",
      "count": 6
     },
     {
@@ -4955,59 +4986,55 @@
      "count": 6
     },
     {
-     "word": "ETF",
+     "word": "무료",
      "count": 5
     },
     {
-     "word": "고쳤습니다",
+     "word": "입양",
      "count": 5
     },
     {
-     "word": "화장실",
-     "count": 5
-    },
-    {
-     "word": "금리",
+     "word": "ISA",
      "count": 4
     },
     {
-     "word": "GPT",
+     "word": "블로그",
      "count": 4
     },
     {
-     "word": "집사",
+     "word": "장난감",
      "count": 4
     }
    ],
    "title_pattern_stats": [
     {
      "pattern": "정보·가이드형",
-     "count": 54,
-     "ratio": 37.0,
+     "count": 59,
+     "ratio": 40.1,
      "examples": [
-      "삼성전자 주가 “1월까지 버텨야 하나”…18만 원대에서 눈길 가는 ‘이것’",
-      "국민연금 예상수령액 월 176만원, 좋아했는데 미처 몰랐던 사실",
-      "코스피 '5%대 급락은 왜 났나', 외국인 순매수 속에 숨은 진짜 변수"
+      "다들 파킹통장에 돈 넣는다는데, 내 통장엔 5만원뿐이다",
+      "SK하이닉스 주가 \"대구발 소식 뭐길래\" 확인해 볼 게 하나 더 있다",
+      "내가 분석없이 매수한 결과 : 마이너스 700만원 손실을 봤다."
      ]
     },
     {
      "pattern": "질문형",
-     "count": 42,
-     "ratio": 28.8,
+     "count": 43,
+     "ratio": 29.3,
      "examples": [
-      "배당받으려면 12월 28일까지? 배당 기준일 vs 배당락일",
-      "환율 1,320원대, 미국 S&P500 ETF 환노출 vs 환헤지(H) 지금 갈아탈까?",
-      "신혼부부 외벌이 월급 300만 원으로 3억 아파트 사도 괜찮을까?"
+      "맥쿼리인프라 배당금 350원? 12월 말 분배금 받으려면 28일까지!",
+      "요즘 사회초년생 월급 얼마 받을까? : 2026년 첫 월급, 연봉 상승률과 자취생 저축 방법",
+      "금리 “내 적금은 왜 그대로지?”…회사채 ETF 순자산 1.4조, 주목받는 이유"
      ]
     },
     {
      "pattern": "숫자·리스트형",
-     "count": 39,
-     "ratio": 26.7,
+     "count": 33,
+     "ratio": 22.4,
      "examples": [
-      "삼성전자 주주라면 꼭 알아야할 3가지 : 2027년 삼성전자 주가 전망",
-      "금리 \"6개월씩 나눌까 1년 묶을까\" FOMC 발표 직전 벌어질 일",
-      "SCHD 4분기 배당 받으려면 오늘까지 매수!"
+      "이랜시스 주가 급등 이유 : 삼성전자 휴머노이드 로봇 수혜주, 2027년 전망은",
+      "SCHD 4분기 배당금 확정(+배당성장 망함)",
+      "코스피 \"또 흔들리나 불안한데\" 12월 10일 한날에 겹친 일정이 무려.."
      ]
     },
     {
@@ -5022,24 +5049,24 @@
     },
     {
      "pattern": "후기·경험형",
-     "count": 4,
-     "ratio": 2.7,
+     "count": 5,
+     "ratio": 3.4,
      "examples": [
-      "투자자산운용사 합격 후기 (삼수생의 꿀팁)",
-      "고양이 관절영양제 추천, 먼치킨 슬개골 관리를 위한 급여 시기 및 후기",
-      "[강릉감자빵 맛집] 강릉이래요 꿀감자빵, 강릉중앙시장 먹거리 솔직 후기"
+      "인스타 마케팅 효과 높이는 방법 계정 운영 노하우 SNS헬퍼 후기",
+      "삼쩜삼 병원비 환급 \"남편은 0원, 나는 돌려받는다\" 의료비 수수료 결제 후기",
+      "투자자산운용사 합격 후기 (삼수생의 꿀팁)"
      ]
     }
    ],
    "platform_stats": {
-    "네이버블로그": 109,
+    "네이버블로그": 110,
     "티스토리": 37
    },
    "writing_tips": [
-    "이 분야 상위 블로거의 글은 평균 3,278자(중간값 2,396자)입니다. 1,150~2,300자 사이를 목표로 잡으면 무난합니다.",
-    "제목은 ‘정보·가이드형’ 형식이 37%로 가장 많습니다. 예: 삼성전자 주가 “1월까지 버텨야 하나”…18만 원대에서 눈길 가는 ‘이것’",
-    "가장 자주 등장한 키워드는 AI, 미국, 고양이, 만원입니다. 제목·첫 문단·소제목에 이 키워드를 자연스럽게 넣어 보세요.",
-    "평균 소제목 7.0개, 이미지 7.4장을 씁니다. 소제목으로 3~5구간을 나누고 구간마다 이미지나 표를 1개씩 넣는 구성이 잘 읽힙니다."
+    "이 분야 상위 블로거의 글은 평균 3,268자(중간값 2,534자)입니다. 1,250~2,500자 사이를 목표로 잡으면 무난합니다.",
+    "제목은 ‘정보·가이드형’ 형식이 40%로 가장 많습니다. 예: 다들 파킹통장에 돈 넣는다는데, 내 통장엔 5만원뿐이다",
+    "가장 자주 등장한 키워드는 AI, 만원, 고양이, 미국입니다. 제목·첫 문단·소제목에 이 키워드를 자연스럽게 넣어 보세요.",
+    "평균 소제목 7.2개, 이미지 7.9장을 씁니다. 소제목으로 3~5구간을 나누고 구간마다 이미지나 표를 1개씩 넣는 구성이 잘 읽힙니다."
    ],
    "top_posts": [
     "cppjava.tistory.com-460",
