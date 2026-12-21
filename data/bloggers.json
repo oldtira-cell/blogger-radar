@@ -145,14 +145,6 @@
    "last_seen": "2026-12-11"
   },
   {
-   "id": "wanglan.tistory.com",
-   "platform": "티스토리",
-   "name": "AI 세상에서 살아남기",
-   "field": "ai_monetize",
-   "url": "https://wanglan.tistory.com/",
-   "last_seen": "2026-12-11"
-  },
-  {
    "id": "shanyastory",
    "platform": "네이버블로그",
    "name": "주목, 뼈발라 IT 연구소",
@@ -321,155 +313,11 @@
    "last_seen": "2026-12-20"
   },
   {
-   "id": "retrieverdailylife.tistory.com",
-   "platform": "티스토리",
-   "name": "Retriever's Financial Brain",
-   "field": "finance",
-   "url": "https://retrieverdailylife.tistory.com/",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "divfree",
-   "platform": "네이버블로그",
-   "name": "MZ아재 배당투자",
-   "field": "finance",
-   "url": "https://blog.naver.com/divfree",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "gjwlh",
-   "platform": "네이버블로그",
-   "name": "한대디의 미국주식 이야기",
-   "field": "finance",
-   "url": "https://blog.naver.com/gjwlh",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "lalaranee",
-   "platform": "네이버블로그",
-   "name": "아이원트모어",
-   "field": "finance",
-   "url": "https://blog.naver.com/lalaranee",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "moneygrove",
-   "platform": "네이버블로그",
-   "name": "moneygrove님의 블로그",
-   "field": "finance",
-   "url": "https://blog.naver.com/moneygrove",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "heysunny_",
-   "platform": "네이버블로그",
-   "name": "차티온 재테크와 일상",
-   "field": "finance",
-   "url": "https://blog.naver.com/heysunny_",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "eunsang12",
-   "platform": "네이버블로그",
-   "name": "행복한 일상 속 재테크 ON",
-   "field": "finance",
-   "url": "https://blog.naver.com/eunsang12",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "soap77777",
-   "platform": "네이버블로그",
-   "name": "비누의 경제 공방",
-   "field": "finance",
-   "url": "https://blog.naver.com/soap77777",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "79gytn",
-   "platform": "네이버블로그",
-   "name": "개미책사",
-   "field": "finance",
-   "url": "https://blog.naver.com/79gytn",
-   "last_seen": "2026-12-21"
-  },
-  {
    "id": "develop-your-life",
    "platform": "네이버블로그",
    "name": "평안하고 행복한 인생",
    "field": "finance",
    "url": "https://blog.naver.com/develop-your-life",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "bugaf.com",
-   "platform": "티스토리",
-   "name": "BUGAF",
-   "field": "ai_monetize",
-   "url": "https://bugaf.com/",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "softone.tistory.com",
-   "platform": "티스토리",
-   "name": "소프트원",
-   "field": "ai_monetize",
-   "url": "https://softone.tistory.com/",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "dlrnltnr22",
-   "platform": "네이버블로그",
-   "name": "AI로 일 줄이는 1인 사업자",
-   "field": "ai_monetize",
-   "url": "https://blog.naver.com/dlrnltnr22",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "shinjungbun",
-   "platform": "네이버블로그",
-   "name": "AI 생활백서",
-   "field": "ai_monetize",
-   "url": "https://blog.naver.com/shinjungbun",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "lifenote_log",
-   "platform": "네이버블로그",
-   "name": "먹고, 살고, 배우는 이야기",
-   "field": "ai_monetize",
-   "url": "https://blog.naver.com/lifenote_log",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "ai_research_center",
-   "platform": "네이버블로그",
-   "name": "부수입 실험실",
-   "field": "ai_monetize",
-   "url": "https://blog.naver.com/ai_research_center",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "youknowh_j",
-   "platform": "네이버블로그",
-   "name": "AI 비즈니스 유노혜미",
-   "field": "ai_monetize",
-   "url": "https://blog.naver.com/youknowh_j",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "madeinnook",
-   "platform": "네이버블로그",
-   "name": "마데인눜",
-   "field": "ai_monetize",
-   "url": "https://blog.naver.com/madeinnook",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "hunter8714",
-   "platform": "네이버블로그",
-   "name": "AI 제너럴리스트 Mr.일단해봄",
-   "field": "ai_monetize",
-   "url": "https://blog.naver.com/hunter8714",
    "last_seen": "2026-12-21"
   },
   {
@@ -481,12 +329,172 @@
    "last_seen": "2026-12-21"
   },
   {
+   "id": "retrieverdailylife.tistory.com",
+   "platform": "티스토리",
+   "name": "Retriever's Financial Brain",
+   "field": "finance",
+   "url": "https://retrieverdailylife.tistory.com/",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "divfree",
+   "platform": "네이버블로그",
+   "name": "MZ아재 배당투자",
+   "field": "finance",
+   "url": "https://blog.naver.com/divfree",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "gjwlh",
+   "platform": "네이버블로그",
+   "name": "한대디의 미국주식 이야기",
+   "field": "finance",
+   "url": "https://blog.naver.com/gjwlh",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "lalaranee",
+   "platform": "네이버블로그",
+   "name": "아이원트모어",
+   "field": "finance",
+   "url": "https://blog.naver.com/lalaranee",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "moneygrove",
+   "platform": "네이버블로그",
+   "name": "moneygrove님의 블로그",
+   "field": "finance",
+   "url": "https://blog.naver.com/moneygrove",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "heysunny_",
+   "platform": "네이버블로그",
+   "name": "차티온 재테크와 일상",
+   "field": "finance",
+   "url": "https://blog.naver.com/heysunny_",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "eunsang12",
+   "platform": "네이버블로그",
+   "name": "행복한 일상 속 재테크 ON",
+   "field": "finance",
+   "url": "https://blog.naver.com/eunsang12",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "hn0327",
+   "platform": "네이버블로그",
+   "name": "월급연구소",
+   "field": "finance",
+   "url": "https://blog.naver.com/hn0327",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "soap77777",
+   "platform": "네이버블로그",
+   "name": "비누의 경제 공방",
+   "field": "finance",
+   "url": "https://blog.naver.com/soap77777",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "79gytn",
+   "platform": "네이버블로그",
+   "name": "개미책사",
+   "field": "finance",
+   "url": "https://blog.naver.com/79gytn",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "bugaf.com",
+   "platform": "티스토리",
+   "name": "BUGAF",
+   "field": "ai_monetize",
+   "url": "https://bugaf.com/",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "softone.tistory.com",
+   "platform": "티스토리",
+   "name": "소프트원",
+   "field": "ai_monetize",
+   "url": "https://softone.tistory.com/",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "dlrnltnr22",
+   "platform": "네이버블로그",
+   "name": "AI로 일 줄이는 1인 사업자",
+   "field": "ai_monetize",
+   "url": "https://blog.naver.com/dlrnltnr22",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "shinjungbun",
+   "platform": "네이버블로그",
+   "name": "AI 생활백서",
+   "field": "ai_monetize",
+   "url": "https://blog.naver.com/shinjungbun",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "lifenote_log",
+   "platform": "네이버블로그",
+   "name": "먹고, 살고, 배우는 이야기",
+   "field": "ai_monetize",
+   "url": "https://blog.naver.com/lifenote_log",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "ai_research_center",
+   "platform": "네이버블로그",
+   "name": "부수입 실험실",
+   "field": "ai_monetize",
+   "url": "https://blog.naver.com/ai_research_center",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "youknowh_j",
+   "platform": "네이버블로그",
+   "name": "AI 비즈니스 유노혜미",
+   "field": "ai_monetize",
+   "url": "https://blog.naver.com/youknowh_j",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "madeinnook",
+   "platform": "네이버블로그",
+   "name": "마데인눜",
+   "field": "ai_monetize",
+   "url": "https://blog.naver.com/madeinnook",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "hunter8714",
+   "platform": "네이버블로그",
+   "name": "AI 제너럴리스트 Mr.일단해봄",
+   "field": "ai_monetize",
+   "url": "https://blog.naver.com/hunter8714",
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "wanglan.tistory.com",
+   "platform": "티스토리",
+   "name": "AI 세상에서 살아남기",
+   "field": "ai_monetize",
+   "url": "https://wanglan.tistory.com/",
+   "last_seen": "2026-12-22"
+  },
+  {
    "id": "kor5411",
    "platform": "네이버블로그",
    "name": "황인성의 빈센트 아카이브",
    "field": "pet_cat",
    "url": "https://blog.naver.com/kor5411",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "id": "reorio99",
@@ -494,7 +502,7 @@
    "name": "고양이 깜돌이네",
    "field": "pet_cat",
    "url": "https://blog.naver.com/reorio99",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "id": "aiaa123",
@@ -502,7 +510,7 @@
    "name": "울산빵떡엄마",
    "field": "pet_cat",
    "url": "https://blog.naver.com/aiaa123",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "id": "pippin86",
@@ -510,7 +518,7 @@
    "name": "비정상묘담",
    "field": "pet_cat",
    "url": "https://blog.naver.com/pippin86",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "id": "misoanjel_",
@@ -518,7 +526,7 @@
    "name": "기림의 럽츄블리 | 캣 아카이브",
    "field": "pet_cat",
    "url": "https://blog.naver.com/misoanjel_",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "id": "heevely119",
@@ -526,7 +534,7 @@
    "name": "보리로운 하루",
    "field": "pet_cat",
    "url": "https://blog.naver.com/heevely119",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "id": "heestory1212",
@@ -534,7 +542,7 @@
    "name": "SURI ZIPSA",
    "field": "pet_cat",
    "url": "https://blog.naver.com/heestory1212",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "id": "oksubenne",
@@ -542,15 +550,7 @@
    "name": "여행하는 고양이 집사",
    "field": "pet_cat",
    "url": "https://blog.naver.com/oksubenne",
-   "last_seen": "2026-12-21"
-  },
-  {
-   "id": "petguide.tistory.com",
-   "platform": "티스토리",
-   "name": "반려동물 이야기",
-   "field": "pet_cat",
-   "url": "https://petguide.tistory.com/",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "id": "moryworld",
@@ -558,7 +558,15 @@
    "name": "포동이는 먼치킨✨",
    "field": "pet_cat",
    "url": "https://blog.naver.com/moryworld",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
+  },
+  {
+   "id": "petguide.tistory.com",
+   "platform": "티스토리",
+   "name": "반려동물 이야기",
+   "field": "pet_cat",
+   "url": "https://petguide.tistory.com/",
+   "last_seen": "2026-12-22"
   }
  ],
  "seeds": {
@@ -606,5 +614,5 @@
    ]
   }
  },
- "updated_at": "2026-12-21T06:40:08.191354+09:00"
+ "updated_at": "2026-12-22T06:33:56.005053+09:00"
 }
