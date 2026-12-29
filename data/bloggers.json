@@ -161,14 +161,6 @@
    "last_seen": "2026-12-13"
   },
   {
-   "id": "nunoslash77",
-   "platform": "네이버블로그",
-   "name": "이안의 경제 인사이트",
-   "field": "finance",
-   "url": "https://blog.naver.com/nunoslash77",
-   "last_seen": "2026-12-15"
-  },
-  {
    "id": "ifyoudontfail",
    "platform": "네이버블로그",
    "name": "작은 직딩의 미국 주식",
@@ -305,14 +297,6 @@
    "last_seen": "2026-12-28"
   },
   {
-   "id": "79gytn",
-   "platform": "네이버블로그",
-   "name": "개미책사",
-   "field": "finance",
-   "url": "https://blog.naver.com/79gytn",
-   "last_seen": "2026-12-28"
-  },
-  {
    "id": "softone.tistory.com",
    "platform": "티스토리",
    "name": "소프트원",
@@ -337,75 +321,11 @@
    "last_seen": "2026-12-28"
   },
   {
-   "id": "minpro38",
-   "platform": "네이버블로그",
-   "name": "쌈짓돈 투자하는 민프로38",
-   "field": "finance",
-   "url": "https://blog.naver.com/minpro38",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "gjwlh",
-   "platform": "네이버블로그",
-   "name": "한대디의 미국주식 이야기",
-   "field": "finance",
-   "url": "https://blog.naver.com/gjwlh",
-   "last_seen": "2026-12-29"
-  },
-  {
    "id": "divfree",
    "platform": "네이버블로그",
    "name": "MZ아재 배당투자",
    "field": "finance",
    "url": "https://blog.naver.com/divfree",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "heysunny_",
-   "platform": "네이버블로그",
-   "name": "재테크와 일상",
-   "field": "finance",
-   "url": "https://blog.naver.com/heysunny_",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "whfotkd12",
-   "platform": "네이버블로그",
-   "name": "밥값만 벌자",
-   "field": "finance",
-   "url": "https://blog.naver.com/whfotkd12",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "lalaranee",
-   "platform": "네이버블로그",
-   "name": "아이원트모어",
-   "field": "finance",
-   "url": "https://blog.naver.com/lalaranee",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "eunsang12",
-   "platform": "네이버블로그",
-   "name": "행복한 일상 속 재테크 ON",
-   "field": "finance",
-   "url": "https://blog.naver.com/eunsang12",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "wlsgh6436",
-   "platform": "네이버블로그",
-   "name": "윤콩파의 경제공부",
-   "field": "finance",
-   "url": "https://blog.naver.com/wlsgh6436",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "develop-your-life",
-   "platform": "네이버블로그",
-   "name": "평안하고 행복한 인생",
-   "field": "finance",
-   "url": "https://blog.naver.com/develop-your-life",
    "last_seen": "2026-12-29"
   },
   {
@@ -575,6 +495,86 @@
    "field": "pet_cat",
    "url": "https://blog.naver.com/kor5411",
    "last_seen": "2026-12-29"
+  },
+  {
+   "id": "minpro38",
+   "platform": "네이버블로그",
+   "name": "쌈짓돈 투자하는 민프로38",
+   "field": "finance",
+   "url": "https://blog.naver.com/minpro38",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "gjwlh",
+   "platform": "네이버블로그",
+   "name": "한대디의 미국주식 이야기",
+   "field": "finance",
+   "url": "https://blog.naver.com/gjwlh",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "heysunny_",
+   "platform": "네이버블로그",
+   "name": "재테크와 일상",
+   "field": "finance",
+   "url": "https://blog.naver.com/heysunny_",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "whfotkd12",
+   "platform": "네이버블로그",
+   "name": "밥값만 벌자",
+   "field": "finance",
+   "url": "https://blog.naver.com/whfotkd12",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "lalaranee",
+   "platform": "네이버블로그",
+   "name": "아이원트모어",
+   "field": "finance",
+   "url": "https://blog.naver.com/lalaranee",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "eunsang12",
+   "platform": "네이버블로그",
+   "name": "행복한 일상 속 재테크 ON",
+   "field": "finance",
+   "url": "https://blog.naver.com/eunsang12",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "79gytn",
+   "platform": "네이버블로그",
+   "name": "개미책사",
+   "field": "finance",
+   "url": "https://blog.naver.com/79gytn",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "wlsgh6436",
+   "platform": "네이버블로그",
+   "name": "윤콩파의 경제공부",
+   "field": "finance",
+   "url": "https://blog.naver.com/wlsgh6436",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "develop-your-life",
+   "platform": "네이버블로그",
+   "name": "평안하고 행복한 인생",
+   "field": "finance",
+   "url": "https://blog.naver.com/develop-your-life",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "nunoslash77",
+   "platform": "네이버블로그",
+   "name": "이안의 경제 인사이트",
+   "field": "finance",
+   "url": "https://blog.naver.com/nunoslash77",
+   "last_seen": "2026-12-30"
   }
  ],
  "seeds": {
@@ -622,5 +622,5 @@
    ]
   }
  },
- "updated_at": "2026-12-29T06:33:53.148052+09:00"
+ "updated_at": "2026-12-30T06:50:34.750497+09:00"
 }
